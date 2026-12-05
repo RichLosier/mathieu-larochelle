@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://richlosier.github.io/mathieu-larochelle/sitemap.xml
+Disallow: /
