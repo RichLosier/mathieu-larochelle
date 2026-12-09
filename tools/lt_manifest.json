@@ -1,0 +1,144 @@
+{
+ "silver-beach": [
+  {
+   "kind": "photo",
+   "src": "assets/v3/silver-beach/photo-01.webp",
+   "thumb": "assets/v3/silver-beach/photo-01-480.webp",
+   "label": "Silver Beach (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/silver-beach/photo-02.webp",
+   "thumb": "assets/v3/silver-beach/photo-02-480.webp",
+   "label": "Silver Beach (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/silver-beach/photo-03.webp",
+   "thumb": "assets/v3/silver-beach/photo-03-480.webp",
+   "label": "Silver Beach (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/silver-beach/photo-04.webp",
+   "thumb": "assets/v3/silver-beach/photo-04-480.webp",
+   "label": "Silver Beach (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/silver-beach/photo-05.webp",
+   "thumb": "assets/v3/silver-beach/photo-05-480.webp",
+   "label": "Silver Beach (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/silver-beach/photo-06.webp",
+   "thumb": "assets/v3/silver-beach/photo-06-480.webp",
+   "label": "Silver Beach (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/silver-beach/photo-07.webp",
+   "thumb": "assets/v3/silver-beach/photo-07-480.webp",
+   "label": "Silver Beach (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/silver-beach/photo-08.webp",
+   "thumb": "assets/v3/silver-beach/photo-08-480.webp",
+   "label": "Silver Beach (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/silver-beach/photo-09.webp",
+   "thumb": "assets/v3/silver-beach/photo-09-480.webp",
+   "label": "Silver Beach (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/silver-beach/photo-10.webp",
+   "thumb": "assets/v3/silver-beach/photo-10-480.webp",
+   "label": "Silver Beach (rendu du promoteur)"
+  },
+  {
+   "kind": "plan",
+   "src": "assets/v3/silver-beach/plan-01.webp",
+   "thumb": "assets/v3/silver-beach/plan-01-480.webp",
+   "label": "Plan · Bâtiment D, niveau 1 (brochure p. 17)"
+  },
+  {
+   "kind": "plan",
+   "src": "assets/v3/silver-beach/plan-02.webp",
+   "thumb": "assets/v3/silver-beach/plan-02-480.webp",
+   "label": "Plan · Bâtiment E, niveau 2 (brochure p. 19)"
+  }
+ ],
+ "the-reef": [
+  {
+   "kind": "photo",
+   "src": "assets/v3/the-reef/photo-01.webp",
+   "thumb": "assets/v3/the-reef/photo-01-480.webp",
+   "label": "The Reef (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/the-reef/photo-02.webp",
+   "thumb": "assets/v3/the-reef/photo-02-480.webp",
+   "label": "The Reef (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/the-reef/photo-03.webp",
+   "thumb": "assets/v3/the-reef/photo-03-480.webp",
+   "label": "The Reef (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/the-reef/photo-04.webp",
+   "thumb": "assets/v3/the-reef/photo-04-480.webp",
+   "label": "The Reef (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/the-reef/photo-05.webp",
+   "thumb": "assets/v3/the-reef/photo-05-480.webp",
+   "label": "The Reef (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/the-reef/photo-06.webp",
+   "thumb": "assets/v3/the-reef/photo-06-480.webp",
+   "label": "The Reef (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/the-reef/photo-07.webp",
+   "thumb": "assets/v3/the-reef/photo-07-480.webp",
+   "label": "The Reef (rendu du promoteur)"
+  },
+  {
+   "kind": "photo",
+   "src": "assets/v3/the-reef/photo-08.webp",
+   "thumb": "assets/v3/the-reef/photo-08-480.webp",
+   "label": "The Reef (rendu du promoteur)"
+  },
+  {
+   "kind": "plan",
+   "src": "assets/v3/the-reef/plan-01.webp",
+   "thumb": "assets/v3/the-reef/plan-01-480.webp",
+   "label": "Plan d'appartement (page publique Sunset)"
+  },
+  {
+   "kind": "plan",
+   "src": "assets/v3/the-reef/plan-02.webp",
+   "thumb": "assets/v3/the-reef/plan-02-480.webp",
+   "label": "Plan d'étage (page publique Sunset)"
+  },
+  {
+   "kind": "plan",
+   "src": "assets/v3/the-reef/fiche-01.webp",
+   "thumb": "assets/v3/the-reef/fiche-01-480.webp",
+   "label": "Fiche technique du promoteur (EN)"
+  }
+ ]
+}

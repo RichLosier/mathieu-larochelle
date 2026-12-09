@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mathieularochelle.pages.dev/sitemap.xml

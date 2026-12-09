@@ -1,0 +1,1669 @@
+diff --git a/site-mathieu-cf-enrichi/tools/build_feed.py b/site-mathieu-v3-staging/tools/build_feed.py
+index b05f844..378cfbb 100644
+--- a/site-mathieu-cf-enrichi/tools/build_feed.py
++++ b/site-mathieu-v3-staging/tools/build_feed.py
+@@ -2,11 +2,12 @@
+ """Source unique des fiches projets « client bleu ».
+ Écrit projects-live.json (flux chargé par le site) + le repli statique dans data.js (bloc FEED:BEGIN/END).
+ Toutes les valeurs viennent du portail Sunset Advisor (capture 1er déc. 2026), des brochures officielles
+-et des pages publiques vérifiées le 3 déc. 2026. Aucune valeur inventée : un champ inconnu = null."""
++et des pages publiques vérifiées les 3 et 4 déc. 2026 (v3 : PDF, plans et photos hébergés sur le site). Aucune valeur inventée : un champ inconnu = null."""
+ import json, re
+ from pathlib import Path
+ ROOT = Path(__file__).resolve().parent.parent
+ SRE = "https://www.sunsetrealestate.ca"
++DOCS = "assets/docs/"  # PDF hébergés sur le site (même domaine), copiés des sources publiques le 4 déc. 2026
+ 
+ def u(label, ch, sqft, price, avail, total, note=None):
+     lo, hi = sqft
+@@ -27,8 +28,8 @@ P = [
+   "payment_plans": [{"name": "Plan du promoteur", "steps": [[20, "Signature du contrat"], [30, "Pendant la construction"], [50, "À la livraison"]]}],
+   "payment_notes": [],
+   "documents": [
+-    {"kind": "pdf", "title": "Brochure officielle Sun Garden", "detail": "51 pages · master plan p. 4 et 29 · plans des étages p. 30-34 · plans de chaque typologie p. 36-48", "url": SRE + "/wp-content/uploads/2025/03/Brochure-Sun-Garden.pdf", "size": "5,8 Mo"},
+-    {"kind": "plan", "title": "Master plan & plans d'unités", "detail": "Directement dans la brochure, page 29", "url": SRE + "/wp-content/uploads/2025/03/Brochure-Sun-Garden.pdf#page=29"},
++    {"kind": "pdf", "title": "Brochure officielle Sun Garden", "detail": "51 pages · master plan p. 4 et 29 · plans des étages p. 30-34 · plans de chaque typologie p. 36-48", "url": DOCS + "sun-garden-brochure.pdf", "size": "5,8 Mo"},
++    {"kind": "plan", "title": "Master plan & plans d'unités", "detail": "Directement dans la brochure, page 29", "url": DOCS + "sun-garden-brochure.pdf#page=29"},
+     {"kind": "3d", "title": "Visite virtuelle 3D", "detail": "Maquette interactive du projet", "url": "https://devppgstudios.com/DEV/coral/coral-sun-demo-endpoint/"}],
+   "amenities": ["Golf 18 trous redessiné par P.B. Dye", "Lac de 48 000 m² pour activités nautiques", "Grande piscine centrale de style resort", "Piscine et bar sur le toit", "Spa de luxe sur le toit", "Gym et espace bien-être", "Espace coworking", "Piscine pour enfants", "Restaurant et pool bar", "Plage autour du lagon", "Clubhouse et Lake Club", "Accès au Pearl Beach Club", "Tennis, padel et pickleball", "Sentiers piétons et pistes cyclables", "Zone commerciale avec restaurants", "Recharge pour véhicules électriques", "Sécurité 24/7", "Réception de style hôtelier"],
+   "location": [["Pearl Beach Club", "3 min"], ["Bávaro Adventure Park", "4 min"], ["Downtown Mall, Coco Bongo, Imagine", "5 min"], ["Aéroport international de Punta Cana", "10 min"]]
+@@ -49,8 +50,8 @@ P = [
+     {"name": "Plan 3 · rabais de 7 %", "steps": [[90, "À la signature"], [10, "À la livraison"]]}],
+   "payment_notes": ["Rabais selon les modalités de paiement (brochure p. 46-48)."],
+   "documents": [
+-    {"kind": "pdf", "title": "Brochure officielle Azzure at Coral Golf", "detail": "49 pages · CONFOTUR p. 6 · Coral Golf Resort p. 17-23 · plans des 7 types d'unités p. 31-38 · plans de paiement p. 46-48", "url": SRE + "/wp-content/uploads/2026/02/Brochure-Azzure-at-Coral-Golf.pdf", "size": "15,8 Mo"},
+-    {"kind": "plan", "title": "Plans des unités (types A à G)", "detail": "Directement dans la brochure, page 31", "url": SRE + "/wp-content/uploads/2026/02/Brochure-Azzure-at-Coral-Golf.pdf#page=31"},
++    {"kind": "pdf", "title": "Brochure officielle Azzure at Coral Golf", "detail": "49 pages · CONFOTUR p. 6 · Coral Golf Resort p. 17-23 · plans des 7 types d'unités p. 31-38 · plans de paiement p. 46-48", "url": DOCS + "azzure-brochure.pdf", "size": "15,8 Mo"},
++    {"kind": "plan", "title": "Plans des unités (types A à G)", "detail": "Directement dans la brochure, page 31", "url": DOCS + "azzure-brochure.pdf#page=31"},
+     {"kind": "3d", "title": "Outil de visite virtuelle 3D", "detail": "Choisir son unité dans la maquette", "url": "https://azzure.hauzd.app/"}],
+   "amenities": ["Piscine à débordement et piscine pour enfants", "Lounge et solarium", "Espace bien-être et gym", "Golf 18 trous redessiné par P.B. Dye", "Lac de 48 000 m² et plage autour du lagon", "Clubhouse et Lake Club", "Accès au Pearl Beach Club", "Tennis et pickleball", "Sentiers piétons et pistes cyclables", "Zone commerciale avec restaurants", "Recharge pour véhicules électriques", "Sécurité 24/7"],
+   "location": [["Pearl Beach Club", "3 min"], ["Bávaro Adventure Park", "4 min"], ["Downtown Mall", "5 min"], ["Aéroport international de Punta Cana", "10 min"]]
+@@ -68,8 +69,8 @@ P = [
+   "payment_plans": [{"name": "Plan du promoteur", "steps": [[20, "Promesse d'achat (≤ 30 jours après la réservation)"], [40, "Pendant la construction"], [40, "À la livraison"]]}],
+   "payment_notes": [],
+   "documents": [
+-    {"kind": "pdf", "title": "Brochure officielle Moon Garden 2", "detail": "32 pages · master plan Coral Golf p. 8-9 · master plan Moon Garden p. 15 · commodités p. 16 · spa p. 24", "url": SRE + "/wp-content/uploads/2025/02/Brochure-Moon-Garden-2-skompresowany.pdf", "size": "6,1 Mo"},
+-    {"kind": "plan", "title": "Master plan Moon Garden (phases 1 et 2)", "detail": "Directement dans la brochure, page 15", "url": SRE + "/wp-content/uploads/2025/02/Brochure-Moon-Garden-2-skompresowany.pdf#page=15"},
++    {"kind": "pdf", "title": "Brochure officielle Moon Garden 2", "detail": "32 pages · master plan Coral Golf p. 8-9 · master plan Moon Garden p. 15 · commodités p. 16 · spa p. 24", "url": DOCS + "moon-garden-2-brochure.pdf", "size": "6,1 Mo"},
++    {"kind": "plan", "title": "Master plan Moon Garden (phases 1 et 2)", "detail": "Directement dans la brochure, page 15", "url": DOCS + "moon-garden-2-brochure.pdf#page=15"},
+     {"kind": "3d", "title": "Visite virtuelle 3D Coral Golf Resort", "detail": "Maquette interactive du domaine", "url": "https://clientes.ppgstudios.com/coral_golf/_app/"}],
+   "amenities": ["Spa 5★ de plus de 5 000 pi² avec circuit d'eau intérieur et extérieur", "Plage de lagon, terrasses et picuzzi privé", "Conciergerie et réception hôtelière 5★", "Sécurité 24 h", "Accès privilégié au Pearl Beach Club", "Kayak, restaurants, piscines et sport bar", "Clinique sportive, centre de conditionnement et jardins", "Accès au golf, ascenseurs et stationnement", "Accès à toutes les commodités de la phase 1", "Tarifs préférentiels et réservations prioritaires au golf"],
+   "location": [["Plage", "5 min"], ["Pearl Beach Club et Bávaro Adventure Park", "quelques minutes"], ["Aéroport international de Punta Cana", "moins de 12 min"]]
+@@ -87,9 +88,9 @@ P = [
+   "payment_plans": [{"name": "Plan du promoteur", "steps": [[20, "Signature"], [40, "Pendant la construction"], [40, "À la livraison"]]}],
+   "payment_notes": [],
+   "documents": [
+-    {"kind": "pdf", "title": "Catalogue officiel AC Residences (anglais)", "detail": "60 pages · master plan p. 10 · plans de chaque typologie p. 43-57 · programme ONVIA p. 58-59", "url": "https://acresidencescapcana.com/wp-content/uploads/2026/07/ENG-Catalogo-AC-Residences-by-Marriott-Cap-Cana.pdf", "size": "3,3 Mo"},
+-    {"kind": "plan", "title": "Master plan & typologies", "detail": "Directement dans le catalogue, page 10", "url": "https://acresidencescapcana.com/wp-content/uploads/2026/07/ENG-Catalogo-AC-Residences-by-Marriott-Cap-Cana.pdf#page=10"},
+-    {"kind": "pdf", "title": "Catálogo oficial (espagnol)", "detail": "Version espagnole du catalogue", "url": "https://acresidencescapcana.com/wp-content/uploads/2026/06/ESP-Catalogo-AC-Residences-by-Marriott-CapCana_.pdf", "size": "3,2 Mo"}],
++    {"kind": "pdf", "title": "Catalogue officiel AC Residences (anglais)", "detail": "60 pages · master plan p. 10 · plans de chaque typologie p. 43-57 · programme ONVIA p. 58-59", "url": DOCS + "ac-residences-catalogue-en.pdf", "size": "3,3 Mo"},
++    {"kind": "plan", "title": "Master plan & typologies", "detail": "Directement dans le catalogue, page 10", "url": DOCS + "ac-residences-catalogue-en.pdf#page=10"},
++    {"kind": "pdf", "title": "Catálogo oficial (espagnol)", "detail": "Version espagnole du catalogue", "url": DOCS + "ac-residences-catalogo-es.pdf", "size": "3,2 Mo"}],
+   "amenities": ["Piscine avec solarium", "Restaurant et bar", "Owner's Lounge et VIP Lounge", "Rooftop", "Gym", "Espace coworking", "Media Room", "Kids Club", "Salle d'événements", "Sécurité 24/7", "Services hôteliers 5★ à domicile (ONVIA)"],
+   "location": [["Plage Juanillo", "à quelques pas"], ["Golf de Cap Cana", "en face"], ["Marina et aéroport international", "quelques minutes"]]
+  },
+@@ -116,6 +117,8 @@ P = [
+  },
+ ]
+ 
++exec(open(Path(__file__).with_name("feed_v3_additions.py"), encoding="utf-8").read())
++
+ import os
+ from datetime import datetime
+ from zoneinfo import ZoneInfo
+@@ -123,8 +126,9 @@ _now = datetime.now(ZoneInfo("America/Toronto"))
+ _MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+ UPDATED_AT = os.environ.get("FEED_UPDATED_AT") or _now.isoformat(timespec="seconds")
+ UPDATED_LABEL = os.environ.get("FEED_UPDATED_LABEL") or f"{_now.day}{'er' if _now.day == 1 else ''} {_MOIS[_now.month - 1]} {_now.year}"
+-feed = {"version": 2, "updated_at": UPDATED_AT, "updated_label": UPDATED_LABEL,
+-        "source": "Portail Sunset Advisor (1er déc. 2026), brochures officielles et pages publiques vérifiées le 3 déc. 2026",
++feed = {"version": 2, "schema": 3,  # version reste 2 : le Worker n'accepte que version 2 au PUT; schema 3 = plans, docs hébergés, 9 projets
++        "updated_at": UPDATED_AT, "updated_label": UPDATED_LABEL,
++        "source": "Portail Sunset Advisor (1er déc. 2026), brochures officielles et pages publiques vérifiées les 3 et 4 déc. 2026",
+         "disclaimer": "Prix et disponibilités sujets à changement sans préavis; Mathieu confirme l'unité, le prix et le plan de paiement par écrit avant toute réservation.",
+         "projects": P}
+ js = json.dumps(feed, ensure_ascii=False, separators=(",", ":"))
+diff --git a/site-mathieu-cf-enrichi/tools/check_feed.py b/site-mathieu-v3-staging/tools/check_feed.py
+index f2ffbd7..02ac353 100644
+--- a/site-mathieu-cf-enrichi/tools/check_feed.py
++++ b/site-mathieu-v3-staging/tools/check_feed.py
+@@ -1,11 +1,16 @@
+ #!/usr/bin/env python3
+ """Contrôle du flux projects-live.json (lecture seule, GET publics uniquement).
+ 1) Chaque lien de document doit répondre HTTP 200 sans mur de connexion (PDF = application/pdf).
++   v3 : les liens relatifs (assets/docs/…, plans assets/v3/…) sont vérifiés sur le disque (vrai PDF = en-tête %PDF,
++   image non vide) et, si FEED_BASE est défini (ex. http://127.0.0.1:8765/), en HTTP 200 sur ce serveur.
++   Aucun texte « alterestate » ne doit apparaître dans les fichiers publiés (hors tools/).
+ 2) Compare le prix d'entrée / maximum aux valeurs publiques AlterEstate en direct (min_sale / max_sale).
+ Code de sortie 1 si un lien casse ou si un prix diverge : la mise à jour du flux est alors retenue pour validation."""
+-import json, re, subprocess, sys
++import json, os, re, subprocess, sys
+ from pathlib import Path
+-FEED = Path(__file__).resolve().parent.parent / "projects-live.json"
++ROOT = Path(__file__).resolve().parent.parent
++FEED = ROOT / "projects-live.json"
++BASE = os.environ.get("FEED_BASE", "")
+ ALTER = {"sun-garden": "sun-garden", "moon-garden-2": "moon-garden-2", "ac-residences": "ac-residences-by-marriott-cap-cana"}
+ UA = "Mozilla/5.0 (compatible; sunset-feed-check; read-only GET)"
+ def get(url):
+@@ -13,9 +18,26 @@ def get(url):
+     code, ctype, eff = (p.stdout.split("|") + ["", "", ""])[:3]
+     return code, ctype, eff, Path("/tmp/_feed_chk").read_bytes() if Path("/tmp/_feed_chk").exists() else b""
+ feed = json.loads(FEED.read_text("utf-8")); bad = 0; seen = {}
++def local(url, pdf):
++    fp = ROOT / url
++    ok = fp.is_file() and fp.stat().st_size > 1000 and (not pdf or fp.read_bytes()[:5] == b"%PDF-")
++    code, ctype = ("200" if ok else "404"), ("application/pdf" if pdf else "image/webp")
++    if ok and BASE:
++        code, ctype, _, body = get(BASE + url)
++        ok = code == "200" and (not pdf or ("pdf" in ctype and body[:5] == b"%PDF-"))
++    return ok, code, ctype
+ for pr in feed["projects"]:
++    for pl in pr.get("plans", []):
++        for k in ("src", "thumb"):
++            if pl[k] not in seen:
++                seen[pl[k]] = local(pl[k], False)
++            ok, code, ctype = seen[pl[k]]; bad += not ok
++            if not ok or k == "src":
++                print(("OK " if ok else "KO ") + f"{pr['id']:<14} {code} plan  {pl[k]}")
+     for d in pr.get("documents", []):
+         url = d["url"].split("#")[0]
++        if url not in seen and not re.match(r"https?:", url):
++            seen[url] = local(url, url.endswith(".pdf"))
+         if url not in seen:
+             code, ctype, eff, body = get(url)
+             login = "accounts.google.com" in eff or b"ServiceLogin" in body[:200000]
+@@ -35,5 +57,9 @@ for pr in feed["projects"]:
+             same = round(v["min_sale"]) == lo and round(v["max_sale"]) == hi
+             bad += not same
+             print(("OK " if same else "ÉCART ") + f"{pr['id']:<14} AlterEstate en direct {v['min_sale']:.0f}–{v['max_sale']:.0f} / flux {lo}–{hi}")
++hits = [str(p.relative_to(ROOT)) for p in ROOT.rglob("*") if p.is_file() and p.suffix in (".html", ".js", ".json", ".css", ".xml", ".txt")
++        and "tools" not in p.relative_to(ROOT).parts and "alterestate" in p.read_text("utf-8", "ignore").lower()]
++bad += len(hits)
++print(("KO " if hits else "OK ") + "aucun texte « alterestate » dans les fichiers publiés" + (f" : {hits}" if hits else ""))
+ print("RÉSULTAT :", "tout est conforme" if not bad else f"{bad} point(s) à valider")
+ sys.exit(1 if bad else 0)
+diff --git a/site-mathieu-cf-enrichi/projects-live.json b/site-mathieu-v3-staging/projects-live.json
+index 8f9d7e9..601689b 100644
+--- a/site-mathieu-cf-enrichi/projects-live.json
++++ b/site-mathieu-v3-staging/projects-live.json
+@@ -1,8 +1,9 @@
+ {
+  "version": 2,
+- "updated_at": "2026-12-03T21:24:44-05:00",
+- "updated_label": "3 décembre 2026",
+- "source": "Portail Sunset Advisor (1er déc. 2026), brochures officielles et pages publiques vérifiées le 3 déc. 2026",
++ "schema": 3,
++ "updated_at": "2026-12-04T08:29:20-05:00",
++ "updated_label": "4 décembre 2026",
++ "source": "Portail Sunset Advisor (1er déc. 2026), brochures officielles et pages publiques vérifiées les 3 et 4 déc. 2026",
+  "disclaimer": "Prix et disponibilités sujets à changement sans préavis; Mathieu confirme l'unité, le prix et le plan de paiement par écrit avant toute réservation.",
+  "projects": [
+   {
+@@ -38,7 +39,7 @@
+      ],
+      "available": 12,
+      "total": 35,
+-     "note": "Types 1A à 1C"
++     "note": "Types 1A à 1C · Dispo aux étages 3 (5), 4 (4) et 5 (3)"
+     },
+     {
+      "label": "2 chambres",
+@@ -57,7 +58,7 @@
+      ],
+      "available": 92,
+      "total": 152,
+-     "note": "Types 2A à 2F, dont 2C Plus"
++     "note": "Types 2A à 2F, dont 2C Plus · Dispo aux étages 1 (18), 2 (38), 3 (20), 4 (7) et 5 (9)"
+     },
+     {
+      "label": "3 chambres",
+@@ -76,14 +77,16 @@
+      ],
+      "available": 9,
+      "total": 16,
+-     "note": "Types 3A à 3C"
++     "note": "Types 3A à 3C · Dispo aux étages 1 (2), 2 (1), 3 (2) et 4 (4)"
+     }
+    ],
+    "unit_options": [
+     "Unités swim-up avec accès direct à la piscine",
+     "Penthouses avec terrasse panoramique",
+     "Unités de coin lumineuses",
+-    "Condos avec picuzzi privé"
++    "Condos avec picuzzi privé",
++    "Unité d'entrée : B508, 5e étage, 377 pi² + 54 pi² de terrasse, 159 500 $ US (Advisor, 1er déc. 2026)",
++    "13 plans de typologies (1A à 1C, 2A à 2F dont 2C Plus, 3A à 3C) : onglet Documents & plans"
+    ],
+    "payment_plans": [
+     {
+@@ -110,14 +113,14 @@
+      "kind": "pdf",
+      "title": "Brochure officielle Sun Garden",
+      "detail": "51 pages · master plan p. 4 et 29 · plans des étages p. 30-34 · plans de chaque typologie p. 36-48",
+-     "url": "https://www.sunsetrealestate.ca/wp-content/uploads/2025/03/Brochure-Sun-Garden.pdf",
++     "url": "assets/docs/sun-garden-brochure.pdf",
+      "size": "5,8 Mo"
+     },
+     {
+      "kind": "plan",
+      "title": "Master plan & plans d'unités",
+      "detail": "Directement dans la brochure, page 29",
+-     "url": "https://www.sunsetrealestate.ca/wp-content/uploads/2025/03/Brochure-Sun-Garden.pdf#page=29"
++     "url": "assets/docs/sun-garden-brochure.pdf#page=29"
+     },
+     {
+      "kind": "3d",
+@@ -163,6 +166,107 @@
+      "Aéroport international de Punta Cana",
+      "10 min"
+     ]
++   ],
++   "city": "Punta Cana",
++   "country": "République dominicaine",
++   "sector": "Coral Golf Resort · Bávaro / Cabeza de Toro",
++   "location_source": "Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026",
++   "plans": [
++    {
++     "title": "Master plan Sun Garden",
++     "src": "assets/v3/sun-garden/plan-01.webp",
++     "thumb": "assets/v3/sun-garden/plan-01-480.webp"
++    },
++    {
++     "title": "Plan du 1er niveau · réception, piscine, pool bar",
++     "src": "assets/v3/sun-garden/plan-02.webp",
++     "thumb": "assets/v3/sun-garden/plan-02-480.webp"
++    },
++    {
++     "title": "Plan du 2e niveau",
++     "src": "assets/v3/sun-garden/plan-03.webp",
++     "thumb": "assets/v3/sun-garden/plan-03-480.webp"
++    },
++    {
++     "title": "Plan du 3e niveau",
++     "src": "assets/v3/sun-garden/plan-04.webp",
++     "thumb": "assets/v3/sun-garden/plan-04-480.webp"
++    },
++    {
++     "title": "Plan du 4e niveau",
++     "src": "assets/v3/sun-garden/plan-05.webp",
++     "thumb": "assets/v3/sun-garden/plan-05-480.webp"
++    },
++    {
++     "title": "Plan du 5e niveau · restaurant, coworking, gym, spa",
++     "src": "assets/v3/sun-garden/plan-06.webp",
++     "thumb": "assets/v3/sun-garden/plan-06-480.webp"
++    },
++    {
++     "title": "1 chambre · type 1A · 56,36 m² total",
++     "src": "assets/v3/sun-garden/plan-07.webp",
++     "thumb": "assets/v3/sun-garden/plan-07-480.webp"
++    },
++    {
++     "title": "1 chambre · type 1B",
++     "src": "assets/v3/sun-garden/plan-08.webp",
++     "thumb": "assets/v3/sun-garden/plan-08-480.webp"
++    },
++    {
++     "title": "1 chambre · type 1C",
++     "src": "assets/v3/sun-garden/plan-09.webp",
++     "thumb": "assets/v3/sun-garden/plan-09-480.webp"
++    },
++    {
++     "title": "2 chambres · type 2A · 96,22 m² total",
++     "src": "assets/v3/sun-garden/plan-10.webp",
++     "thumb": "assets/v3/sun-garden/plan-10-480.webp"
++    },
++    {
++     "title": "2 chambres · type 2B · 105,12 m² total",
++     "src": "assets/v3/sun-garden/plan-11.webp",
++     "thumb": "assets/v3/sun-garden/plan-11-480.webp"
++    },
++    {
++     "title": "2 chambres · type 2C · 134,21 m² total",
++     "src": "assets/v3/sun-garden/plan-12.webp",
++     "thumb": "assets/v3/sun-garden/plan-12-480.webp"
++    },
++    {
++     "title": "2 chambres · type 2C Plus · 160,84 m² total",
++     "src": "assets/v3/sun-garden/plan-13.webp",
++     "thumb": "assets/v3/sun-garden/plan-13-480.webp"
++    },
++    {
++     "title": "2 chambres · type 2D",
++     "src": "assets/v3/sun-garden/plan-14.webp",
++     "thumb": "assets/v3/sun-garden/plan-14-480.webp"
++    },
++    {
++     "title": "2 chambres · type 2E",
++     "src": "assets/v3/sun-garden/plan-15.webp",
++     "thumb": "assets/v3/sun-garden/plan-15-480.webp"
++    },
++    {
++     "title": "2 chambres · type 2F",
++     "src": "assets/v3/sun-garden/plan-16.webp",
++     "thumb": "assets/v3/sun-garden/plan-16-480.webp"
++    },
++    {
++     "title": "3 chambres · type 3A · 115,05 m² total",
++     "src": "assets/v3/sun-garden/plan-17.webp",
++     "thumb": "assets/v3/sun-garden/plan-17-480.webp"
++    },
++    {
++     "title": "3 chambres · type 3B",
++     "src": "assets/v3/sun-garden/plan-18.webp",
++     "thumb": "assets/v3/sun-garden/plan-18-480.webp"
++    },
++    {
++     "title": "3 chambres · type 3C",
++     "src": "assets/v3/sun-garden/plan-19.webp",
++     "thumb": "assets/v3/sun-garden/plan-19-480.webp"
++    }
+    ]
+   },
+   {
+@@ -241,7 +345,8 @@
+    ],
+    "unit_options": [
+     "Casier privé en option : 3,55 m² dès 8 500 $ US, jusqu'à 4,94 m² pour 12 250 $ US",
+-    "Face à la fin des trous 1 et 10 du golf"
++    "Face à la fin des trous 1 et 10 du golf",
++    "7 plans de typologies (A à G) : onglet Documents & plans"
+    ],
+    "payment_plans": [
+     {
+@@ -300,14 +405,14 @@
+      "kind": "pdf",
+      "title": "Brochure officielle Azzure at Coral Golf",
+      "detail": "49 pages · CONFOTUR p. 6 · Coral Golf Resort p. 17-23 · plans des 7 types d'unités p. 31-38 · plans de paiement p. 46-48",
+-     "url": "https://www.sunsetrealestate.ca/wp-content/uploads/2026/02/Brochure-Azzure-at-Coral-Golf.pdf",
++     "url": "assets/docs/azzure-brochure.pdf",
+      "size": "15,8 Mo"
+     },
+     {
+      "kind": "plan",
+      "title": "Plans des unités (types A à G)",
+      "detail": "Directement dans la brochure, page 31",
+-     "url": "https://www.sunsetrealestate.ca/wp-content/uploads/2026/02/Brochure-Azzure-at-Coral-Golf.pdf#page=31"
++     "url": "assets/docs/azzure-brochure.pdf#page=31"
+     },
+     {
+      "kind": "3d",
+@@ -347,6 +452,62 @@
+      "Aéroport international de Punta Cana",
+      "10 min"
+     ]
++   ],
++   "city": "Punta Cana",
++   "country": "République dominicaine",
++   "sector": "Coral Golf Resort · Cabeza de Toro",
++   "location_source": "Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026",
++   "plans": [
++    {
++     "title": "Type A · 1 chambre · dès 409 pi²",
++     "src": "assets/v3/azzure/plan-01.webp",
++     "thumb": "assets/v3/azzure/plan-01-480.webp"
++    },
++    {
++     "title": "Type B · 1 chambre · dès 549 pi²",
++     "src": "assets/v3/azzure/plan-02.webp",
++     "thumb": "assets/v3/azzure/plan-02-480.webp"
++    },
++    {
++     "title": "Type C · 2 chambres · dès 700 pi²",
++     "src": "assets/v3/azzure/plan-03.webp",
++     "thumb": "assets/v3/azzure/plan-03-480.webp"
++    },
++    {
++     "title": "Type D · 2 chambres · dès 742 pi²",
++     "src": "assets/v3/azzure/plan-04.webp",
++     "thumb": "assets/v3/azzure/plan-04-480.webp"
++    },
++    {
++     "title": "Type E · 2 chambres + salle à manger · dès 1 173 pi²",
++     "src": "assets/v3/azzure/plan-05.webp",
++     "thumb": "assets/v3/azzure/plan-05-480.webp"
++    },
++    {
++     "title": "Type F · 2 chambres · dès 958 pi²",
++     "src": "assets/v3/azzure/plan-06.webp",
++     "thumb": "assets/v3/azzure/plan-06-480.webp"
++    },
++    {
++     "title": "Type G · 3 chambres · dès 1 313 pi²",
++     "src": "assets/v3/azzure/plan-07.webp",
++     "thumb": "assets/v3/azzure/plan-07-480.webp"
++    },
++    {
++     "title": "Plan de paiement 1",
++     "src": "assets/v3/azzure/plan-08.webp",
++     "thumb": "assets/v3/azzure/plan-08-480.webp"
++    },
++    {
++     "title": "Plan de paiement 2",
++     "src": "assets/v3/azzure/plan-09.webp",
++     "thumb": "assets/v3/azzure/plan-09-480.webp"
++    },
++    {
++     "title": "Plan de paiement 3",
++     "src": "assets/v3/azzure/plan-10.webp",
++     "thumb": "assets/v3/azzure/plan-10-480.webp"
++    }
+    ]
+   },
+   {
+@@ -398,7 +559,7 @@
+      ],
+      "available": 47,
+      "total": 90,
+-     "note": "Configuration lock-off possible"
++     "note": "Configuration lock-off possible · Dispo aux étages 1 (2), 2 (16), 3 (9), 4 (12) et 5 (8)"
+     },
+     {
+      "label": "3 chambres",
+@@ -417,14 +578,15 @@
+      ],
+      "available": 6,
+      "total": 9,
+-     "note": "Configuration lock-off possible"
++     "note": "Configuration lock-off possible · Dispo aux étages 2 (1), 3 (3), 4 (1) et 5 (1)"
+     }
+    ],
+    "unit_options": [
+     "Piscine privée (picuzzi) pour chaque unité aux étages",
+     "Résidences swim-out au rez-de-chaussée",
+     "Vue sur le lagon ou sur le golf",
+-    "Usage personnel annuel et échanges de séjours (Sanctuary Club)"
++    "Usage personnel annuel et échanges de séjours (Sanctuary Club)",
++    "Plans par unité chez le promoteur (B110, B210, A206, A202, A201, B102, A211, B114) : Mathieu vous les envoie"
+    ],
+    "payment_plans": [
+     {
+@@ -451,14 +613,14 @@
+      "kind": "pdf",
+      "title": "Brochure officielle Moon Garden 2",
+      "detail": "32 pages · master plan Coral Golf p. 8-9 · master plan Moon Garden p. 15 · commodités p. 16 · spa p. 24",
+-     "url": "https://www.sunsetrealestate.ca/wp-content/uploads/2025/02/Brochure-Moon-Garden-2-skompresowany.pdf",
++     "url": "assets/docs/moon-garden-2-brochure.pdf",
+      "size": "6,1 Mo"
+     },
+     {
+      "kind": "plan",
+      "title": "Master plan Moon Garden (phases 1 et 2)",
+      "detail": "Directement dans la brochure, page 15",
+-     "url": "https://www.sunsetrealestate.ca/wp-content/uploads/2025/02/Brochure-Moon-Garden-2-skompresowany.pdf#page=15"
++     "url": "assets/docs/moon-garden-2-brochure.pdf#page=15"
+     },
+     {
+      "kind": "3d",
+@@ -492,6 +654,27 @@
+      "Aéroport international de Punta Cana",
+      "moins de 12 min"
+     ]
++   ],
++   "city": "Punta Cana",
++   "country": "République dominicaine",
++   "sector": "Coral Golf Resort · Cabeza de Toro",
++   "location_source": "Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026",
++   "plans": [
++    {
++     "title": "Master plan Moon Garden · phases 1 et 2",
++     "src": "assets/v3/moon-garden-2/plan-01.webp",
++     "thumb": "assets/v3/moon-garden-2/plan-01-480.webp"
++    },
++    {
++     "title": "Master plan Coral Golf Resort",
++     "src": "assets/v3/moon-garden-2/plan-02.webp",
++     "thumb": "assets/v3/moon-garden-2/plan-02-480.webp"
++    },
++    {
++     "title": "Commodités du projet",
++     "src": "assets/v3/moon-garden-2/plan-03.webp",
++     "thumb": "assets/v3/moon-garden-2/plan-03-480.webp"
++    }
+    ]
+   },
+   {
+@@ -543,7 +726,7 @@
+      ],
+      "available": 50,
+      "total": 55,
+-     "note": "Avec terrasses, jardins privés ou duplex"
++     "note": "Avec terrasses, jardins privés ou duplex · Étages 1 à 6"
+     },
+     {
+      "label": "3 chambres",
+@@ -562,12 +745,13 @@
+      ],
+      "available": 2,
+      "total": 2,
+-     "note": null
++     "note": "Étages 1 et 4"
+     }
+    ],
+    "unit_options": [
+     "Grandes terrasses, jardins privés et options duplex",
+-    "Vues sur la mer et le golf"
++    "Vues sur la mer et le golf",
++    "15 plans de typologies (106, 107, 201 à 212 dont duplex, 301, 302) : onglet Documents & plans"
+    ],
+    "payment_plans": [
+     {
+@@ -594,20 +778,20 @@
+      "kind": "pdf",
+      "title": "Catalogue officiel AC Residences (anglais)",
+      "detail": "60 pages · master plan p. 10 · plans de chaque typologie p. 43-57 · programme ONVIA p. 58-59",
+-     "url": "https://acresidencescapcana.com/wp-content/uploads/2026/07/ENG-Catalogo-AC-Residences-by-Marriott-Cap-Cana.pdf",
++     "url": "assets/docs/ac-residences-catalogue-en.pdf",
+      "size": "3,3 Mo"
+     },
+     {
+      "kind": "plan",
+      "title": "Master plan & typologies",
+      "detail": "Directement dans le catalogue, page 10",
+-     "url": "https://acresidencescapcana.com/wp-content/uploads/2026/07/ENG-Catalogo-AC-Residences-by-Marriott-Cap-Cana.pdf#page=10"
++     "url": "assets/docs/ac-residences-catalogue-en.pdf#page=10"
+     },
+     {
+      "kind": "pdf",
+      "title": "Catálogo oficial (espagnol)",
+      "detail": "Version espagnole du catalogue",
+-     "url": "https://acresidencescapcana.com/wp-content/uploads/2026/06/ESP-Catalogo-AC-Residences-by-Marriott-CapCana_.pdf",
++     "url": "assets/docs/ac-residences-catalogo-es.pdf",
+      "size": "3,2 Mo"
+     }
+    ],
+@@ -637,6 +821,87 @@
+      "Marina et aéroport international",
+      "quelques minutes"
+     ]
++   ],
++   "city": "Cap Cana",
++   "country": "République dominicaine",
++   "sector": "Face au golf, à quelques pas de la plage Juanillo",
++   "location_source": "Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026",
++   "plans": [
++    {
++     "title": "Master plan · lobby, restaurant, piscine, lounges",
++     "src": "assets/v3/ac-residences/plan-01.webp",
++     "thumb": "assets/v3/ac-residences/plan-01-480.webp"
++    },
++    {
++     "title": "Type 106 · 1 chambre · 76,35 m² int.",
++     "src": "assets/v3/ac-residences/plan-02.webp",
++     "thumb": "assets/v3/ac-residences/plan-02-480.webp"
++    },
++    {
++     "title": "Type 107 · 1 chambre · 77,42 m² int.",
++     "src": "assets/v3/ac-residences/plan-03.webp",
++     "thumb": "assets/v3/ac-residences/plan-03-480.webp"
++    },
++    {
++     "title": "Type 201 · 2 chambres · 109,82 m² int.",
++     "src": "assets/v3/ac-residences/plan-04.webp",
++     "thumb": "assets/v3/ac-residences/plan-04-480.webp"
++    },
++    {
++     "title": "Type 202 · 2 chambres · 113,54 m² int.",
++     "src": "assets/v3/ac-residences/plan-05.webp",
++     "thumb": "assets/v3/ac-residences/plan-05-480.webp"
++    },
++    {
++     "title": "Type 203 · 2 chambres · 111,83 m² int.",
++     "src": "assets/v3/ac-residences/plan-06.webp",
++     "thumb": "assets/v3/ac-residences/plan-06-480.webp"
++    },
++    {
++     "title": "Type 204 · 2 chambres · 111,27 m² int.",
++     "src": "assets/v3/ac-residences/plan-07.webp",
++     "thumb": "assets/v3/ac-residences/plan-07-480.webp"
++    },
++    {
++     "title": "Type 210 · 2 ch. duplex · niveau 0",
++     "src": "assets/v3/ac-residences/plan-08.webp",
++     "thumb": "assets/v3/ac-residences/plan-08-480.webp"
++    },
++    {
++     "title": "Type 210 · 2 ch. duplex · niveau 1",
++     "src": "assets/v3/ac-residences/plan-09.webp",
++     "thumb": "assets/v3/ac-residences/plan-09-480.webp"
++    },
++    {
++     "title": "Type 211 · 2 ch. duplex · niveau 0",
++     "src": "assets/v3/ac-residences/plan-10.webp",
++     "thumb": "assets/v3/ac-residences/plan-10-480.webp"
++    },
++    {
++     "title": "Type 211 · 2 ch. duplex · niveau 1",
++     "src": "assets/v3/ac-residences/plan-11.webp",
++     "thumb": "assets/v3/ac-residences/plan-11-480.webp"
++    },
++    {
++     "title": "Type 212 · 2 ch. duplex · niveau 0",
++     "src": "assets/v3/ac-residences/plan-12.webp",
++     "thumb": "assets/v3/ac-residences/plan-12-480.webp"
++    },
++    {
++     "title": "Type 212 · 2 ch. duplex · niveau 1",
++     "src": "assets/v3/ac-residences/plan-13.webp",
++     "thumb": "assets/v3/ac-residences/plan-13-480.webp"
++    },
++    {
++     "title": "Type 301 · 3 chambres · 153,20 m² int.",
++     "src": "assets/v3/ac-residences/plan-14.webp",
++     "thumb": "assets/v3/ac-residences/plan-14-480.webp"
++    },
++    {
++     "title": "Type 302 · 3 chambres · 142,73 m² int. + jardin",
++     "src": "assets/v3/ac-residences/plan-15.webp",
++     "thumb": "assets/v3/ac-residences/plan-15-480.webp"
++    }
+    ]
+   },
+   {
+@@ -672,7 +937,7 @@
+      ],
+      "available": 46,
+      "total": 193,
+-     "note": "Vue golf"
++     "note": "Vue golf · Étages 1 à 8"
+     },
+     {
+      "label": "2 chambres",
+@@ -691,7 +956,7 @@
+      ],
+      "available": 76,
+      "total": 371,
+-     "note": "Vues plage, golf ou mer; unités de coin convertibles en 3 ch."
++     "note": "Vues plage, golf ou mer; unités de coin convertibles en 3 ch. · Étages 1 à 8"
+     },
+     {
+      "label": "Villa 4 chambres",
+@@ -808,6 +1073,875 @@
+      "Golf Las Iguanas",
+      "sur place"
+     ]
++   ],
++   "city": "Cap Cana",
++   "country": "République dominicaine",
++   "sector": "Golf Las Iguanas · 2,5 min de la plage Juanillo",
++   "location_source": "Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026",
++   "plans": []
++  },
++  {
++   "id": "saumeria",
++   "price_from_usd": 148023,
++   "city": "Tulum",
++   "country": "Mexique",
++   "sector": "SM 003, Calle 8 Norte, 77762 Tulum (Quintana Roo)",
++   "location_source": "Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026",
++   "facts": {
++    "developer": "Onix Living",
++    "status": "Sur plan",
++    "delivery": "À confirmer par le promoteur",
++    "total_units": "234 unités · 2 privadas (Lavanda et Aloe) · communauté de 22 ha",
++    "available_units": 70,
++    "reservation": "Dépôt de 50 000 MXN, inclus dans l'acompte de 30 %",
++    "confotur": null,
++    "rental": "Gestion libre, au choix du propriétaire",
++    "furnished": "Cuisine équipée (four, plaque, hotte, chauffe-eau, placards) · mobilier en option (Actual Studio)"
++   },
++   "inventory_source": "Liste de prix du promoteur · 19 nov. 2026 (portail Sunset du 1er déc. 2026)",
++   "units": [
++    {
++     "label": "1 chambre",
++     "bedrooms": 1,
++     "sqft": [
++      549,
++      549
++     ],
++     "m2": [
++      51,
++      51
++     ],
++     "price_usd": [
++      148023,
++      165807
++     ],
++     "available": 4,
++     "total": 6,
++     "note": "Condo"
++    },
++    {
++     "label": "2 chambres",
++     "bedrooms": 2,
++     "sqft": [
++      753,
++      926
++     ],
++     "m2": [
++      70,
++      86
++     ],
++     "price_usd": [
++      158296,
++      203102
++     ],
++     "available": 49,
++     "total": 144,
++     "note": "Condo tour A, duplex rooftop ou duplex garden"
++    },
++    {
++     "label": "3 chambres",
++     "bedrooms": 3,
++     "sqft": [
++      1358,
++      1358
++     ],
++     "m2": [
++      126,
++      126
++     ],
++     "price_usd": [
++      322993,
++      322993
++     ],
++     "available": 2,
++     "total": 27,
++     "note": "Maisons Lavanda · jardin de 95 m²"
++    },
++    {
++     "label": "Villa 4 chambres",
++     "bedrooms": 4,
++     "sqft": [
++      1914,
++      1914
++     ],
++     "m2": [
++      178,
++      178
++     ],
++     "price_usd": [
++      400743,
++      602190
++     ],
++     "available": 15,
++     "total": 57,
++     "note": "Villas Palo Santo (privada Aloe) · piscine privée · terrasse 22,35 m² · jardin 176 à 378 m²"
++    }
++   ],
++   "unit_options": [
++    "Environ 45 % d'espaces verts",
++    "Cénotes naturels protégés dans la communauté",
++    "Services enfouis, communauté privée et sécurisée"
++   ],
++   "payment_plans": [
++    {
++     "name": "Plan du promoteur",
++     "steps": [
++      [
++       30,
++       "Acompte (dépôt de 50 000 MXN inclus)"
++      ],
++      [
++       40,
++       "Pendant la construction"
++      ],
++      [
++       30,
++       "À la livraison"
++      ]
++     ]
++    }
++   ],
++   "payment_notes": [
++    "Prix affichés en $ US par le portail Sunset (liste du promoteur en pesos mexicains) : Mathieu confirme le montant exact au moment de réserver."
++   ],
++   "documents": [
++    {
++     "kind": "pdf",
++     "title": "Brochure officielle Saumeria",
++     "detail": "Présentation complète des privadas Lavanda et Aloe",
++     "url": "assets/docs/saumeria-brochure.pdf",
++     "size": "14,0 Mo"
++    },
++    {
++     "kind": "3d",
++     "title": "Visite virtuelle 360°",
++     "detail": "Visite immersive du promoteur",
++     "url": "https://kuula.co/share/5kqrY/collection/7JCDy?logo=0&info=0&fs=1&vr=1&initload=0&thumbs=1"
++    }
++   ],
++   "plans": [
++    {
++     "title": "Plan d'ensemble Saumeria · vue aérienne",
++     "src": "assets/v3/saumeria/plan-01.webp",
++     "thumb": "assets/v3/saumeria/plan-01-480.webp"
++    }
++   ],
++   "documents_note": "Les plans détaillés de chaque modèle (condo, duplex, maison Lavanda, villa Palo Santo) sont remis par le promoteur. Mathieu vous les envoie directement, sans engagement.",
++   "amenities": [
++    "Piscine olympique et piscines de privada",
++    "Cénotes naturels avec stalactites, pour la baignade",
++    "Gym climatisé",
++    "Clubhouse avec restaurant et sport bar",
++    "Tennis, padel et multi-terrain",
++    "Piste d'athlétisme",
++    "Cinéma extérieur",
++    "Espace coworking",
++    "Zone commerciale",
++    "Barbecue et zone détente",
++    "Aire de jeux, skate park et parc pour chiens"
++   ],
++   "location": [
++    [
++     "Gare du Train Maya",
++     "à proximité"
++    ],
++    [
++     "Aéroport international de Tulum",
++     "à proximité"
++    ],
++    [
++     "Centre-ville de Tulum et centres commerciaux",
++     "à proximité"
++    ],
++    [
++     "Plages de la mer des Caraïbes",
++     "à proximité"
++    ]
++   ]
++  },
++  {
++   "id": "aldea-savia",
++   "price_from_usd": 144283,
++   "city": "Tulum",
++   "country": "Mexique",
++   "sector": "Quinta Avenida, C. 5 Bis Norte, Tumben Kaa",
++   "location_source": "Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026",
++   "facts": {
++    "developer": "Onix Living",
++    "status": "Phase 1 livrée · phase 2 disponible · phase 3 en prévente",
++    "delivery": "Phase 2 : disponible · phase 3 : à confirmer par le promoteur",
++    "total_units": "4 phases sur 10 ha · 44 unités à la liste de prix actuelle",
++    "available_units": 42,
++    "reservation": "Non publiée (Mathieu confirme)",
++    "confotur": null,
++    "rental": "À confirmer avec Mathieu",
++    "furnished": "Mobilier haut de gamme offert en option"
++   },
++   "inventory_source": "Liste de prix du promoteur · 18 nov. 2026 (portail Sunset du 1er déc. 2026)",
++   "units": [
++    {
++     "label": "1 chambre",
++     "bedrooms": 1,
++     "sqft": [
++      628,
++      705
++     ],
++     "m2": [
++      58,
++      65
++     ],
++     "price_usd": [
++      144283,
++      147924
++     ],
++     "available": 15,
++     "total": 15,
++     "note": "Condos des tours H et M"
++    },
++    {
++     "label": "2 chambres",
++     "bedrooms": 2,
++     "sqft": [
++      861,
++      947
++     ],
++     "m2": [
++      80,
++      88
++     ],
++     "price_usd": [
++      175182,
++      233870
++     ],
++     "available": 14,
++     "total": 15,
++     "note": "Duplex Chaca Roof (rooftop) ou Chaca Garden (jardin)"
++    },
++    {
++     "label": "3 chambres",
++     "bedrooms": 3,
++     "sqft": [
++      2675,
++      2675
++     ],
++     "m2": [
++      249,
++      249
++     ],
++     "price_usd": [
++      285324,
++      285324
++     ],
++     "available": 13,
++     "total": 14,
++     "note": "Maisons Tamay (phase 3) · 3,5 salles de bain · 2 niveaux · certifiées EDGE"
++    }
++   ],
++   "unit_options": [
++    "Certification EDGE : 22 % d'énergie, 34 % d'eau et 62 % d'énergie grise en moins qu'un projet local de référence",
++    "Prototypes Aralia, Dracena, Chaca et Tamay : plans dans l'onglet Documents & plans"
++   ],
++   "payment_plans": [],
++   "payment_notes": [
++    "Le plan de paiement n'est pas publié par le promoteur : Mathieu vous transmet les modalités à jour, par écrit."
++   ],
++   "documents": [
++    {
++     "kind": "pdf",
++     "title": "Brochure officielle Aldea Savia",
++     "detail": "20 pages · master plan p. 4 · prototypes et plans p. 6-16 · commodités p. 20",
++     "url": "assets/docs/aldea-savia-brochure.pdf",
++     "size": "18,0 Mo"
++    },
++    {
++     "kind": "plan",
++     "title": "Master plan (phases 1 à 3)",
++     "detail": "Directement dans la brochure, page 4",
++     "url": "assets/docs/aldea-savia-brochure.pdf#page=4"
++    }
++   ],
++   "plans": [
++    {
++     "title": "Master plan · phases 1, 2 et 3",
++     "src": "assets/v3/aldea-savia/plan-01.webp",
++     "thumb": "assets/v3/aldea-savia/plan-01-480.webp"
++    },
++    {
++     "title": "Maison Tamay · 3 chambres · 2 675 pi²",
++     "src": "assets/v3/aldea-savia/plan-02.webp",
++     "thumb": "assets/v3/aldea-savia/plan-02-480.webp"
++    },
++    {
++     "title": "Chaca Garden · 2 chambres · 946 pi²",
++     "src": "assets/v3/aldea-savia/plan-03.webp",
++     "thumb": "assets/v3/aldea-savia/plan-03-480.webp"
++    },
++    {
++     "title": "Chaca Roof · 2 chambres · rooftop",
++     "src": "assets/v3/aldea-savia/plan-04.webp",
++     "thumb": "assets/v3/aldea-savia/plan-04-480.webp"
++    },
++    {
++     "title": "Aralia type C · 1 chambre",
++     "src": "assets/v3/aldea-savia/plan-05.webp",
++     "thumb": "assets/v3/aldea-savia/plan-05-480.webp"
++    },
++    {
++     "title": "Aralia type D · 1 chambre",
++     "src": "assets/v3/aldea-savia/plan-06.webp",
++     "thumb": "assets/v3/aldea-savia/plan-06-480.webp"
++    },
++    {
++     "title": "Dracena type A · studio",
++     "src": "assets/v3/aldea-savia/plan-07.webp",
++     "thumb": "assets/v3/aldea-savia/plan-07-480.webp"
++    },
++    {
++     "title": "Commodités et services",
++     "src": "assets/v3/aldea-savia/plan-08.webp",
++     "thumb": "assets/v3/aldea-savia/plan-08-480.webp"
++    }
++   ],
++   "amenities": [
++    "Piscine résidentielle avec couloir de nage (30 × 3 m)",
++    "Piscine à débordement panoramique",
++    "Piscine pour enfants",
++    "2 gyms climatisés",
++    "Barbecue et pergola",
++    "Aire de hamacs",
++    "Salle de réunion",
++    "Aire de jeux et parc pour chiens",
++    "Stationnement visiteurs et vélos"
++   ],
++   "location": [
++    [
++     "Quinta Avenida de Tulum",
++     "sur place"
++    ],
++    [
++     "Gare du Train Maya",
++     "à proximité"
++    ],
++    [
++     "Aéroport international de Tulum",
++     "à proximité"
++    ],
++    [
++     "Cénotes et plages de Tulum",
++     "à proximité"
++    ]
++   ]
++  },
++  {
++   "id": "the-court",
++   "price_from_usd": 339416,
++   "city": "Carvoeiro (Lagoa, Algarve)",
++   "country": "Portugal",
++   "sector": "Salicos, Carvoeiro",
++   "location_source": "Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026",
++   "facts": {
++    "developer": "Carvoeiro Branco",
++    "status": "Sur plan (construction lancée en nov. 2024 selon le promoteur)",
++    "delivery": "4e trimestre 2026 annoncé par le promoteur · à confirmer",
++    "total_units": "104 appartements · 2 immeubles (58 à la liste de prix actuelle)",
++    "available_units": 18,
++    "reservation": "Non publiée (Mathieu confirme)",
++    "confotur": null,
++    "rental": "Pool locatif Prime Resorts : 80 % des revenus locatifs (hors TVA), versés chaque trimestre",
++    "furnished": "Entièrement meublé (Georgia Design)"
++   },
++   "inventory_source": "Liste de prix du promoteur · 5 oct. 2026 (portail Sunset du 1er déc. 2026 · prix convertis d'euros en $ US par le portail)",
++   "units": [
++    {
++     "label": "Studio (T0)",
++     "bedrooms": 0,
++     "sqft": [
++      418,
++      480
++     ],
++     "m2": [
++      39,
++      45
++     ],
++     "price_usd": [
++      339416,
++      465328
++     ],
++     "available": 12,
++     "total": 27,
++     "note": "Étages 0 à 2 · orientés nord ou sud"
++    },
++    {
++     "label": "1 chambre (T1)",
++     "bedrooms": 1,
++     "sqft": [
++      0,
++      0
++     ],
++     "m2": [
++      0,
++      0
++     ],
++     "price_usd": null,
++     "available": 0,
++     "total": 13,
++     "note": "Épuisé"
++    },
++    {
++     "label": "2 chambres (T2)",
++     "bedrooms": 2,
++     "sqft": [
++      960,
++      960
++     ],
++     "m2": [
++      89,
++      89
++     ],
++     "price_usd": [
++      640511,
++      875912
++     ],
++     "available": 6,
++     "total": 18,
++     "note": "Étages 0 à 2 · majoritairement orientés sud"
++    }
++   ],
++   "unit_options": [
++    "Terrasses sur le toit avec jacuzzi pour les unités des étages supérieurs",
++    "Jardins privatifs pour certaines unités au rez-de-chaussée",
++    "Vues sur les montagnes de Monchique et sur la mer"
++   ],
++   "payment_plans": [],
++   "payment_notes": [
++    "Rendement garanti de 5 % par année pendant les 3 premières années, géré par Prime Resorts (selon le promoteur).",
++    "Jusqu'à 8 semaines d'usage personnel par année, plus des semaines bonis.",
++    "Le plan de paiement n'est pas publié : Mathieu vous transmet les modalités à jour, par écrit."
++   ],
++   "documents": [
++    {
++     "kind": "pdf",
++     "title": "Brochure officielle The Court",
++     "detail": "52 pages · plan du site p. 24 · studios T0 p. 28-31 · T1 p. 32-35 · T2 p. 36-39 · rendement p. 48",
++     "url": "assets/docs/the-court-brochure.pdf",
++     "size": "20,7 Mo"
++    },
++    {
++     "kind": "plan",
++     "title": "Plan du site et des commodités",
++     "detail": "Directement dans la brochure, page 24",
++     "url": "assets/docs/the-court-brochure.pdf#page=24"
++    }
++   ],
++   "plans": [
++    {
++     "title": "Plan du site · 2 immeubles et commodités",
++     "src": "assets/v3/the-court/plan-01.webp",
++     "thumb": "assets/v3/the-court/plan-01-480.webp"
++    },
++    {
++     "title": "T0 · studio · jusqu'à 80 m²",
++     "src": "assets/v3/the-court/plan-02.webp",
++     "thumb": "assets/v3/the-court/plan-02-480.webp"
++    },
++    {
++     "title": "T1 · 1 chambre · jusqu'à 157 m²",
++     "src": "assets/v3/the-court/plan-03.webp",
++     "thumb": "assets/v3/the-court/plan-03-480.webp"
++    },
++    {
++     "title": "T2 · 2 chambres · jusqu'à 178 m²",
++     "src": "assets/v3/the-court/plan-04.webp",
++     "thumb": "assets/v3/the-court/plan-04-480.webp"
++    },
++    {
++     "title": "Carte de situation · The Court",
++     "src": "assets/v3/the-court/plan-05.webp",
++     "thumb": "assets/v3/the-court/plan-05-480.webp"
++    }
++   ],
++   "amenities": [
++    "Piscines intérieure et extérieure, piscine pour enfants",
++    "Centre de mieux-être : gym Algarve Health Club®, sauna, massothérapie",
++    "4 terrains de padel",
++    "Terrain multisports (basketball, volleyball, pickleball)",
++    "Restaurant et bar",
++    "Conciergerie",
++    "Navette gratuite vers la plage",
++    "Location de vélos à l'année",
++    "Aires de jeux et jeux d'eau pour enfants"
++   ],
++   "location": [
++    [
++     "Plages et falaises de Carvoeiro",
++     "navette gratuite"
++    ],
++    [
++     "Gare d'Estômbar",
++     "6,6 km"
++    ],
++    [
++     "Aéroport international de Faro",
++     "45 min"
++    ]
++   ]
++  },
++  {
++   "id": "primelife",
++   "price_from_usd": 640511,
++   "city": "Carvoeiro (Lagoa, Algarve)",
++   "country": "Portugal",
++   "sector": "Carvoeiro · 750 m de la plage",
++   "location_source": "Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026",
++   "facts": {
++    "developer": "Carvoeiro Branco",
++    "status": "Sur plan",
++    "delivery": "À confirmer par le promoteur",
++    "total_units": "30 appartements · 5 blocs (A à E)",
++    "available_units": 10,
++    "reservation": "Non publiée (Mathieu confirme)",
++    "confotur": null,
++    "rental": "Gestion locative clé en main (Prime Resorts)",
++    "furnished": "Entièrement meublé (Georgia Design)"
++   },
++   "inventory_source": "Liste de prix du promoteur · 5 oct. 2026 (portail Sunset du 1er déc. 2026 · prix convertis d'euros en $ US par le portail)",
++   "units": [
++    {
++     "label": "2 chambres (T2)",
++     "bedrooms": 2,
++     "sqft": [
++      1023,
++      1023
++     ],
++     "m2": [
++      95,
++      95
++     ],
++     "price_usd": [
++      640511,
++      722628
++     ],
++     "available": 9,
++     "total": 25,
++     "note": "95 m² habitables · rez-de-chaussée ou 1er étage"
++    },
++    {
++     "label": "3 chambres (T3)",
++     "bedrooms": 3,
++     "sqft": [
++      1292,
++      1292
++     ],
++     "m2": [
++      120,
++      120
++     ],
++     "price_usd": [
++      793796,
++      793796
++     ],
++     "available": 1,
++     "total": 5,
++     "note": "120 m² habitables"
++    }
++   ],
++   "unit_list": {
++    "title": "Les 30 appartements (plans officiels du promoteur)",
++    "columns": [
++     "Appartement",
++     "Type",
++     "Habitable",
++     "Extérieur",
++     "Total"
++    ],
++    "note": "Superficies tirées du cahier de plans 3D/2D du promoteur. La disponibilité de chaque appartement change vite : Mathieu confirme l'unité précise avant toute réservation.",
++    "rows": [
++     [
++      "A1",
++      "T3",
++      "120 m²",
++      "20 m²",
++      "140 m²"
++     ],
++     [
++      "A2",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "A3",
++      "T2",
++      "95 m²",
++      "28 m²",
++      "123 m²"
++     ],
++     [
++      "A4",
++      "T2",
++      "95 m²",
++      "43 m²",
++      "138 m²"
++     ],
++     [
++      "A5",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "A6",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "B1",
++      "T2",
++      "95 m²",
++      "28 m²",
++      "123 m²"
++     ],
++     [
++      "B2",
++      "T3",
++      "120 m²",
++      "20 m²",
++      "140 m²"
++     ],
++     [
++      "B3",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "B4",
++      "T2",
++      "95 m²",
++      "43 m²",
++      "138 m²"
++     ],
++     [
++      "C1",
++      "T2",
++      "95 m²",
++      "28 m²",
++      "123 m²"
++     ],
++     [
++      "C2",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "C3",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "C4",
++      "T3",
++      "120 m²",
++      "20 m²",
++      "140 m²"
++     ],
++     [
++      "C5",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "C6",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "C7",
++      "T2",
++      "95 m²",
++      "43 m²",
++      "138 m²"
++     ],
++     [
++      "D1",
++      "T3",
++      "120 m²",
++      "20 m²",
++      "140 m²"
++     ],
++     [
++      "D2",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "D3",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "D4",
++      "T2",
++      "95 m²",
++      "28 m²",
++      "123 m²"
++     ],
++     [
++      "D5",
++      "T2",
++      "95 m²",
++      "43 m²",
++      "138 m²"
++     ],
++     [
++      "D6",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "D7",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "E1",
++      "T2",
++      "95 m²",
++      "28 m²",
++      "123 m²"
++     ],
++     [
++      "E2",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "E3",
++      "T3",
++      "120 m²",
++      "20 m²",
++      "140 m²"
++     ],
++     [
++      "E4",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "E5",
++      "T2",
++      "95 m²",
++      "16 m²",
++      "111 m²"
++     ],
++     [
++      "E6",
++      "T2",
++      "95 m²",
++      "43 m²",
++      "138 m²"
++     ]
++    ]
++   },
++   "unit_options": [
++    "Grandes terrasses et vues sur le paysage de l'Algarve",
++    "Chauffe-eau solaire"
++   ],
++   "payment_plans": [],
++   "payment_notes": [
++    "Le plan de paiement n'est pas publié : Mathieu vous transmet les modalités à jour, par écrit."
++   ],
++   "documents": [
++    {
++     "kind": "pdf",
++     "title": "Brochure officielle Primelife (anglais)",
++     "detail": "24 pages · plan d'implantation p. 21",
++     "url": "assets/docs/primelife-brochure-en.pdf",
++     "size": "16,9 Mo"
++    },
++    {
++     "kind": "plan",
++     "title": "Cahier de plans 3D et 2D",
++     "detail": "32 pages · un plan pour chacun des 30 appartements (A1 à E6)",
++     "url": "assets/docs/primelife-plans-3d-2d.pdf",
++     "size": "21,3 Mo"
++    }
++   ],
++   "plans": [
++    {
++     "title": "Plan d'implantation · blocs A à E",
++     "src": "assets/v3/primelife/plan-01.webp",
++     "thumb": "assets/v3/primelife/plan-01-480.webp"
++    },
++    {
++     "title": "T3 · 120 m² hab. + 20 m² ext. · A1, B2, C4, D1, E3",
++     "src": "assets/v3/primelife/plan-02.webp",
++     "thumb": "assets/v3/primelife/plan-02-480.webp"
++    },
++    {
++     "title": "T2 · 95 m² hab. + 16 m² ext. · 15 appartements",
++     "src": "assets/v3/primelife/plan-03.webp",
++     "thumb": "assets/v3/primelife/plan-03-480.webp"
++    },
++    {
++     "title": "T2 · 95 m² hab. + 28 m² ext. · A3, B1, C1, D4, E1",
++     "src": "assets/v3/primelife/plan-04.webp",
++     "thumb": "assets/v3/primelife/plan-04-480.webp"
++    },
++    {
++     "title": "T2 · 95 m² hab. + 43 m² ext. · A4, B4, C7, D5, E6",
++     "src": "assets/v3/primelife/plan-05.webp",
++     "thumb": "assets/v3/primelife/plan-05-480.webp"
++    }
++   ],
++   "amenities": [
++    "Piscine",
++    "Jardins paysagers",
++    "Stationnement privé",
++    "Chauffe-eau solaire"
++   ],
++   "location": [
++    [
++     "Restaurants et cafés",
++     "200 m"
++    ],
++    [
++     "Transport public",
++     "350 m"
++    ],
++    [
++     "Plage de Carvoeiro",
++     "750 m"
++    ],
++    [
++     "Aéroport international de Faro",
++     "45 min"
++    ]
+    ]
+   }
+  ]
+diff --git a/site-mathieu-v3-staging/tools/feed_v3_additions.py b/site-mathieu-v3-staging/tools/feed_v3_additions.py
+new file mode 100644
+index 0000000..e4c0617
+--- /dev/null
++++ b/site-mathieu-v3-staging/tools/feed_v3_additions.py
+@@ -0,0 +1,146 @@
++# -*- coding: utf-8 -*-
++"""Ajouts v3 (4 déc. 2026) — exécuté par build_feed.py juste avant l'écriture du flux.
++- Ville / pays confirmés pour chaque projet, avec la source.
++- Plans (master plan, étages, typologies) extraits des brochures officielles et hébergés dans assets/v3/<id>/.
++- 4 nouvelles fiches : Saumeria et Aldea Savia (Tulum), The Court et Primelife (Algarve).
++Sources : portail Sunset Advisor (capture du 1er déc. 2026, base_projets_latest.md), pages publiques
++sunsetrealestate.ca/property/* et brochures PDF publiques (téléchargées le 4 déc. 2026). Aucune valeur inventée."""
++import json as _json
++_MAN = _json.loads((ROOT / "tools" / "assets_manifest.json").read_text("utf-8"))
++ADV = "Portail Sunset Advisor, capture du 1er déc. 2026"
++PUB = "Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026"
++
++LOC = {
++ "sun-garden":    ("Punta Cana", "République dominicaine", "Coral Golf Resort · Bávaro / Cabeza de Toro", ADV + " + " + PUB),
++ "azzure":        ("Punta Cana", "République dominicaine", "Coral Golf Resort · Cabeza de Toro", ADV + " + " + PUB),
++ "moon-garden-2": ("Punta Cana", "République dominicaine", "Coral Golf Resort · Cabeza de Toro", ADV + " + " + PUB),
++ "ac-residences": ("Cap Cana", "République dominicaine", "Face au golf, à quelques pas de la plage Juanillo", ADV + " + " + PUB),
++ "bonita-beach":  ("Cap Cana", "République dominicaine", "Golf Las Iguanas · 2,5 min de la plage Juanillo", ADV + " + " + PUB),
++}
++FLOORS = {  # répartition des unités disponibles par étage (Advisor, 1er déc. 2026)
++ "sun-garden": {"1 chambre": "Dispo aux étages 3 (5), 4 (4) et 5 (3)", "2 chambres": "Dispo aux étages 1 (18), 2 (38), 3 (20), 4 (7) et 5 (9)", "3 chambres": "Dispo aux étages 1 (2), 2 (1), 3 (2) et 4 (4)"},
++ "moon-garden-2": {"2 chambres": "Dispo aux étages 1 (2), 2 (16), 3 (9), 4 (12) et 5 (8)", "3 chambres": "Dispo aux étages 2 (1), 3 (3), 4 (1) et 5 (1)"},
++ "ac-residences": {"2 chambres": "Étages 1 à 6", "3 chambres": "Étages 1 et 4"},
++ "bonita-beach": {"1 chambre + pièce de service": "Étages 1 à 8", "2 chambres": "Étages 1 à 8"},
++}
++EXTRA_OPTIONS = {
++ "sun-garden": ["Unité d'entrée : B508, 5e étage, 377 pi² + 54 pi² de terrasse, 159 500 $ US (Advisor, 1er déc. 2026)", "13 plans de typologies (1A à 1C, 2A à 2F dont 2C Plus, 3A à 3C) : onglet Documents & plans"],
++ "azzure": ["7 plans de typologies (A à G) : onglet Documents & plans"],
++ "moon-garden-2": ["Plans par unité chez le promoteur (B110, B210, A206, A202, A201, B102, A211, B114) : Mathieu vous les envoie"],
++ "ac-residences": ["15 plans de typologies (106, 107, 201 à 212 dont duplex, 301, 302) : onglet Documents & plans"],
++}
++
++def _plans(pid):
++    return [{"title": x["label"], "src": x["src"], "thumb": x["thumb"]} for x in _MAN.get(pid, {}).get("plan", [])]
++
++for p in P:
++    c = LOC.get(p["id"])
++    if c:
++        p["city"], p["country"], p["sector"], p["location_source"] = c
++    fl = FLOORS.get(p["id"], {})
++    for x in p["units"]:
++        if x["label"] in fl and x.get("available"):
++            x["note"] = (x["note"] + " · " if x.get("note") else "") + fl[x["label"]]
++    p["unit_options"] = p.get("unit_options", []) + EXTRA_OPTIONS.get(p["id"], [])
++    p["plans"] = _plans(p["id"])
++
++P += [
++ {
++  "id": "saumeria", "price_from_usd": 148023,
++  "city": "Tulum", "country": "Mexique", "sector": "SM 003, Calle 8 Norte, 77762 Tulum (Quintana Roo)", "location_source": ADV + " + " + PUB,
++  "facts": {"developer": "Onix Living", "status": "Sur plan", "delivery": "À confirmer par le promoteur",
++            "total_units": "234 unités · 2 privadas (Lavanda et Aloe) · communauté de 22 ha", "available_units": 70,
++            "reservation": "Dépôt de 50 000 MXN, inclus dans l'acompte de 30 %", "confotur": None,
++            "rental": "Gestion libre, au choix du propriétaire", "furnished": "Cuisine équipée (four, plaque, hotte, chauffe-eau, placards) · mobilier en option (Actual Studio)"},
++  "inventory_source": "Liste de prix du promoteur · 19 nov. 2026 (portail Sunset du 1er déc. 2026)",
++  "units": [u("1 chambre", 1, (549, 549), (148023, 165807), 4, 6, "Condo"),
++            u("2 chambres", 2, (753, 926), (158296, 203102), 49, 144, "Condo tour A, duplex rooftop ou duplex garden"),
++            u("3 chambres", 3, (1358, 1358), (322993, 322993), 2, 27, "Maisons Lavanda · jardin de 95 m²"),
++            u("Villa 4 chambres", 4, (1914, 1914), (400743, 602190), 15, 57, "Villas Palo Santo (privada Aloe) · piscine privée · terrasse 22,35 m² · jardin 176 à 378 m²")],
++  "unit_options": ["Environ 45 % d'espaces verts", "Cénotes naturels protégés dans la communauté", "Services enfouis, communauté privée et sécurisée"],
++  "payment_plans": [{"name": "Plan du promoteur", "steps": [[30, "Acompte (dépôt de 50 000 MXN inclus)"], [40, "Pendant la construction"], [30, "À la livraison"]]}],
++  "payment_notes": ["Prix affichés en $ US par le portail Sunset (liste du promoteur en pesos mexicains) : Mathieu confirme le montant exact au moment de réserver."],
++  "documents": [
++    {"kind": "pdf", "title": "Brochure officielle Saumeria", "detail": "Présentation complète des privadas Lavanda et Aloe", "url": DOCS + "saumeria-brochure.pdf", "size": "14,0 Mo"},
++    {"kind": "3d", "title": "Visite virtuelle 360°", "detail": "Visite immersive du promoteur", "url": "https://kuula.co/share/5kqrY/collection/7JCDy?logo=0&info=0&fs=1&vr=1&initload=0&thumbs=1"}],
++  "plans": _plans("saumeria"),
++  "documents_note": "Les plans détaillés de chaque modèle (condo, duplex, maison Lavanda, villa Palo Santo) sont remis par le promoteur. Mathieu vous les envoie directement, sans engagement.",
++  "amenities": ["Piscine olympique et piscines de privada", "Cénotes naturels avec stalactites, pour la baignade", "Gym climatisé", "Clubhouse avec restaurant et sport bar", "Tennis, padel et multi-terrain", "Piste d'athlétisme", "Cinéma extérieur", "Espace coworking", "Zone commerciale", "Barbecue et zone détente", "Aire de jeux, skate park et parc pour chiens"],
++  "location": [["Gare du Train Maya", "à proximité"], ["Aéroport international de Tulum", "à proximité"], ["Centre-ville de Tulum et centres commerciaux", "à proximité"], ["Plages de la mer des Caraïbes", "à proximité"]]
++ },
++ {
++  "id": "aldea-savia", "price_from_usd": 144283,
++  "city": "Tulum", "country": "Mexique", "sector": "Quinta Avenida, C. 5 Bis Norte, Tumben Kaa", "location_source": ADV + " + " + PUB,
++  "facts": {"developer": "Onix Living", "status": "Phase 1 livrée · phase 2 disponible · phase 3 en prévente", "delivery": "Phase 2 : disponible · phase 3 : à confirmer par le promoteur",
++            "total_units": "4 phases sur 10 ha · 44 unités à la liste de prix actuelle", "available_units": 42,
++            "reservation": "Non publiée (Mathieu confirme)", "confotur": None,
++            "rental": "À confirmer avec Mathieu", "furnished": "Mobilier haut de gamme offert en option"},
++  "inventory_source": "Liste de prix du promoteur · 18 nov. 2026 (portail Sunset du 1er déc. 2026)",
++  "units": [u("1 chambre", 1, (628, 705), (144283, 147924), 15, 15, "Condos des tours H et M"),
++            u("2 chambres", 2, (861, 947), (175182, 233870), 14, 15, "Duplex Chaca Roof (rooftop) ou Chaca Garden (jardin)"),
++            u("3 chambres", 3, (2675, 2675), (285324, 285324), 13, 14, "Maisons Tamay (phase 3) · 3,5 salles de bain · 2 niveaux · certifiées EDGE")],
++  "unit_options": ["Certification EDGE : 22 % d'énergie, 34 % d'eau et 62 % d'énergie grise en moins qu'un projet local de référence", "Prototypes Aralia, Dracena, Chaca et Tamay : plans dans l'onglet Documents & plans"],
++  "payment_plans": [],
++  "payment_notes": ["Le plan de paiement n'est pas publié par le promoteur : Mathieu vous transmet les modalités à jour, par écrit."],
++  "documents": [
++    {"kind": "pdf", "title": "Brochure officielle Aldea Savia", "detail": "20 pages · master plan p. 4 · prototypes et plans p. 6-16 · commodités p. 20", "url": DOCS + "aldea-savia-brochure.pdf", "size": "18,0 Mo"},
++    {"kind": "plan", "title": "Master plan (phases 1 à 3)", "detail": "Directement dans la brochure, page 4", "url": DOCS + "aldea-savia-brochure.pdf#page=4"}],
++  "plans": _plans("aldea-savia"),
++  "amenities": ["Piscine résidentielle avec couloir de nage (30 × 3 m)", "Piscine à débordement panoramique", "Piscine pour enfants", "2 gyms climatisés", "Barbecue et pergola", "Aire de hamacs", "Salle de réunion", "Aire de jeux et parc pour chiens", "Stationnement visiteurs et vélos"],
++  "location": [["Quinta Avenida de Tulum", "sur place"], ["Gare du Train Maya", "à proximité"], ["Aéroport international de Tulum", "à proximité"], ["Cénotes et plages de Tulum", "à proximité"]]
++ },
++ {
++  "id": "the-court", "price_from_usd": 339416,
++  "city": "Carvoeiro (Lagoa, Algarve)", "country": "Portugal", "sector": "Salicos, Carvoeiro", "location_source": ADV + " + " + PUB,
++  "facts": {"developer": "Carvoeiro Branco", "status": "Sur plan (construction lancée en nov. 2024 selon le promoteur)", "delivery": "4e trimestre 2026 annoncé par le promoteur · à confirmer",
++            "total_units": "104 appartements · 2 immeubles (58 à la liste de prix actuelle)", "available_units": 18,
++            "reservation": "Non publiée (Mathieu confirme)", "confotur": None,
++            "rental": "Pool locatif Prime Resorts : 80 % des revenus locatifs (hors TVA), versés chaque trimestre", "furnished": "Entièrement meublé (Georgia Design)"},
++  "inventory_source": "Liste de prix du promoteur · 5 oct. 2026 (portail Sunset du 1er déc. 2026 · prix convertis d'euros en $ US par le portail)",
++  "units": [u("Studio (T0)", 0, (418, 480), (339416, 465328), 12, 27, "Étages 0 à 2 · orientés nord ou sud"),
++            u("1 chambre (T1)", 1, (0, 0), None, 0, 13, "Épuisé"),
++            u("2 chambres (T2)", 2, (960, 960), (640511, 875912), 6, 18, "Étages 0 à 2 · majoritairement orientés sud")],
++  "unit_options": ["Terrasses sur le toit avec jacuzzi pour les unités des étages supérieurs", "Jardins privatifs pour certaines unités au rez-de-chaussée", "Vues sur les montagnes de Monchique et sur la mer"],
++  "payment_plans": [],
++  "payment_notes": ["Rendement garanti de 5 % par année pendant les 3 premières années, géré par Prime Resorts (selon le promoteur).", "Jusqu'à 8 semaines d'usage personnel par année, plus des semaines bonis.", "Le plan de paiement n'est pas publié : Mathieu vous transmet les modalités à jour, par écrit."],
++  "documents": [
++    {"kind": "pdf", "title": "Brochure officielle The Court", "detail": "52 pages · plan du site p. 24 · studios T0 p. 28-31 · T1 p. 32-35 · T2 p. 36-39 · rendement p. 48", "url": DOCS + "the-court-brochure.pdf", "size": "20,7 Mo"},
++    {"kind": "plan", "title": "Plan du site et des commodités", "detail": "Directement dans la brochure, page 24", "url": DOCS + "the-court-brochure.pdf#page=24"}],
++  "plans": _plans("the-court"),
++  "amenities": ["Piscines intérieure et extérieure, piscine pour enfants", "Centre de mieux-être : gym Algarve Health Club®, sauna, massothérapie", "4 terrains de padel", "Terrain multisports (basketball, volleyball, pickleball)", "Restaurant et bar", "Conciergerie", "Navette gratuite vers la plage", "Location de vélos à l'année", "Aires de jeux et jeux d'eau pour enfants"],
++  "location": [["Plages et falaises de Carvoeiro", "navette gratuite"], ["Gare d'Estômbar", "6,6 km"], ["Aéroport international de Faro", "45 min"]]
++ },
++ {
++  "id": "primelife", "price_from_usd": 640511,
++  "city": "Carvoeiro (Lagoa, Algarve)", "country": "Portugal", "sector": "Carvoeiro · 750 m de la plage", "location_source": ADV + " + " + PUB,
++  "facts": {"developer": "Carvoeiro Branco", "status": "Sur plan", "delivery": "À confirmer par le promoteur",
++            "total_units": "30 appartements · 5 blocs (A à E)", "available_units": 10,
++            "reservation": "Non publiée (Mathieu confirme)", "confotur": None,
++            "rental": "Gestion locative clé en main (Prime Resorts)", "furnished": "Entièrement meublé (Georgia Design)"},
++  "inventory_source": "Liste de prix du promoteur · 5 oct. 2026 (portail Sunset du 1er déc. 2026 · prix convertis d'euros en $ US par le portail)",
++  "units": [u("2 chambres (T2)", 2, (1023, 1023), (640511, 722628), 9, 25, "95 m² habitables · rez-de-chaussée ou 1er étage"),
++            u("3 chambres (T3)", 3, (1292, 1292), (793796, 793796), 1, 5, "120 m² habitables")],
++  "unit_list": {"title": "Les 30 appartements (plans officiels du promoteur)",
++                "columns": ["Appartement", "Type", "Habitable", "Extérieur", "Total"],
++                "note": "Superficies tirées du cahier de plans 3D/2D du promoteur. La disponibilité de chaque appartement change vite : Mathieu confirme l'unité précise avant toute réservation.",
++                "rows": []},
++  "unit_options": ["Grandes terrasses et vues sur le paysage de l'Algarve", "Chauffe-eau solaire"],
++  "payment_plans": [],
++  "payment_notes": ["Le plan de paiement n'est pas publié : Mathieu vous transmet les modalités à jour, par écrit."],
++  "documents": [
++    {"kind": "pdf", "title": "Brochure officielle Primelife (anglais)", "detail": "24 pages · plan d'implantation p. 21", "url": DOCS + "primelife-brochure-en.pdf", "size": "16,9 Mo"},
++    {"kind": "plan", "title": "Cahier de plans 3D et 2D", "detail": "32 pages · un plan pour chacun des 30 appartements (A1 à E6)", "url": DOCS + "primelife-plans-3d-2d.pdf", "size": "21,3 Mo"}],
++  "plans": _plans("primelife"),
++  "amenities": ["Piscine", "Jardins paysagers", "Stationnement privé", "Chauffe-eau solaire"],
++  "location": [["Restaurants et cafés", "200 m"], ["Transport public", "350 m"], ["Plage de Carvoeiro", "750 m"], ["Aéroport international de Faro", "45 min"]]
++ },
++]
++# Primelife : 30 appartements (cahier de plans 3D/2D, pages 2 à 31)
++_PL = [("A1",140,120,20),("A2",111,95,16),("A3",123,95,28),("A4",138,95,43),("A5",111,95,16),("A6",111,95,16),("B1",123,95,28),("B2",140,120,20),("B3",111,95,16),("B4",138,95,43),
++       ("C1",123,95,28),("C2",111,95,16),("C3",111,95,16),("C4",140,120,20),("C5",111,95,16),("C6",111,95,16),("C7",138,95,43),("D1",140,120,20),("D2",111,95,16),("D3",111,95,16),
++       ("D4",123,95,28),("D5",138,95,43),("D6",111,95,16),("D7",111,95,16),("E1",123,95,28),("E2",111,95,16),("E3",140,120,20),("E4",111,95,16),("E5",111,95,16),("E6",138,95,43)]
++for _p in P:
++    if _p["id"] == "primelife":
++        _p["unit_list"]["rows"] = [[a, "T3" if g == 120 else "T2", f"{g} m²", f"{o} m²", f"{t} m²"] for a, t, g, o in _PL]
++for _p in P:
++    _p.setdefault("city", None)

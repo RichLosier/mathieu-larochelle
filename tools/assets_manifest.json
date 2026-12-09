@@ -1,0 +1,1020 @@
+{
+ "sun-garden": {
+  "gallery": [
+   {
+    "src": "assets/v3/sun-garden/photo-01.webp",
+    "thumb": "assets/v3/sun-garden/photo-01-480.webp",
+    "w": 1400,
+    "h": 788,
+    "label": null
+   },
+   {
+    "src": "assets/v3/sun-garden/photo-02.webp",
+    "thumb": "assets/v3/sun-garden/photo-02-480.webp",
+    "w": 1400,
+    "h": 788,
+    "label": null
+   },
+   {
+    "src": "assets/v3/sun-garden/photo-03.webp",
+    "thumb": "assets/v3/sun-garden/photo-03-480.webp",
+    "w": 1400,
+    "h": 788,
+    "label": null
+   },
+   {
+    "src": "assets/v3/sun-garden/photo-04.webp",
+    "thumb": "assets/v3/sun-garden/photo-04-480.webp",
+    "w": 1400,
+    "h": 788,
+    "label": null
+   },
+   {
+    "src": "assets/v3/sun-garden/photo-05.webp",
+    "thumb": "assets/v3/sun-garden/photo-05-480.webp",
+    "w": 1400,
+    "h": 752,
+    "label": null
+   },
+   {
+    "src": "assets/v3/sun-garden/photo-06.webp",
+    "thumb": "assets/v3/sun-garden/photo-06-480.webp",
+    "w": 1400,
+    "h": 906,
+    "label": null
+   },
+   {
+    "src": "assets/v3/sun-garden/photo-07.webp",
+    "thumb": "assets/v3/sun-garden/photo-07-480.webp",
+    "w": 1400,
+    "h": 824,
+    "label": null
+   },
+   {
+    "src": "assets/v3/sun-garden/photo-08.webp",
+    "thumb": "assets/v3/sun-garden/photo-08-480.webp",
+    "w": 1400,
+    "h": 876,
+    "label": null
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/sun-garden/plan-01.webp",
+    "thumb": "assets/v3/sun-garden/plan-01-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "Master plan Sun Garden"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-02.webp",
+    "thumb": "assets/v3/sun-garden/plan-02-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "Plan du 1er niveau · réception, piscine, pool bar"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-03.webp",
+    "thumb": "assets/v3/sun-garden/plan-03-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "Plan du 2e niveau"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-04.webp",
+    "thumb": "assets/v3/sun-garden/plan-04-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "Plan du 3e niveau"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-05.webp",
+    "thumb": "assets/v3/sun-garden/plan-05-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "Plan du 4e niveau"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-06.webp",
+    "thumb": "assets/v3/sun-garden/plan-06-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "Plan du 5e niveau · restaurant, coworking, gym, spa"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-07.webp",
+    "thumb": "assets/v3/sun-garden/plan-07-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "1 chambre · type 1A · 56,36 m² total"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-08.webp",
+    "thumb": "assets/v3/sun-garden/plan-08-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "1 chambre · type 1B"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-09.webp",
+    "thumb": "assets/v3/sun-garden/plan-09-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "1 chambre · type 1C"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-10.webp",
+    "thumb": "assets/v3/sun-garden/plan-10-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "2 chambres · type 2A · 96,22 m² total"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-11.webp",
+    "thumb": "assets/v3/sun-garden/plan-11-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "2 chambres · type 2B · 105,12 m² total"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-12.webp",
+    "thumb": "assets/v3/sun-garden/plan-12-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "2 chambres · type 2C · 134,21 m² total"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-13.webp",
+    "thumb": "assets/v3/sun-garden/plan-13-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "2 chambres · type 2C Plus · 160,84 m² total"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-14.webp",
+    "thumb": "assets/v3/sun-garden/plan-14-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "2 chambres · type 2D"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-15.webp",
+    "thumb": "assets/v3/sun-garden/plan-15-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "2 chambres · type 2E"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-16.webp",
+    "thumb": "assets/v3/sun-garden/plan-16-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "2 chambres · type 2F"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-17.webp",
+    "thumb": "assets/v3/sun-garden/plan-17-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "3 chambres · type 3A · 115,05 m² total"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-18.webp",
+    "thumb": "assets/v3/sun-garden/plan-18-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "3 chambres · type 3B"
+   },
+   {
+    "src": "assets/v3/sun-garden/plan-19.webp",
+    "thumb": "assets/v3/sun-garden/plan-19-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "3 chambres · type 3C"
+   }
+  ]
+ },
+ "azzure": {
+  "gallery": [
+   {
+    "src": "assets/v3/azzure/photo-01.webp",
+    "thumb": "assets/v3/azzure/photo-01-480.webp",
+    "w": 1400,
+    "h": 888,
+    "label": null
+   },
+   {
+    "src": "assets/v3/azzure/photo-02.webp",
+    "thumb": "assets/v3/azzure/photo-02-480.webp",
+    "w": 1400,
+    "h": 889,
+    "label": null
+   },
+   {
+    "src": "assets/v3/azzure/photo-03.webp",
+    "thumb": "assets/v3/azzure/photo-03-480.webp",
+    "w": 1400,
+    "h": 889,
+    "label": null
+   },
+   {
+    "src": "assets/v3/azzure/photo-04.webp",
+    "thumb": "assets/v3/azzure/photo-04-480.webp",
+    "w": 1400,
+    "h": 889,
+    "label": null
+   },
+   {
+    "src": "assets/v3/azzure/photo-05.webp",
+    "thumb": "assets/v3/azzure/photo-05-480.webp",
+    "w": 1400,
+    "h": 888,
+    "label": null
+   },
+   {
+    "src": "assets/v3/azzure/photo-06.webp",
+    "thumb": "assets/v3/azzure/photo-06-480.webp",
+    "w": 1400,
+    "h": 888,
+    "label": null
+   },
+   {
+    "src": "assets/v3/azzure/photo-07.webp",
+    "thumb": "assets/v3/azzure/photo-07-480.webp",
+    "w": 1400,
+    "h": 933,
+    "label": null
+   },
+   {
+    "src": "assets/v3/azzure/photo-08.webp",
+    "thumb": "assets/v3/azzure/photo-08-480.webp",
+    "w": 1400,
+    "h": 889,
+    "label": null
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/azzure/plan-01.webp",
+    "thumb": "assets/v3/azzure/plan-01-480.webp",
+    "w": 1600,
+    "h": 900,
+    "label": "Type A · 1 chambre · dès 409 pi²"
+   },
+   {
+    "src": "assets/v3/azzure/plan-02.webp",
+    "thumb": "assets/v3/azzure/plan-02-480.webp",
+    "w": 1600,
+    "h": 900,
+    "label": "Type B · 1 chambre · dès 549 pi²"
+   },
+   {
+    "src": "assets/v3/azzure/plan-03.webp",
+    "thumb": "assets/v3/azzure/plan-03-480.webp",
+    "w": 1600,
+    "h": 900,
+    "label": "Type C · 2 chambres · dès 700 pi²"
+   },
+   {
+    "src": "assets/v3/azzure/plan-04.webp",
+    "thumb": "assets/v3/azzure/plan-04-480.webp",
+    "w": 1600,
+    "h": 900,
+    "label": "Type D · 2 chambres · dès 742 pi²"
+   },
+   {
+    "src": "assets/v3/azzure/plan-05.webp",
+    "thumb": "assets/v3/azzure/plan-05-480.webp",
+    "w": 1600,
+    "h": 900,
+    "label": "Type E · 2 chambres + salle à manger · dès 1 173 pi²"
+   },
+   {
+    "src": "assets/v3/azzure/plan-06.webp",
+    "thumb": "assets/v3/azzure/plan-06-480.webp",
+    "w": 1600,
+    "h": 900,
+    "label": "Type F · 2 chambres · dès 958 pi²"
+   },
+   {
+    "src": "assets/v3/azzure/plan-07.webp",
+    "thumb": "assets/v3/azzure/plan-07-480.webp",
+    "w": 1600,
+    "h": 900,
+    "label": "Type G · 3 chambres · dès 1 313 pi²"
+   },
+   {
+    "src": "assets/v3/azzure/plan-08.webp",
+    "thumb": "assets/v3/azzure/plan-08-480.webp",
+    "w": 1600,
+    "h": 900,
+    "label": "Plan de paiement 1"
+   },
+   {
+    "src": "assets/v3/azzure/plan-09.webp",
+    "thumb": "assets/v3/azzure/plan-09-480.webp",
+    "w": 1600,
+    "h": 900,
+    "label": "Plan de paiement 2"
+   },
+   {
+    "src": "assets/v3/azzure/plan-10.webp",
+    "thumb": "assets/v3/azzure/plan-10-480.webp",
+    "w": 1600,
+    "h": 900,
+    "label": "Plan de paiement 3"
+   }
+  ]
+ },
+ "moon-garden-2": {
+  "gallery": [
+   {
+    "src": "assets/v3/moon-garden-2/photo-01.webp",
+    "thumb": "assets/v3/moon-garden-2/photo-01-480.webp",
+    "w": 1400,
+    "h": 788,
+    "label": null
+   },
+   {
+    "src": "assets/v3/moon-garden-2/photo-02.webp",
+    "thumb": "assets/v3/moon-garden-2/photo-02-480.webp",
+    "w": 1400,
+    "h": 700,
+    "label": null
+   },
+   {
+    "src": "assets/v3/moon-garden-2/photo-03.webp",
+    "thumb": "assets/v3/moon-garden-2/photo-03-480.webp",
+    "w": 1400,
+    "h": 788,
+    "label": null
+   },
+   {
+    "src": "assets/v3/moon-garden-2/photo-04.webp",
+    "thumb": "assets/v3/moon-garden-2/photo-04-480.webp",
+    "w": 1400,
+    "h": 870,
+    "label": null
+   },
+   {
+    "src": "assets/v3/moon-garden-2/photo-05.webp",
+    "thumb": "assets/v3/moon-garden-2/photo-05-480.webp",
+    "w": 1400,
+    "h": 700,
+    "label": null
+   },
+   {
+    "src": "assets/v3/moon-garden-2/photo-06.webp",
+    "thumb": "assets/v3/moon-garden-2/photo-06-480.webp",
+    "w": 1400,
+    "h": 700,
+    "label": null
+   },
+   {
+    "src": "assets/v3/moon-garden-2/photo-07.webp",
+    "thumb": "assets/v3/moon-garden-2/photo-07-480.webp",
+    "w": 1400,
+    "h": 700,
+    "label": null
+   },
+   {
+    "src": "assets/v3/moon-garden-2/photo-08.webp",
+    "thumb": "assets/v3/moon-garden-2/photo-08-480.webp",
+    "w": 1400,
+    "h": 788,
+    "label": null
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/moon-garden-2/plan-01.webp",
+    "thumb": "assets/v3/moon-garden-2/plan-01-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "Master plan Moon Garden · phases 1 et 2"
+   },
+   {
+    "src": "assets/v3/moon-garden-2/plan-02.webp",
+    "thumb": "assets/v3/moon-garden-2/plan-02-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "Master plan Coral Golf Resort"
+   },
+   {
+    "src": "assets/v3/moon-garden-2/plan-03.webp",
+    "thumb": "assets/v3/moon-garden-2/plan-03-480.webp",
+    "w": 1600,
+    "h": 1036,
+    "label": "Commodités du projet"
+   }
+  ]
+ },
+ "ac-residences": {
+  "gallery": [
+   {
+    "src": "assets/v3/ac-residences/photo-01.webp",
+    "thumb": "assets/v3/ac-residences/photo-01-480.webp",
+    "w": 1400,
+    "h": 993,
+    "label": null
+   },
+   {
+    "src": "assets/v3/ac-residences/photo-02.webp",
+    "thumb": "assets/v3/ac-residences/photo-02-480.webp",
+    "w": 1400,
+    "h": 993,
+    "label": null
+   },
+   {
+    "src": "assets/v3/ac-residences/photo-03.webp",
+    "thumb": "assets/v3/ac-residences/photo-03-480.webp",
+    "w": 1400,
+    "h": 993,
+    "label": null
+   },
+   {
+    "src": "assets/v3/ac-residences/photo-04.webp",
+    "thumb": "assets/v3/ac-residences/photo-04-480.webp",
+    "w": 1400,
+    "h": 993,
+    "label": null
+   },
+   {
+    "src": "assets/v3/ac-residences/photo-05.webp",
+    "thumb": "assets/v3/ac-residences/photo-05-480.webp",
+    "w": 1400,
+    "h": 875,
+    "label": null
+   },
+   {
+    "src": "assets/v3/ac-residences/photo-06.webp",
+    "thumb": "assets/v3/ac-residences/photo-06-480.webp",
+    "w": 1400,
+    "h": 934,
+    "label": null
+   },
+   {
+    "src": "assets/v3/ac-residences/photo-07.webp",
+    "thumb": "assets/v3/ac-residences/photo-07-480.webp",
+    "w": 1400,
+    "h": 1750,
+    "label": null
+   },
+   {
+    "src": "assets/v3/ac-residences/photo-08.webp",
+    "thumb": "assets/v3/ac-residences/photo-08-480.webp",
+    "w": 1400,
+    "h": 1750,
+    "label": null
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/ac-residences/plan-01.webp",
+    "thumb": "assets/v3/ac-residences/plan-01-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Master plan · lobby, restaurant, piscine, lounges"
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-02.webp",
+    "thumb": "assets/v3/ac-residences/plan-02-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 106 · 1 chambre · 76,35 m² int."
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-03.webp",
+    "thumb": "assets/v3/ac-residences/plan-03-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 107 · 1 chambre · 77,42 m² int."
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-04.webp",
+    "thumb": "assets/v3/ac-residences/plan-04-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 201 · 2 chambres · 109,82 m² int."
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-05.webp",
+    "thumb": "assets/v3/ac-residences/plan-05-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 202 · 2 chambres · 113,54 m² int."
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-06.webp",
+    "thumb": "assets/v3/ac-residences/plan-06-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 203 · 2 chambres · 111,83 m² int."
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-07.webp",
+    "thumb": "assets/v3/ac-residences/plan-07-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 204 · 2 chambres · 111,27 m² int."
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-08.webp",
+    "thumb": "assets/v3/ac-residences/plan-08-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 210 · 2 ch. duplex · niveau 0"
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-09.webp",
+    "thumb": "assets/v3/ac-residences/plan-09-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 210 · 2 ch. duplex · niveau 1"
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-10.webp",
+    "thumb": "assets/v3/ac-residences/plan-10-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 211 · 2 ch. duplex · niveau 0"
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-11.webp",
+    "thumb": "assets/v3/ac-residences/plan-11-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 211 · 2 ch. duplex · niveau 1"
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-12.webp",
+    "thumb": "assets/v3/ac-residences/plan-12-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 212 · 2 ch. duplex · niveau 0"
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-13.webp",
+    "thumb": "assets/v3/ac-residences/plan-13-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 212 · 2 ch. duplex · niveau 1"
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-14.webp",
+    "thumb": "assets/v3/ac-residences/plan-14-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 301 · 3 chambres · 153,20 m² int."
+   },
+   {
+    "src": "assets/v3/ac-residences/plan-15.webp",
+    "thumb": "assets/v3/ac-residences/plan-15-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "Type 302 · 3 chambres · 142,73 m² int. + jardin"
+   }
+  ]
+ },
+ "bonita-beach": {
+  "gallery": [
+   {
+    "src": "assets/v3/bonita-beach/photo-01.webp",
+    "thumb": "assets/v3/bonita-beach/photo-01-480.webp",
+    "w": 1400,
+    "h": 1021,
+    "label": null
+   },
+   {
+    "src": "assets/v3/bonita-beach/photo-02.webp",
+    "thumb": "assets/v3/bonita-beach/photo-02-480.webp",
+    "w": 1400,
+    "h": 1020,
+    "label": null
+   },
+   {
+    "src": "assets/v3/bonita-beach/photo-03.webp",
+    "thumb": "assets/v3/bonita-beach/photo-03-480.webp",
+    "w": 1400,
+    "h": 1020,
+    "label": null
+   },
+   {
+    "src": "assets/v3/bonita-beach/photo-04.webp",
+    "thumb": "assets/v3/bonita-beach/photo-04-480.webp",
+    "w": 1400,
+    "h": 1020,
+    "label": null
+   },
+   {
+    "src": "assets/v3/bonita-beach/photo-05.webp",
+    "thumb": "assets/v3/bonita-beach/photo-05-480.webp",
+    "w": 1400,
+    "h": 1020,
+    "label": null
+   },
+   {
+    "src": "assets/v3/bonita-beach/photo-06.webp",
+    "thumb": "assets/v3/bonita-beach/photo-06-480.webp",
+    "w": 1400,
+    "h": 1020,
+    "label": null
+   },
+   {
+    "src": "assets/v3/bonita-beach/photo-07.webp",
+    "thumb": "assets/v3/bonita-beach/photo-07-480.webp",
+    "w": 1400,
+    "h": 1020,
+    "label": null
+   },
+   {
+    "src": "assets/v3/bonita-beach/photo-08.webp",
+    "thumb": "assets/v3/bonita-beach/photo-08-480.webp",
+    "w": 1400,
+    "h": 1020,
+    "label": null
+   }
+  ]
+ },
+ "saumeria": {
+  "gallery": [
+   {
+    "src": "assets/v3/saumeria/photo-01.webp",
+    "thumb": "assets/v3/saumeria/photo-01-480.webp",
+    "w": 1376,
+    "h": 768,
+    "label": null
+   },
+   {
+    "src": "assets/v3/saumeria/photo-02.webp",
+    "thumb": "assets/v3/saumeria/photo-02-480.webp",
+    "w": 1376,
+    "h": 768,
+    "label": null
+   },
+   {
+    "src": "assets/v3/saumeria/photo-03.webp",
+    "thumb": "assets/v3/saumeria/photo-03-480.webp",
+    "w": 1376,
+    "h": 768,
+    "label": null
+   },
+   {
+    "src": "assets/v3/saumeria/photo-04.webp",
+    "thumb": "assets/v3/saumeria/photo-04-480.webp",
+    "w": 1376,
+    "h": 768,
+    "label": null
+   },
+   {
+    "src": "assets/v3/saumeria/photo-05.webp",
+    "thumb": "assets/v3/saumeria/photo-05-480.webp",
+    "w": 1400,
+    "h": 934,
+    "label": null
+   },
+   {
+    "src": "assets/v3/saumeria/photo-06.webp",
+    "thumb": "assets/v3/saumeria/photo-06-480.webp",
+    "w": 1376,
+    "h": 768,
+    "label": null
+   },
+   {
+    "src": "assets/v3/saumeria/photo-07.webp",
+    "thumb": "assets/v3/saumeria/photo-07-480.webp",
+    "w": 1376,
+    "h": 768,
+    "label": null
+   },
+   {
+    "src": "assets/v3/saumeria/photo-08.webp",
+    "thumb": "assets/v3/saumeria/photo-08-480.webp",
+    "w": 1400,
+    "h": 788,
+    "label": null
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/saumeria/plan-01.webp",
+    "thumb": "assets/v3/saumeria/plan-01-480.webp",
+    "w": 1500,
+    "h": 1500,
+    "label": "Plan d'ensemble Saumeria · vue aérienne"
+   }
+  ]
+ },
+ "aldea-savia": {
+  "gallery": [
+   {
+    "src": "assets/v3/aldea-savia/photo-01.webp",
+    "thumb": "assets/v3/aldea-savia/photo-01-480.webp",
+    "w": 1400,
+    "h": 934,
+    "label": null
+   },
+   {
+    "src": "assets/v3/aldea-savia/photo-02.webp",
+    "thumb": "assets/v3/aldea-savia/photo-02-480.webp",
+    "w": 1024,
+    "h": 1024,
+    "label": null
+   },
+   {
+    "src": "assets/v3/aldea-savia/photo-03.webp",
+    "thumb": "assets/v3/aldea-savia/photo-03-480.webp",
+    "w": 1024,
+    "h": 1024,
+    "label": null
+   },
+   {
+    "src": "assets/v3/aldea-savia/photo-04.webp",
+    "thumb": "assets/v3/aldea-savia/photo-04-480.webp",
+    "w": 1024,
+    "h": 1024,
+    "label": null
+   },
+   {
+    "src": "assets/v3/aldea-savia/photo-05.webp",
+    "thumb": "assets/v3/aldea-savia/photo-05-480.webp",
+    "w": 1400,
+    "h": 933,
+    "label": null
+   },
+   {
+    "src": "assets/v3/aldea-savia/photo-06.webp",
+    "thumb": "assets/v3/aldea-savia/photo-06-480.webp",
+    "w": 1400,
+    "h": 933,
+    "label": null
+   },
+   {
+    "src": "assets/v3/aldea-savia/photo-07.webp",
+    "thumb": "assets/v3/aldea-savia/photo-07-480.webp",
+    "w": 1400,
+    "h": 933,
+    "label": null
+   },
+   {
+    "src": "assets/v3/aldea-savia/photo-08.webp",
+    "thumb": "assets/v3/aldea-savia/photo-08-480.webp",
+    "w": 1400,
+    "h": 781,
+    "label": null
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/aldea-savia/plan-01.webp",
+    "thumb": "assets/v3/aldea-savia/plan-01-480.webp",
+    "w": 1600,
+    "h": 873,
+    "label": "Master plan · phases 1, 2 et 3"
+   },
+   {
+    "src": "assets/v3/aldea-savia/plan-02.webp",
+    "thumb": "assets/v3/aldea-savia/plan-02-480.webp",
+    "w": 1600,
+    "h": 873,
+    "label": "Maison Tamay · 3 chambres · 2 675 pi²"
+   },
+   {
+    "src": "assets/v3/aldea-savia/plan-03.webp",
+    "thumb": "assets/v3/aldea-savia/plan-03-480.webp",
+    "w": 1600,
+    "h": 873,
+    "label": "Chaca Garden · 2 chambres · 946 pi²"
+   },
+   {
+    "src": "assets/v3/aldea-savia/plan-04.webp",
+    "thumb": "assets/v3/aldea-savia/plan-04-480.webp",
+    "w": 1600,
+    "h": 873,
+    "label": "Chaca Roof · 2 chambres · rooftop"
+   },
+   {
+    "src": "assets/v3/aldea-savia/plan-05.webp",
+    "thumb": "assets/v3/aldea-savia/plan-05-480.webp",
+    "w": 1600,
+    "h": 873,
+    "label": "Aralia type C · 1 chambre"
+   },
+   {
+    "src": "assets/v3/aldea-savia/plan-06.webp",
+    "thumb": "assets/v3/aldea-savia/plan-06-480.webp",
+    "w": 1600,
+    "h": 873,
+    "label": "Aralia type D · 1 chambre"
+   },
+   {
+    "src": "assets/v3/aldea-savia/plan-07.webp",
+    "thumb": "assets/v3/aldea-savia/plan-07-480.webp",
+    "w": 1600,
+    "h": 873,
+    "label": "Dracena type A · studio"
+   },
+   {
+    "src": "assets/v3/aldea-savia/plan-08.webp",
+    "thumb": "assets/v3/aldea-savia/plan-08-480.webp",
+    "w": 1600,
+    "h": 873,
+    "label": "Commodités et services"
+   }
+  ]
+ },
+ "the-court": {
+  "gallery": [
+   {
+    "src": "assets/v3/the-court/photo-01.webp",
+    "thumb": "assets/v3/the-court/photo-01-480.webp",
+    "w": 1400,
+    "h": 824,
+    "label": null
+   },
+   {
+    "src": "assets/v3/the-court/photo-02.webp",
+    "thumb": "assets/v3/the-court/photo-02-480.webp",
+    "w": 1400,
+    "h": 823,
+    "label": null
+   },
+   {
+    "src": "assets/v3/the-court/photo-03.webp",
+    "thumb": "assets/v3/the-court/photo-03-480.webp",
+    "w": 1400,
+    "h": 823,
+    "label": null
+   },
+   {
+    "src": "assets/v3/the-court/photo-04.webp",
+    "thumb": "assets/v3/the-court/photo-04-480.webp",
+    "w": 1400,
+    "h": 823,
+    "label": null
+   },
+   {
+    "src": "assets/v3/the-court/photo-05.webp",
+    "thumb": "assets/v3/the-court/photo-05-480.webp",
+    "w": 1400,
+    "h": 823,
+    "label": null
+   },
+   {
+    "src": "assets/v3/the-court/photo-06.webp",
+    "thumb": "assets/v3/the-court/photo-06-480.webp",
+    "w": 1400,
+    "h": 823,
+    "label": null
+   },
+   {
+    "src": "assets/v3/the-court/photo-07.webp",
+    "thumb": "assets/v3/the-court/photo-07-480.webp",
+    "w": 1375,
+    "h": 800,
+    "label": null
+   },
+   {
+    "src": "assets/v3/the-court/photo-08.webp",
+    "thumb": "assets/v3/the-court/photo-08-480.webp",
+    "w": 1400,
+    "h": 934,
+    "label": null
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/the-court/plan-01.webp",
+    "thumb": "assets/v3/the-court/plan-01-480.webp",
+    "w": 1273,
+    "h": 1800,
+    "label": "Plan du site · 2 immeubles et commodités"
+   },
+   {
+    "src": "assets/v3/the-court/plan-02.webp",
+    "thumb": "assets/v3/the-court/plan-02-480.webp",
+    "w": 1273,
+    "h": 1800,
+    "label": "T0 · studio · jusqu'à 80 m²"
+   },
+   {
+    "src": "assets/v3/the-court/plan-03.webp",
+    "thumb": "assets/v3/the-court/plan-03-480.webp",
+    "w": 1273,
+    "h": 1800,
+    "label": "T1 · 1 chambre · jusqu'à 157 m²"
+   },
+   {
+    "src": "assets/v3/the-court/plan-04.webp",
+    "thumb": "assets/v3/the-court/plan-04-480.webp",
+    "w": 1273,
+    "h": 1800,
+    "label": "T2 · 2 chambres · jusqu'à 178 m²"
+   },
+   {
+    "src": "assets/v3/the-court/plan-05.webp",
+    "thumb": "assets/v3/the-court/plan-05-480.webp",
+    "w": 1600,
+    "h": 1267,
+    "label": "Carte de situation · The Court"
+   }
+  ]
+ },
+ "primelife": {
+  "gallery": [
+   {
+    "src": "assets/v3/primelife/photo-01.webp",
+    "thumb": "assets/v3/primelife/photo-01-480.webp",
+    "w": 1400,
+    "h": 787,
+    "label": null
+   },
+   {
+    "src": "assets/v3/primelife/photo-02.webp",
+    "thumb": "assets/v3/primelife/photo-02-480.webp",
+    "w": 1400,
+    "h": 787,
+    "label": null
+   },
+   {
+    "src": "assets/v3/primelife/photo-03.webp",
+    "thumb": "assets/v3/primelife/photo-03-480.webp",
+    "w": 1400,
+    "h": 787,
+    "label": null
+   },
+   {
+    "src": "assets/v3/primelife/photo-04.webp",
+    "thumb": "assets/v3/primelife/photo-04-480.webp",
+    "w": 1400,
+    "h": 1168,
+    "label": null
+   },
+   {
+    "src": "assets/v3/primelife/photo-05.webp",
+    "thumb": "assets/v3/primelife/photo-05-480.webp",
+    "w": 1400,
+    "h": 1168,
+    "label": null
+   },
+   {
+    "src": "assets/v3/primelife/photo-06.webp",
+    "thumb": "assets/v3/primelife/photo-06-480.webp",
+    "w": 1400,
+    "h": 1168,
+    "label": null
+   },
+   {
+    "src": "assets/v3/primelife/photo-07.webp",
+    "thumb": "assets/v3/primelife/photo-07-480.webp",
+    "w": 1400,
+    "h": 1168,
+    "label": null
+   },
+   {
+    "src": "assets/v3/primelife/photo-08.webp",
+    "thumb": "assets/v3/primelife/photo-08-480.webp",
+    "w": 1400,
+    "h": 999,
+    "label": null
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/primelife/plan-01.webp",
+    "thumb": "assets/v3/primelife/plan-01-480.webp",
+    "w": 1273,
+    "h": 1800,
+    "label": "Plan d'implantation · blocs A à E"
+   },
+   {
+    "src": "assets/v3/primelife/plan-02.webp",
+    "thumb": "assets/v3/primelife/plan-02-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "T3 · 120 m² hab. + 20 m² ext. · A1, B2, C4, D1, E3"
+   },
+   {
+    "src": "assets/v3/primelife/plan-03.webp",
+    "thumb": "assets/v3/primelife/plan-03-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "T2 · 95 m² hab. + 16 m² ext. · 15 appartements"
+   },
+   {
+    "src": "assets/v3/primelife/plan-04.webp",
+    "thumb": "assets/v3/primelife/plan-04-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "T2 · 95 m² hab. + 28 m² ext. · A3, B1, C1, D4, E1"
+   },
+   {
+    "src": "assets/v3/primelife/plan-05.webp",
+    "thumb": "assets/v3/primelife/plan-05-480.webp",
+    "w": 1600,
+    "h": 1132,
+    "label": "T2 · 95 m² hab. + 43 m² ext. · A4, B4, C7, D5, E6"
+   }
+  ]
+ }
+}

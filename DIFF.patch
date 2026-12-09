@@ -1,0 +1,546 @@
+--- /workspace/sunset/site-mathieu-cf-enrichi/data.js	2026-12-03 21:17:10.286766163 -0500
++++ data.js	2026-12-05 10:41:15.659128932 -0500
+@@ -2,7 +2,7 @@
+   {
+     id: "sun-garden",
+     name: "Sun Garden",
+-    location: "Coral Golf Resort · Cabeza de Toro, Punta Cana",
++    location: "Coral Golf Resort · Cabeza de Toro / Bávaro, Punta Cana",
+     type: "Condo",
+     stage: "Sur plan",
+     price: "159 500 $ US",
+@@ -13,13 +13,21 @@
+       "assets/sunset/2026-02-29-1-1536x864.jpg",
+       "assets/sunset/2026-02-30-1-1536x864.jpg",
+       "assets/sunset/2026-02-35-2-1536x1536.jpg",
++      "assets/v3/sun-garden/photo-01.webp",
++      "assets/v3/sun-garden/photo-02.webp",
++      "assets/v3/sun-garden/photo-03.webp",
++      "assets/v3/sun-garden/photo-04.webp",
++      "assets/v3/sun-garden/photo-05.webp",
++      "assets/v3/sun-garden/photo-06.webp",
++      "assets/v3/sun-garden/photo-07.webp",
++      "assets/v3/sun-garden/photo-08.webp",
+     ],
+     pitch: "Le projet d'entrée idéal pour posséder dans un vrai domaine de villégiature : piscines lagons, golf et services, à quelques minutes des plages de Punta Cana.",
+   },
+   {
+     id: "azzure",
+     name: "Azzure at Coral Golf",
+-    location: "Coral Golf Resort · Cabeza de Toro, Punta Cana",
++    location: "Coral Golf Resort · Cabeza de Toro / Bávaro, Punta Cana",
+     type: "Condo",
+     stage: "Sur plan",
+     price: "169 250 $ US",
+@@ -30,18 +38,26 @@
+       "assets/azzure-piscine.jpg",
+       "assets/azzure-salon.jpg",
+       "assets/azzure-lobby.jpg",
++      "assets/v3/azzure/photo-01.webp",
++      "assets/v3/azzure/photo-02.webp",
++      "assets/v3/azzure/photo-03.webp",
++      "assets/v3/azzure/photo-04.webp",
++      "assets/v3/azzure/photo-05.webp",
++      "assets/v3/azzure/photo-06.webp",
++      "assets/v3/azzure/photo-07.webp",
++      "assets/v3/azzure/photo-08.webp",
+     ],
+     pitch: "115 appartements face au golf de 18 trous redessiné par P.B. Dye, réalisés par Bluewave Group et opérés par BlueStays. Du 1 au 3 chambres, livraison prévue en septembre 2028.",
+   },
+   {
+     id: "moon-garden-2",
+     name: "Moon Garden 2",
+-    location: "Coral Golf Resort · Cabeza de Toro, Punta Cana",
++    location: "Coral Golf Resort · Cabeza de Toro / Bávaro, Punta Cana",
+     type: "Condo",
+     stage: "Sur plan",
+     price: "283 500 $ US",
+     cover: "assets/moon-building.jpg",
+-    gallery: ["assets/moon-building.jpg", "assets/moon-garden-2.jpg"],
++    gallery: [ "assets/moon-building.jpg", "assets/moon-garden-2.jpg", "assets/v3/moon-garden-2/photo-01.webp", "assets/v3/moon-garden-2/photo-02.webp", "assets/v3/moon-garden-2/photo-03.webp", "assets/v3/moon-garden-2/photo-04.webp", "assets/v3/moon-garden-2/photo-05.webp", "assets/v3/moon-garden-2/photo-06.webp", "assets/v3/moon-garden-2/photo-07.webp", "assets/v3/moon-garden-2/photo-08.webp" ],
+     pitch: "La deuxième phase de Moon Garden à Coral Golf Resort : accès direct à la piscine au rez-de-chaussée, picuzzi privé aux étages, unités meublées et une gestion hôtelière prévue avec Garrya (Banyan Group).",
+   },
+   {
+@@ -58,6 +74,14 @@
+       "assets/sunset/2026-09-03-584x438.jpg",
+       "assets/sunset/2026-09-04-584x438.jpg",
+       "assets/sunset/2026-09-06-584x438.jpg",
++      "assets/v3/ac-residences/photo-01.webp",
++      "assets/v3/ac-residences/photo-02.webp",
++      "assets/v3/ac-residences/photo-03.webp",
++      "assets/v3/ac-residences/photo-04.webp",
++      "assets/v3/ac-residences/photo-05.webp",
++      "assets/v3/ac-residences/photo-06.webp",
++      "assets/v3/ac-residences/photo-07.webp",
++      "assets/v3/ac-residences/photo-08.webp",
+     ],
+     pitch: "Seulement 60 résidences à Cap Cana, à quelques pas de la plage Juanillo et face au golf, avec les services d'une marque hôtelière Marriott.",
+   },
+@@ -75,23 +99,111 @@
+       "assets/sunset/2026-09-9-1536x1119.jpg",
+       "assets/sunset/2026-09-4-584x438.jpg",
+       "assets/sunset/2026-09-6-584x438.jpg",
++      "assets/v3/bonita-beach/photo-01.webp",
++      "assets/v3/bonita-beach/photo-02.webp",
++      "assets/v3/bonita-beach/photo-03.webp",
++      "assets/v3/bonita-beach/photo-04.webp",
++      "assets/v3/bonita-beach/photo-05.webp",
++      "assets/v3/bonita-beach/photo-06.webp",
++      "assets/v3/bonita-beach/photo-07.webp",
++      "assets/v3/bonita-beach/photo-08.webp",
+     ],
+     pitch: "Sur le golf Las Iguanas à Cap Cana, près de la plage Juanillo et d'une lagune cristalline : un format condo pour profiter de l'hiver au soleil.",
+   },
++  {
++    id: "saumeria",
++    name: "Saumeria",
++    location: "Tulum, Mexique",
++    type: "Condo · Maison · Villa",
++    stage: "Sur plan",
++    price: "148 023 $ US",
++    cover: "assets/v3/saumeria/photo-01.webp",
++    gallery: [
++      "assets/v3/saumeria/photo-01.webp",
++      "assets/v3/saumeria/photo-02.webp",
++      "assets/v3/saumeria/photo-03.webp",
++      "assets/v3/saumeria/photo-04.webp",
++      "assets/v3/saumeria/photo-05.webp",
++      "assets/v3/saumeria/photo-06.webp",
++      "assets/v3/saumeria/photo-07.webp",
++      "assets/v3/saumeria/photo-08.webp",
++    ],
++    pitch: "La première communauté privée et sécurisée au cœur de Tulum : 22 hectares de jungle préservée parsemés de cénotes naturels, avec condos, duplex, maisons et villas avec piscine privée.",
++  },
++  {
++    id: "aldea-savia",
++    name: "Aldea Savia",
++    location: "Quinta Avenida, Tulum, Mexique",
++    type: "Condo · Duplex · Maison",
++    stage: "Phase 3 en prévente",
++    price: "144 283 $ US",
++    cover: "assets/v3/aldea-savia/photo-01.webp",
++    gallery: [
++      "assets/v3/aldea-savia/photo-01.webp",
++      "assets/v3/aldea-savia/photo-02.webp",
++      "assets/v3/aldea-savia/photo-03.webp",
++      "assets/v3/aldea-savia/photo-04.webp",
++      "assets/v3/aldea-savia/photo-05.webp",
++      "assets/v3/aldea-savia/photo-06.webp",
++      "assets/v3/aldea-savia/photo-07.webp",
++      "assets/v3/aldea-savia/photo-08.webp",
++    ],
++    pitch: "Une communauté privée dans la jungle maya, sur la Quinta Avenida de Tulum : 4 phases sur 10 hectares, conçues selon des principes durables et certifiées EDGE.",
++  },
++  {
++    id: "the-court",
++    name: "The Court",
++    location: "Carvoeiro, Algarve, Portugal",
++    type: "Appartement",
++    stage: "Sur plan",
++    price: "339 416 $ US",
++    cover: "assets/v3/the-court/photo-01.webp",
++    gallery: [
++      "assets/v3/the-court/photo-01.webp",
++      "assets/v3/the-court/photo-02.webp",
++      "assets/v3/the-court/photo-03.webp",
++      "assets/v3/the-court/photo-04.webp",
++      "assets/v3/the-court/photo-05.webp",
++      "assets/v3/the-court/photo-06.webp",
++      "assets/v3/the-court/photo-07.webp",
++      "assets/v3/the-court/photo-08.webp",
++    ],
++    pitch: "104 appartements meublés dans le village de Carvoeiro, près des plages dorées et des falaises de l'Algarve, avec un rendement garanti de 5 % les trois premières années selon le promoteur.",
++  },
++  {
++    id: "primelife",
++    name: "Primelife",
++    location: "Carvoeiro, Algarve, Portugal",
++    type: "Appartement",
++    stage: "Sur plan",
++    price: "640 511 $ US",
++    cover: "assets/v3/primelife/photo-01.webp",
++    gallery: [
++      "assets/v3/primelife/photo-01.webp",
++      "assets/v3/primelife/photo-02.webp",
++      "assets/v3/primelife/photo-03.webp",
++      "assets/v3/primelife/photo-04.webp",
++      "assets/v3/primelife/photo-05.webp",
++      "assets/v3/primelife/photo-06.webp",
++      "assets/v3/primelife/photo-07.webp",
++      "assets/v3/primelife/photo-08.webp",
++    ],
++    pitch: "30 appartements de 2 et 3 chambres répartis en 5 blocs, à 750 m de la plage de Carvoeiro : lumière naturelle, grandes terrasses et gestion locative clé en main.",
++  },
+ ];
+ 
+ window.DESTINATIONS = [
+-  { name: "Punta Cana", accent: "", meta: "République dominicaine · plages, golf, Coral Golf Resort", img: "assets/hero-sunset-restored-v1.jpg" },
+-  { name: "Cap Cana", accent: "", meta: "République dominicaine · marina et résidences de marque", img: "assets/sunset/2026-09-05-1536x960.jpg" },
+-  { name: "Las", accent: "Terrenas", meta: "Samaná · village côtier et nature intacte", img: "assets/sunset/2026-06-2-2-584x438.jpg" },
+-  { name: "Tulum", accent: "", meta: "Mexique · Riviera Maya, jungle et cénotes", img: "assets/sunset/2026-02-10-Lavanda-584x438.jpg" },
+-  { name: "Algarve", accent: "", meta: "Portugal · falaises de Carvoeiro, Europe au soleil", img: "assets/sunset/2025-02-Carvoiero16-584x438.jpg" },
+-  { name: "Dubaï", accent: "", meta: "Émirats · tours iconiques et résidences de marque", img: "assets/sunset/2026-05-2014-584x438.jpg" },
++  { name: "Punta Cana", accent: "", meta: "République dominicaine · plages, golf, Coral Golf Resort", img: "assets/hero-sunset-restored-v1.jpg", projects: ["sun-garden", "azzure", "moon-garden-2"], select: "Punta Cana" },
++  { name: "Cap Cana", accent: "", meta: "République dominicaine · marina et résidences de marque", img: "assets/sunset/2026-09-05-1536x960.jpg", projects: ["ac-residences", "bonita-beach"], select: "Cap Cana" },
++  { name: "Las", accent: "Terrenas", meta: "Samaná · village côtier et nature intacte", img: "assets/sunset/2026-06-2-2-584x438.jpg", projects: [], page: "/explorer#las-terrenas", select: "Las Terrenas" },
++  { name: "Tulum", accent: "", meta: "Mexique · Riviera Maya, jungle et cénotes", img: "assets/sunset/2026-02-10-Lavanda-584x438.jpg", projects: ["saumeria", "aldea-savia"], select: "Tulum" },
++  { name: "Algarve", accent: "", meta: "Portugal · falaises de Carvoeiro, Europe au soleil", img: "assets/sunset/2025-02-Carvoiero16-584x438.jpg", projects: ["the-court", "primelife"], select: "Algarve" },
++  { name: "Dubaï", accent: "", meta: "Émirats · tours iconiques et résidences de marque", img: "assets/sunset/2026-05-2014-584x438.jpg", projects: [], select: "Dubaï" },
+ ];
+ 
+ /* IMGS:BEGIN (généré par tools/build-images.py) */
+ window.IMGS = {"assets/azzure-1.jpg":[1536,974,[240,480,960,1536]],"assets/azzure-facade.jpg":[1536,974,[240,480,960,1536]],"assets/azzure-lobby.jpg":[1536,975,[240,480,960,1536]],"assets/azzure-piscine.jpg":[1536,975,[240,480,960,1536]],"assets/azzure-salon.jpg":[1536,974,[240,480,960,1536]],"assets/hero-sunset-restored-v1.jpg":[2200,1720,[240,480,960,1600,2200]],"assets/mathieu-on-site.jpg":[1556,2200,[240,480,960,1556]],"assets/moon-building.jpg":[2200,1237,[240,480,960,1600,2200]],"assets/moon-garden-2.jpg":[2200,1423,[240,480,960,1600,2200]],"assets/sun-garden-1.jpg":[2200,1237,[240,480,960,1600,2200]],"assets/sun-pool.jpg":[2200,1237,[240,480,960,1600,2200]],"assets/sunset/2025-02-Carvoiero16-584x438.jpg":[1600,1200,[240,480,960,1600]],"assets/sunset/2026-02-10-Lavanda-584x438.jpg":[1600,1200,[240,480,960,1600]],"assets/sunset/2026-02-29-1-1536x864.jpg":[1600,900,[240,480,960,1600]],"assets/sunset/2026-02-30-1-1536x864.jpg":[1600,900,[240,480,960,1600]],"assets/sunset/2026-02-35-2-1536x1536.jpg":[1600,1600,[240,480,960,1600]],"assets/sunset/2026-05-2014-584x438.jpg":[1600,1200,[240,480,960,1600]],"assets/sunset/2026-06-2-2-584x438.jpg":[1600,1200,[240,480,960,1600]],"assets/sunset/2026-09-02-1536x1089.jpg":[1600,1134,[240,480,960,1600]],"assets/sunset/2026-09-03-584x438.jpg":[1600,1200,[240,480,960,1600]],"assets/sunset/2026-09-04-584x438.jpg":[1600,1200,[240,480,960,1600]],"assets/sunset/2026-09-05-1536x960.jpg":[1600,1000,[240,480,960,1600]],"assets/sunset/2026-09-06-584x438.jpg":[1600,1200,[240,480,960,1600]],"assets/sunset/2026-09-3-1536x1119.jpg":[1600,1165,[240,480,960,1600]],"assets/sunset/2026-09-4-584x438.jpg":[1600,1200,[240,480,960,1600]],"assets/sunset/2026-09-6-584x438.jpg":[1600,1200,[240,480,960,1600]],"assets/sunset/2026-09-8-1536x1119.jpg":[1600,1165,[240,480,960,1600]],"assets/sunset/2026-09-9-1536x1119.jpg":[1600,1165,[240,480,960,1600]]};
+ /* IMGS:END */
+ /* FEED:BEGIN (repli statique généré par tools/build_feed.py — ne pas éditer) */
+-window.PROJECT_FEED = {"version":2,"updated_at":"2026-12-03T21:30:00-05:00","updated_label":"3 décembre 2026","source":"Portail Sunset Advisor (1er déc. 2026), brochures officielles et pages publiques vérifiées le 3 déc. 2026","disclaimer":"Prix et disponibilités sujets à changement sans préavis; Mathieu confirme l'unité, le prix et le plan de paiement par écrit avant toute réservation.","projects":[{"id":"sun-garden","price_from_usd":159500,"facts":{"developer":"Gesproin Group","status":"Début de construction imminent","delivery":"À confirmer par le promoteur","total_units":"203 condos · 5 immeubles (A à E)","available_units":113,"reservation":"Non publiée (Mathieu confirme)","confotur":"Non indiqué par le promoteur","rental":"Gestion locative privée et personnalisée offerte","furnished":"Forfaits d'ameublement haut de gamme offerts"},"inventory_source":"Disponibilités du promoteur en direct · 1er déc. 2026","units":[{"label":"1 chambre","bedrooms":1,"sqft":[377,538],"m2":[35,50],"price_usd":[159500,172725],"available":12,"total":35,"note":"Types 1A à 1C"},{"label":"2 chambres","bedrooms":2,"sqft":[764,947],"m2":[71,88],"price_usd":[275500,449820],"available":92,"total":152,"note":"Types 2A à 2F, dont 2C Plus"},{"label":"3 chambres","bedrooms":3,"sqft":[1001,1087],"m2":[93,101],"price_usd":[362250,523950],"available":9,"total":16,"note":"Types 3A à 3C"}],"unit_options":["Unités swim-up avec accès direct à la piscine","Penthouses avec terrasse panoramique","Unités de coin lumineuses","Condos avec picuzzi privé"],"payment_plans":[{"name":"Plan du promoteur","steps":[[20,"Signature du contrat"],[30,"Pendant la construction"],[50,"À la livraison"]]}],"payment_notes":[],"documents":[{"kind":"pdf","title":"Brochure officielle Sun Garden","detail":"51 pages · master plan p. 4 et 29 · plans des étages p. 30-34 · plans de chaque typologie p. 36-48","url":"https://www.sunsetrealestate.ca/wp-content/uploads/2025/03/Brochure-Sun-Garden.pdf","size":"5,8 Mo"},{"kind":"plan","title":"Master plan & plans d'unités","detail":"Directement dans la brochure, page 29","url":"https://www.sunsetrealestate.ca/wp-content/uploads/2025/03/Brochure-Sun-Garden.pdf#page=29"},{"kind":"3d","title":"Visite virtuelle 3D","detail":"Maquette interactive du projet","url":"https://devppgstudios.com/DEV/coral/coral-sun-demo-endpoint/"}],"amenities":["Golf 18 trous redessiné par P.B. Dye","Lac de 48 000 m² pour activités nautiques","Grande piscine centrale de style resort","Piscine et bar sur le toit","Spa de luxe sur le toit","Gym et espace bien-être","Espace coworking","Piscine pour enfants","Restaurant et pool bar","Plage autour du lagon","Clubhouse et Lake Club","Accès au Pearl Beach Club","Tennis, padel et pickleball","Sentiers piétons et pistes cyclables","Zone commerciale avec restaurants","Recharge pour véhicules électriques","Sécurité 24/7","Réception de style hôtelier"],"location":[["Pearl Beach Club","3 min"],["Bávaro Adventure Park","4 min"],["Downtown Mall, Coco Bongo, Imagine","5 min"],["Aéroport international de Punta Cana","10 min"]]},{"id":"azzure","price_from_usd":169250,"facts":{"developer":"Bluewave Group","status":"Prévente · sur plan","delivery":"Septembre 2028","total_units":"115 appartements","available_units":83,"reservation":"Incluse dans le versement de 20 % à la signature","confotur":"Loi 16-95 CONFOTUR expliquée dans la brochure (p. 6) · admissibilité à confirmer","rental":"Gestion hôtelière BlueStays (Bluewave Group)","furnished":"Meublé, électroménagers et climatisation des chambres inclus"},"inventory_source":"Liste de prix du promoteur · 30 sept. 2026 (portail Sunset du 1er déc. 2026)","units":[{"label":"1 chambre","bedrooms":1,"sqft":[560,743],"m2":[52,69],"price_usd":[169250,194000],"available":19,"total":19,"note":"Type B"},{"label":"2 chambres","bedrooms":2,"sqft":[743,1496],"m2":[69,139],"price_usd":[216750,367750],"available":55,"total":55,"note":"Types C, D, E (avec family) et F"},{"label":"3 chambres","bedrooms":3,"sqft":[1313,1690],"m2":[122,157],"price_usd":[390250,454750],"available":9,"total":9,"note":"Type G"}],"unit_options":["Casier privé en option : 3,55 m² dès 8 500 $ US, jusqu'à 4,94 m² pour 12 250 $ US","Face à la fin des trous 1 et 10 du golf"],"payment_plans":[{"name":"Plan 1","steps":[[20,"À la signature"],[40,"Versements flexibles pendant la construction"],[40,"À la livraison"]]},{"name":"Plan 2 · rabais de 5 %","steps":[[60,"À la signature"],[20,"Pendant la construction"],[20,"À la livraison"]]},{"name":"Plan 3 · rabais de 7 %","steps":[[90,"À la signature"],[10,"À la livraison"]]}],"payment_notes":["Rabais selon les modalités de paiement (brochure p. 46-48)."],"documents":[{"kind":"pdf","title":"Brochure officielle Azzure at Coral Golf","detail":"49 pages · CONFOTUR p. 6 · Coral Golf Resort p. 17-23 · plans des 7 types d'unités p. 31-38 · plans de paiement p. 46-48","url":"https://www.sunsetrealestate.ca/wp-content/uploads/2026/02/Brochure-Azzure-at-Coral-Golf.pdf","size":"15,8 Mo"},{"kind":"plan","title":"Plans des unités (types A à G)","detail":"Directement dans la brochure, page 31","url":"https://www.sunsetrealestate.ca/wp-content/uploads/2026/02/Brochure-Azzure-at-Coral-Golf.pdf#page=31"},{"kind":"3d","title":"Outil de visite virtuelle 3D","detail":"Choisir son unité dans la maquette","url":"https://azzure.hauzd.app/"}],"amenities":["Piscine à débordement et piscine pour enfants","Lounge et solarium","Espace bien-être et gym","Golf 18 trous redessiné par P.B. Dye","Lac de 48 000 m² et plage autour du lagon","Clubhouse et Lake Club","Accès au Pearl Beach Club","Tennis et pickleball","Sentiers piétons et pistes cyclables","Zone commerciale avec restaurants","Recharge pour véhicules électriques","Sécurité 24/7"],"location":[["Pearl Beach Club","3 min"],["Bávaro Adventure Park","4 min"],["Downtown Mall","5 min"],["Aéroport international de Punta Cana","10 min"]]},{"id":"moon-garden-2","price_from_usd":283500,"facts":{"developer":"Gesproin Group","status":"En construction depuis juin 2025","delivery":"Septembre 2028","total_units":"108 condos · 5 étages","available_units":53,"reservation":"Promesse de 20 % au plus tard 30 jours après la réservation","confotur":"Non indiqué par le promoteur","rental":"Gestion hôtelière 5★ Garrya (Banyan Group) · environ 75 % du profit net aux propriétaires","furnished":"Meubles et électroménagers inclus"},"inventory_source":"Disponibilités du promoteur en direct · 1er déc. 2026","units":[{"label":"1 chambre","bedrooms":1,"sqft":[0,0],"m2":[0,0],"price_usd":null,"available":0,"total":9,"note":"Épuisé"},{"label":"2 chambres","bedrooms":2,"sqft":[714,791],"m2":[66,73],"price_usd":[283500,430500],"available":47,"total":90,"note":"Configuration lock-off possible"},{"label":"3 chambres","bedrooms":3,"sqft":[1073,1124],"m2":[100,104],"price_usd":[429450,504000],"available":6,"total":9,"note":"Configuration lock-off possible"}],"unit_options":["Piscine privée (picuzzi) pour chaque unité aux étages","Résidences swim-out au rez-de-chaussée","Vue sur le lagon ou sur le golf","Usage personnel annuel et échanges de séjours (Sanctuary Club)"],"payment_plans":[{"name":"Plan du promoteur","steps":[[20,"Promesse d'achat (≤ 30 jours après la réservation)"],[40,"Pendant la construction"],[40,"À la livraison"]]}],"payment_notes":[],"documents":[{"kind":"pdf","title":"Brochure officielle Moon Garden 2","detail":"32 pages · master plan Coral Golf p. 8-9 · master plan Moon Garden p. 15 · commodités p. 16 · spa p. 24","url":"https://www.sunsetrealestate.ca/wp-content/uploads/2025/02/Brochure-Moon-Garden-2-skompresowany.pdf","size":"6,1 Mo"},{"kind":"plan","title":"Master plan Moon Garden (phases 1 et 2)","detail":"Directement dans la brochure, page 15","url":"https://www.sunsetrealestate.ca/wp-content/uploads/2025/02/Brochure-Moon-Garden-2-skompresowany.pdf#page=15"},{"kind":"3d","title":"Visite virtuelle 3D Coral Golf Resort","detail":"Maquette interactive du domaine","url":"https://clientes.ppgstudios.com/coral_golf/_app/"}],"amenities":["Spa 5★ de plus de 5 000 pi² avec circuit d'eau intérieur et extérieur","Plage de lagon, terrasses et picuzzi privé","Conciergerie et réception hôtelière 5★","Sécurité 24 h","Accès privilégié au Pearl Beach Club","Kayak, restaurants, piscines et sport bar","Clinique sportive, centre de conditionnement et jardins","Accès au golf, ascenseurs et stationnement","Accès à toutes les commodités de la phase 1","Tarifs préférentiels et réservations prioritaires au golf"],"location":[["Plage","5 min"],["Pearl Beach Club et Bávaro Adventure Park","quelques minutes"],["Aéroport international de Punta Cana","moins de 12 min"]]},{"id":"ac-residences","price_from_usd":776042,"facts":{"developer":"Gesproin Group · architecture Morph","status":"Sur plan","delivery":"À confirmer par le promoteur","total_units":"60 résidences seulement","available_units":52,"reservation":"Non publiée (Mathieu confirme)","confotur":"Non indiqué par le promoteur","rental":"Programme propriétaires ONVIA · statut Marriott Bonvoy Gold Elite","furnished":"Entièrement meublé"},"inventory_source":"Disponibilités du promoteur en direct · 1er déc. 2026","units":[{"label":"1 chambre","bedrooms":1,"sqft":[0,0],"m2":[0,0],"price_usd":null,"available":0,"total":3,"note":"Épuisé"},{"label":"2 chambres","bedrooms":2,"sqft":[1184,1701],"m2":[110,158],"price_usd":[776042,1893510],"available":50,"total":55,"note":"Avec terrasses, jardins privés ou duplex"},{"label":"3 chambres","bedrooms":3,"sqft":[1539,1647],"m2":[143,153],"price_usd":[1381305,1403530],"available":2,"total":2,"note":null}],"unit_options":["Grandes terrasses, jardins privés et options duplex","Vues sur la mer et le golf"],"payment_plans":[{"name":"Plan du promoteur","steps":[[20,"Signature"],[40,"Pendant la construction"],[40,"À la livraison"]]}],"payment_notes":[],"documents":[{"kind":"pdf","title":"Catalogue officiel AC Residences (anglais)","detail":"60 pages · master plan p. 10 · plans de chaque typologie p. 43-57 · programme ONVIA p. 58-59","url":"https://acresidencescapcana.com/wp-content/uploads/2026/07/ENG-Catalogo-AC-Residences-by-Marriott-Cap-Cana.pdf","size":"3,3 Mo"},{"kind":"plan","title":"Master plan & typologies","detail":"Directement dans le catalogue, page 10","url":"https://acresidencescapcana.com/wp-content/uploads/2026/07/ENG-Catalogo-AC-Residences-by-Marriott-Cap-Cana.pdf#page=10"},{"kind":"pdf","title":"Catálogo oficial (espagnol)","detail":"Version espagnole du catalogue","url":"https://acresidencescapcana.com/wp-content/uploads/2026/06/ESP-Catalogo-AC-Residences-by-Marriott-CapCana_.pdf","size":"3,2 Mo"}],"amenities":["Piscine avec solarium","Restaurant et bar","Owner's Lounge et VIP Lounge","Rooftop","Gym","Espace coworking","Media Room","Kids Club","Salle d'événements","Sécurité 24/7","Services hôteliers 5★ à domicile (ONVIA)"],"location":[["Plage Juanillo","à quelques pas"],["Golf de Cap Cana","en face"],["Marina et aéroport international","quelques minutes"]]},{"id":"bonita-beach","price_from_usd":356000,"facts":{"developer":"Bonita Residences","status":"En construction depuis le 15 oct. 2026","delivery":"Déc. 2028 (Sunrise et villas) · juil. 2029 (Sunset) · déc. 2029 (Beach)","total_units":"584 appartements + 19 villas · 3 phases","available_units":123,"reservation":"5 000 $ US (15 000 $ US au-delà de 1 M$), 30 jours pour signer","confotur":"Oui : 0 % taxe de transfert et 0 % impôt foncier pendant 15 ans","rental":"À confirmer avec Mathieu","furnished":"À confirmer avec Mathieu"},"inventory_source":"Liste de prix du promoteur · 1er oct. 2026 (portail Sunset du 1er déc. 2026)","units":[{"label":"1 chambre + pièce de service","bedrooms":1,"sqft":[721,721],"m2":[67,67],"price_usd":[356000,499000],"available":46,"total":193,"note":"Vue golf"},{"label":"2 chambres","bedrooms":2,"sqft":[980,1625],"m2":[91,151],"price_usd":[489000,975000],"available":76,"total":371,"note":"Vues plage, golf ou mer; unités de coin convertibles en 3 ch."},{"label":"Villa 4 chambres","bedrooms":4,"sqft":[3002,3002],"m2":[279,279],"price_usd":[1970000,1970000],"available":1,"total":17,"note":"Villa avec jardin, vue golf"},{"label":"Villa 5 chambres","bedrooms":5,"sqft":[0,0],"m2":[0,0],"price_usd":null,"available":0,"total":3,"note":"Épuisé"}],"unit_options":["Vues golf et mer à partir du 5e étage","Seul projet du secteur autorisé à 8 étages + rooftop"],"payment_plans":[{"name":"Plan 30/40/30","steps":[[30,"Signature (réservation déduite)"],[40,"Versements sans intérêt pendant la construction"],[30,"Remise des clés"]]},{"name":"Plan 50/30/20 · rabais de 3 %","steps":[[50,"Signature"],[30,"Pendant la construction"],[20,"Livraison"]]},{"name":"Plan 80/20 · rabais de 5 %","steps":[[80,"Signature"],[20,"Livraison"]]}],"payment_notes":["Signature possible à distance (signature électronique, messager ou procuration).","Le dernier versement peut être financé par une banque dominicaine une fois le titre émis.","Projet financé à 100 % par les fonds propres du promoteur."],"documents":[],"documents_note":"La brochure officielle (43 pages : master plan, plan de chaque type d'appartement) est remise par le promoteur sur demande. Mathieu vous l'envoie directement, sans engagement.","amenities":["Crystal Lagoon® de 15 000 m² avec plage privée, sans sargasses","Beach club sur le lagon","Restaurant intérieur et extérieur","Rooftop avec piscine","2 gyms, dont un avec vue sur le golf","Spa","2 terrains de padel","Aire de jeux pour enfants"],"location":[["Plage Juanillo","2,5 min en voiturette"],["Golf Las Iguanas","sur place"]]}]};
++window.PROJECT_FEED = {"version":2,"schema":3,"updated_at":"2026-12-05T10:41:15-05:00","updated_label":"5 décembre 2026","source":"Portail Sunset Advisor (1er déc. 2026), brochures officielles et pages publiques vérifiées les 3 et 4 déc. 2026","disclaimer":"Prix et disponibilités sujets à changement sans préavis; Mathieu confirme l'unité, le prix et le plan de paiement par écrit avant toute réservation.","projects":[{"id":"sun-garden","price_from_usd":159500,"facts":{"developer":"Gesproin Group","status":"Début de construction imminent","delivery":"À confirmer par le promoteur","total_units":"203 condos · 5 immeubles (A à E)","available_units":113,"reservation":"Non publiée (Mathieu confirme)","confotur":"Non indiqué par le promoteur","rental":"Gestion locative privée et personnalisée offerte","furnished":"Forfaits d'ameublement haut de gamme offerts"},"inventory_source":"Disponibilités du promoteur en direct · 1er déc. 2026","units":[{"label":"1 chambre","bedrooms":1,"sqft":[377,538],"m2":[35,50],"price_usd":[159500,172725],"available":12,"total":35,"note":"Types 1A à 1C · Dispo aux étages 3 (5), 4 (4) et 5 (3)"},{"label":"2 chambres","bedrooms":2,"sqft":[764,947],"m2":[71,88],"price_usd":[275500,449820],"available":92,"total":152,"note":"Types 2A à 2F, dont 2C Plus · Dispo aux étages 1 (18), 2 (38), 3 (20), 4 (7) et 5 (9)"},{"label":"3 chambres","bedrooms":3,"sqft":[1001,1087],"m2":[93,101],"price_usd":[362250,523950],"available":9,"total":16,"note":"Types 3A à 3C · Dispo aux étages 1 (2), 2 (1), 3 (2) et 4 (4)"}],"unit_options":["Unités swim-up avec accès direct à la piscine","Penthouses avec terrasse panoramique","Unités de coin lumineuses","Condos avec picuzzi privé","Unité d'entrée : B508, 5e étage, 377 pi² + 54 pi² de terrasse, 159 500 $ US (Advisor, 1er déc. 2026)","13 plans de typologies (1A à 1C, 2A à 2F dont 2C Plus, 3A à 3C) : onglet Documents & plans"],"payment_plans":[{"name":"Plan du promoteur","steps":[[20,"Signature du contrat"],[30,"Pendant la construction"],[50,"À la livraison"]]}],"payment_notes":[],"documents":[{"kind":"pdf","title":"Brochure officielle Sun Garden","detail":"51 pages · master plan p. 4 et 29 · plans des étages p. 30-34 · plans de chaque typologie p. 36-48","url":"assets/docs/sun-garden-brochure.pdf","size":"5,5 Mo"},{"kind":"plan","title":"Master plan & plans d'unités","detail":"Directement dans la brochure, page 29","url":"assets/docs/sun-garden-brochure.pdf#page=29"},{"kind":"3d","title":"Visite virtuelle 3D","detail":"Maquette interactive du projet","url":"https://devppgstudios.com/DEV/coral/coral-sun-demo-endpoint/"}],"amenities":["Golf 18 trous redessiné par P.B. Dye","Lac de 48 000 m² pour activités nautiques","Grande piscine centrale de style resort","Piscine et bar sur le toit","Spa de luxe sur le toit","Gym et espace bien-être","Espace coworking","Piscine pour enfants","Restaurant et pool bar","Plage autour du lagon","Clubhouse et Lake Club","Accès au Pearl Beach Club","Tennis, padel et pickleball","Sentiers piétons et pistes cyclables","Zone commerciale avec restaurants","Recharge pour véhicules électriques","Sécurité 24/7","Réception de style hôtelier"],"location":[["Pearl Beach Club","3 min"],["Bávaro Adventure Park","4 min"],["Downtown Mall, Coco Bongo, Imagine","5 min"],["Aéroport international de Punta Cana","10 min"]],"city":"Punta Cana","country":"République dominicaine","sector":"Coral Golf Resort · Cabeza de Toro / Bávaro","location_source":"Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026","plans":[{"title":"Master plan Sun Garden","src":"assets/v3/sun-garden/plan-01.webp","thumb":"assets/v3/sun-garden/plan-01-480.webp"},{"title":"Plan du 1er niveau · réception, piscine, pool bar","src":"assets/v3/sun-garden/plan-02.webp","thumb":"assets/v3/sun-garden/plan-02-480.webp"},{"title":"Plan du 2e niveau","src":"assets/v3/sun-garden/plan-03.webp","thumb":"assets/v3/sun-garden/plan-03-480.webp"},{"title":"Plan du 3e niveau","src":"assets/v3/sun-garden/plan-04.webp","thumb":"assets/v3/sun-garden/plan-04-480.webp"},{"title":"Plan du 4e niveau","src":"assets/v3/sun-garden/plan-05.webp","thumb":"assets/v3/sun-garden/plan-05-480.webp"},{"title":"Plan du 5e niveau · restaurant, coworking, gym, spa","src":"assets/v3/sun-garden/plan-06.webp","thumb":"assets/v3/sun-garden/plan-06-480.webp"},{"title":"1 chambre · type 1A · 56,36 m² total","src":"assets/v3/sun-garden/plan-07.webp","thumb":"assets/v3/sun-garden/plan-07-480.webp"},{"title":"1 chambre · type 1B","src":"assets/v3/sun-garden/plan-08.webp","thumb":"assets/v3/sun-garden/plan-08-480.webp"},{"title":"1 chambre · type 1C","src":"assets/v3/sun-garden/plan-09.webp","thumb":"assets/v3/sun-garden/plan-09-480.webp"},{"title":"2 chambres · type 2A · 96,22 m² total","src":"assets/v3/sun-garden/plan-10.webp","thumb":"assets/v3/sun-garden/plan-10-480.webp"},{"title":"2 chambres · type 2B · 105,12 m² total","src":"assets/v3/sun-garden/plan-11.webp","thumb":"assets/v3/sun-garden/plan-11-480.webp"},{"title":"2 chambres · type 2C · 134,21 m² total","src":"assets/v3/sun-garden/plan-12.webp","thumb":"assets/v3/sun-garden/plan-12-480.webp"},{"title":"2 chambres · type 2C Plus · 160,84 m² total","src":"assets/v3/sun-garden/plan-13.webp","thumb":"assets/v3/sun-garden/plan-13-480.webp"},{"title":"2 chambres · type 2D","src":"assets/v3/sun-garden/plan-14.webp","thumb":"assets/v3/sun-garden/plan-14-480.webp"},{"title":"2 chambres · type 2E","src":"assets/v3/sun-garden/plan-15.webp","thumb":"assets/v3/sun-garden/plan-15-480.webp"},{"title":"2 chambres · type 2F","src":"assets/v3/sun-garden/plan-16.webp","thumb":"assets/v3/sun-garden/plan-16-480.webp"},{"title":"3 chambres · type 3A · 115,05 m² total","src":"assets/v3/sun-garden/plan-17.webp","thumb":"assets/v3/sun-garden/plan-17-480.webp"},{"title":"3 chambres · type 3B","src":"assets/v3/sun-garden/plan-18.webp","thumb":"assets/v3/sun-garden/plan-18-480.webp"},{"title":"3 chambres · type 3C","src":"assets/v3/sun-garden/plan-19.webp","thumb":"assets/v3/sun-garden/plan-19-480.webp"}]},{"id":"azzure","price_from_usd":169250,"facts":{"developer":"Bluewave Group","status":"Prévente · sur plan","delivery":"Septembre 2028","total_units":"115 appartements","available_units":83,"reservation":"Incluse dans le versement de 20 % à la signature","confotur":"Loi 16-95 CONFOTUR expliquée dans la brochure (p. 6) · admissibilité à confirmer","rental":"Gestion hôtelière BlueStays (Bluewave Group)","furnished":"Meublé, électroménagers et climatisation des chambres inclus"},"inventory_source":"Liste de prix du promoteur · 30 sept. 2026 (portail Sunset du 1er déc. 2026)","units":[{"label":"1 chambre","bedrooms":1,"sqft":[560,743],"m2":[52,69],"price_usd":[169250,194000],"available":19,"total":19,"note":"Type B"},{"label":"2 chambres","bedrooms":2,"sqft":[743,1496],"m2":[69,139],"price_usd":[216750,367750],"available":55,"total":55,"note":"Types C, D, E (avec family) et F"},{"label":"3 chambres","bedrooms":3,"sqft":[1313,1690],"m2":[122,157],"price_usd":[390250,454750],"available":9,"total":9,"note":"Type G"}],"unit_options":["Casier privé en option : 3,55 m² dès 8 500 $ US, jusqu'à 4,94 m² pour 12 250 $ US","Face à la fin des trous 1 et 10 du golf","7 plans de typologies (A à G) : onglet Documents & plans"],"payment_plans":[{"name":"Plan 1","steps":[[20,"À la signature"],[40,"Versements flexibles pendant la construction"],[40,"À la livraison"]]},{"name":"Plan 2 · rabais de 5 %","steps":[[60,"À la signature"],[20,"Pendant la construction"],[20,"À la livraison"]]},{"name":"Plan 3 · rabais de 7 %","steps":[[90,"À la signature"],[10,"À la livraison"]]}],"payment_notes":["Rabais selon les modalités de paiement (brochure p. 46-48)."],"documents":[{"kind":"pdf","title":"Brochure officielle Azzure at Coral Golf","detail":"49 pages · CONFOTUR p. 6 · Coral Golf Resort p. 17-23 · plans des 7 types d'unités p. 31-38 · plans de paiement p. 46-48","url":"assets/docs/azzure-brochure.pdf","size":"13,4 Mo"},{"kind":"plan","title":"Plans des unités (types A à G)","detail":"Directement dans la brochure, page 31","url":"assets/docs/azzure-brochure.pdf#page=31"},{"kind":"3d","title":"Outil de visite virtuelle 3D","detail":"Choisir son unité dans la maquette","url":"https://azzure.hauzd.app/"}],"amenities":["Piscine à débordement et piscine pour enfants","Lounge et solarium","Espace bien-être et gym","Golf 18 trous redessiné par P.B. Dye","Lac de 48 000 m² et plage autour du lagon","Clubhouse et Lake Club","Accès au Pearl Beach Club","Tennis et pickleball","Sentiers piétons et pistes cyclables","Zone commerciale avec restaurants","Recharge pour véhicules électriques","Sécurité 24/7"],"location":[["Pearl Beach Club","3 min"],["Bávaro Adventure Park","4 min"],["Downtown Mall","5 min"],["Aéroport international de Punta Cana","10 min"]],"city":"Punta Cana","country":"République dominicaine","sector":"Coral Golf Resort · Cabeza de Toro / Bávaro","location_source":"Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026","plans":[{"title":"Type A · 1 chambre · dès 409 pi²","src":"assets/v3/azzure/plan-01.webp","thumb":"assets/v3/azzure/plan-01-480.webp"},{"title":"Type B · 1 chambre · dès 549 pi²","src":"assets/v3/azzure/plan-02.webp","thumb":"assets/v3/azzure/plan-02-480.webp"},{"title":"Type C · 2 chambres · dès 700 pi²","src":"assets/v3/azzure/plan-03.webp","thumb":"assets/v3/azzure/plan-03-480.webp"},{"title":"Type D · 2 chambres · dès 742 pi²","src":"assets/v3/azzure/plan-04.webp","thumb":"assets/v3/azzure/plan-04-480.webp"},{"title":"Type E · 2 chambres + salle à manger · dès 1 173 pi²","src":"assets/v3/azzure/plan-05.webp","thumb":"assets/v3/azzure/plan-05-480.webp"},{"title":"Type F · 2 chambres · dès 958 pi²","src":"assets/v3/azzure/plan-06.webp","thumb":"assets/v3/azzure/plan-06-480.webp"},{"title":"Type G · 3 chambres · dès 1 313 pi²","src":"assets/v3/azzure/plan-07.webp","thumb":"assets/v3/azzure/plan-07-480.webp"},{"title":"Plan de paiement 1","src":"assets/v3/azzure/plan-08.webp","thumb":"assets/v3/azzure/plan-08-480.webp"},{"title":"Plan de paiement 2","src":"assets/v3/azzure/plan-09.webp","thumb":"assets/v3/azzure/plan-09-480.webp"},{"title":"Plan de paiement 3","src":"assets/v3/azzure/plan-10.webp","thumb":"assets/v3/azzure/plan-10-480.webp"}]},{"id":"moon-garden-2","price_from_usd":283500,"facts":{"developer":"Gesproin Group","status":"En construction depuis juin 2025","delivery":"Septembre 2028","total_units":"108 condos · 5 étages","available_units":53,"reservation":"Promesse de 20 % au plus tard 30 jours après la réservation","confotur":"Non indiqué par le promoteur","rental":"Gestion hôtelière 5★ Garrya (Banyan Group) · environ 75 % du profit net aux propriétaires","furnished":"Meubles et électroménagers inclus"},"inventory_source":"Disponibilités du promoteur en direct · 1er déc. 2026","units":[{"label":"1 chambre","bedrooms":1,"sqft":[0,0],"m2":[0,0],"price_usd":null,"available":0,"total":9,"note":"Épuisé"},{"label":"2 chambres","bedrooms":2,"sqft":[714,791],"m2":[66,73],"price_usd":[283500,430500],"available":47,"total":90,"note":"Configuration lock-off possible · Dispo aux étages 1 (2), 2 (16), 3 (9), 4 (12) et 5 (8)"},{"label":"3 chambres","bedrooms":3,"sqft":[1073,1124],"m2":[100,104],"price_usd":[429450,504000],"available":6,"total":9,"note":"Configuration lock-off possible · Dispo aux étages 2 (1), 3 (3), 4 (1) et 5 (1)"}],"unit_options":["Piscine privée (picuzzi) pour chaque unité aux étages","Résidences swim-out au rez-de-chaussée","Vue sur le lagon ou sur le golf","Usage personnel annuel et échanges de séjours (Sanctuary Club)","Plans par unité chez le promoteur (B110, B210, A206, A202, A201, B102, A211, B114) : Mathieu vous les envoie"],"payment_plans":[{"name":"Plan du promoteur","steps":[[20,"Promesse d'achat (≤ 30 jours après la réservation)"],[40,"Pendant la construction"],[40,"À la livraison"]]}],"payment_notes":[],"documents":[{"kind":"pdf","title":"Brochure officielle Moon Garden 2","detail":"32 pages · master plan Coral Golf p. 8-9 · master plan Moon Garden p. 15 · commodités p. 16 · spa p. 24","url":"assets/docs/moon-garden-2-brochure.pdf","size":"5,6 Mo"},{"kind":"plan","title":"Master plan Moon Garden (phases 1 et 2)","detail":"Directement dans la brochure, page 15","url":"assets/docs/moon-garden-2-brochure.pdf#page=15"},{"kind":"3d","title":"Visite virtuelle 3D Coral Golf Resort","detail":"Maquette interactive du domaine","url":"https://clientes.ppgstudios.com/coral_golf/_app/"}],"amenities":["Spa 5★ de plus de 5 000 pi² avec circuit d'eau intérieur et extérieur","Plage de lagon, terrasses et picuzzi privé","Conciergerie et réception hôtelière 5★","Sécurité 24 h","Accès privilégié au Pearl Beach Club","Kayak, restaurants, piscines et sport bar","Clinique sportive, centre de conditionnement et jardins","Accès au golf, ascenseurs et stationnement","Accès à toutes les commodités de la phase 1","Tarifs préférentiels et réservations prioritaires au golf"],"location":[["Plage","5 min"],["Pearl Beach Club et Bávaro Adventure Park","quelques minutes"],["Aéroport international de Punta Cana","moins de 12 min"]],"city":"Punta Cana","country":"République dominicaine","sector":"Coral Golf Resort · Cabeza de Toro / Bávaro","location_source":"Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026","plans":[{"title":"Master plan Moon Garden · phases 1 et 2","src":"assets/v3/moon-garden-2/plan-01.webp","thumb":"assets/v3/moon-garden-2/plan-01-480.webp"},{"title":"Master plan Coral Golf Resort","src":"assets/v3/moon-garden-2/plan-02.webp","thumb":"assets/v3/moon-garden-2/plan-02-480.webp"},{"title":"Commodités du projet","src":"assets/v3/moon-garden-2/plan-03.webp","thumb":"assets/v3/moon-garden-2/plan-03-480.webp"}]},{"id":"ac-residences","price_from_usd":776042,"facts":{"developer":"Gesproin Group · architecture Morph","status":"Sur plan","delivery":"À confirmer par le promoteur","total_units":"60 résidences seulement","available_units":52,"reservation":"Non publiée (Mathieu confirme)","confotur":"Non indiqué par le promoteur","rental":"Programme propriétaires ONVIA · statut Marriott Bonvoy Gold Elite","furnished":"Entièrement meublé"},"inventory_source":"Disponibilités du promoteur en direct · 1er déc. 2026","units":[{"label":"1 chambre","bedrooms":1,"sqft":[0,0],"m2":[0,0],"price_usd":null,"available":0,"total":3,"note":"Épuisé"},{"label":"2 chambres","bedrooms":2,"sqft":[1184,1701],"m2":[110,158],"price_usd":[776042,1893510],"available":50,"total":55,"note":"Avec terrasses, jardins privés ou duplex · Étages 1 à 6"},{"label":"3 chambres","bedrooms":3,"sqft":[1539,1647],"m2":[143,153],"price_usd":[1381305,1403530],"available":2,"total":2,"note":"Étages 1 et 4"}],"unit_options":["Grandes terrasses, jardins privés et options duplex","Vues sur la mer et le golf","15 plans de typologies (106, 107, 201 à 212 dont duplex, 301, 302) : onglet Documents & plans"],"payment_plans":[{"name":"Plan du promoteur","steps":[[20,"Signature"],[40,"Pendant la construction"],[40,"À la livraison"]]}],"payment_notes":[],"documents":[{"kind":"pdf","title":"Catalogue officiel AC Residences (anglais)","detail":"60 pages · master plan p. 10 · plans de chaque typologie p. 43-57 · programme ONVIA p. 58-59","url":"assets/docs/ac-residences-catalogue-en.pdf","size":"3,2 Mo"},{"kind":"plan","title":"Master plan & typologies","detail":"Directement dans le catalogue, page 10","url":"assets/docs/ac-residences-catalogue-en.pdf#page=10"},{"kind":"pdf","title":"Catálogo oficial (espagnol)","detail":"Version espagnole du catalogue","url":"assets/docs/ac-residences-catalogo-es.pdf","size":"3,0 Mo"}],"amenities":["Piscine avec solarium","Restaurant et bar","Owner's Lounge et VIP Lounge","Rooftop","Gym","Espace coworking","Media Room","Kids Club","Salle d'événements","Sécurité 24/7","Services hôteliers 5★ à domicile (ONVIA)"],"location":[["Plage Juanillo","à quelques pas"],["Golf de Cap Cana","en face"],["Marina et aéroport international","quelques minutes"]],"city":"Cap Cana","country":"République dominicaine","sector":"Face au golf, à quelques pas de la plage Juanillo","location_source":"Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026","plans":[{"title":"Master plan · lobby, restaurant, piscine, lounges","src":"assets/v3/ac-residences/plan-01.webp","thumb":"assets/v3/ac-residences/plan-01-480.webp"},{"title":"Type 106 · 1 chambre · 76,35 m² int.","src":"assets/v3/ac-residences/plan-02.webp","thumb":"assets/v3/ac-residences/plan-02-480.webp"},{"title":"Type 107 · 1 chambre · 77,42 m² int.","src":"assets/v3/ac-residences/plan-03.webp","thumb":"assets/v3/ac-residences/plan-03-480.webp"},{"title":"Type 201 · 2 chambres · 109,82 m² int.","src":"assets/v3/ac-residences/plan-04.webp","thumb":"assets/v3/ac-residences/plan-04-480.webp"},{"title":"Type 202 · 2 chambres · 113,54 m² int.","src":"assets/v3/ac-residences/plan-05.webp","thumb":"assets/v3/ac-residences/plan-05-480.webp"},{"title":"Type 203 · 2 chambres · 111,83 m² int.","src":"assets/v3/ac-residences/plan-06.webp","thumb":"assets/v3/ac-residences/plan-06-480.webp"},{"title":"Type 204 · 2 chambres · 111,27 m² int.","src":"assets/v3/ac-residences/plan-07.webp","thumb":"assets/v3/ac-residences/plan-07-480.webp"},{"title":"Type 210 · 2 ch. duplex · niveau 0","src":"assets/v3/ac-residences/plan-08.webp","thumb":"assets/v3/ac-residences/plan-08-480.webp"},{"title":"Type 210 · 2 ch. duplex · niveau 1","src":"assets/v3/ac-residences/plan-09.webp","thumb":"assets/v3/ac-residences/plan-09-480.webp"},{"title":"Type 211 · 2 ch. duplex · niveau 0","src":"assets/v3/ac-residences/plan-10.webp","thumb":"assets/v3/ac-residences/plan-10-480.webp"},{"title":"Type 211 · 2 ch. duplex · niveau 1","src":"assets/v3/ac-residences/plan-11.webp","thumb":"assets/v3/ac-residences/plan-11-480.webp"},{"title":"Type 212 · 2 ch. duplex · niveau 0","src":"assets/v3/ac-residences/plan-12.webp","thumb":"assets/v3/ac-residences/plan-12-480.webp"},{"title":"Type 212 · 2 ch. duplex · niveau 1","src":"assets/v3/ac-residences/plan-13.webp","thumb":"assets/v3/ac-residences/plan-13-480.webp"},{"title":"Type 301 · 3 chambres · 153,20 m² int.","src":"assets/v3/ac-residences/plan-14.webp","thumb":"assets/v3/ac-residences/plan-14-480.webp"},{"title":"Type 302 · 3 chambres · 142,73 m² int. + jardin","src":"assets/v3/ac-residences/plan-15.webp","thumb":"assets/v3/ac-residences/plan-15-480.webp"}]},{"id":"bonita-beach","price_from_usd":356000,"facts":{"developer":"Bonita Residences","status":"En construction depuis le 15 oct. 2026","delivery":"Déc. 2028 (Sunrise et villas) · juil. 2029 (Sunset) · déc. 2029 (Beach)","total_units":"584 appartements + 19 villas · 3 phases","available_units":123,"reservation":"5 000 $ US (15 000 $ US au-delà de 1 M$), 30 jours pour signer","confotur":"Oui : 0 % taxe de transfert et 0 % impôt foncier pendant 15 ans","rental":"À confirmer avec Mathieu","furnished":"À confirmer avec Mathieu"},"inventory_source":"Liste de prix du promoteur · 1er oct. 2026 (portail Sunset du 1er déc. 2026)","units":[{"label":"1 chambre + pièce de service","bedrooms":1,"sqft":[721,721],"m2":[67,67],"price_usd":[356000,499000],"available":46,"total":193,"note":"Vue golf · Étages 1 à 8"},{"label":"2 chambres","bedrooms":2,"sqft":[980,1625],"m2":[91,151],"price_usd":[489000,975000],"available":76,"total":371,"note":"Vues plage, golf ou mer; unités de coin convertibles en 3 ch. · Étages 1 à 8"},{"label":"Villa 4 chambres","bedrooms":4,"sqft":[3002,3002],"m2":[279,279],"price_usd":[1970000,1970000],"available":1,"total":17,"note":"Villa avec jardin, vue golf"},{"label":"Villa 5 chambres","bedrooms":5,"sqft":[0,0],"m2":[0,0],"price_usd":null,"available":0,"total":3,"note":"Épuisé"}],"unit_options":["Vues golf et mer à partir du 5e étage","Seul projet du secteur autorisé à 8 étages + rooftop"],"payment_plans":[{"name":"Plan 30/40/30","steps":[[30,"Signature (réservation déduite)"],[40,"Versements sans intérêt pendant la construction"],[30,"Remise des clés"]]},{"name":"Plan 50/30/20 · rabais de 3 %","steps":[[50,"Signature"],[30,"Pendant la construction"],[20,"Livraison"]]},{"name":"Plan 80/20 · rabais de 5 %","steps":[[80,"Signature"],[20,"Livraison"]]}],"payment_notes":["Signature possible à distance (signature électronique, messager ou procuration).","Le dernier versement peut être financé par une banque dominicaine une fois le titre émis.","Projet financé à 100 % par les fonds propres du promoteur."],"documents":[],"documents_note":"La brochure officielle (43 pages : master plan, plan de chaque type d'appartement) est remise par le promoteur sur demande. Mathieu vous l'envoie directement, sans engagement.","amenities":["Crystal Lagoon® de 15 000 m² avec plage privée, sans sargasses","Beach club sur le lagon","Restaurant intérieur et extérieur","Rooftop avec piscine","2 gyms, dont un avec vue sur le golf","Spa","2 terrains de padel","Aire de jeux pour enfants"],"location":[["Plage Juanillo","2,5 min en voiturette"],["Golf Las Iguanas","sur place"]],"city":"Cap Cana","country":"République dominicaine","sector":"Golf Las Iguanas · 2,5 min de la plage Juanillo","location_source":"Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026","plans":[]},{"id":"saumeria","price_from_usd":148023,"city":"Tulum","country":"Mexique","sector":"SM 003, Calle 8 Norte, 77762 Tulum (Quintana Roo)","location_source":"Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026","facts":{"developer":"Onix Living","status":"Sur plan","delivery":"À confirmer par le promoteur","total_units":"234 unités · 2 privadas (Lavanda et Aloe) · communauté de 22 ha","available_units":70,"reservation":"Dépôt de 50 000 MXN, inclus dans l'acompte de 30 %","confotur":null,"rental":"Gestion libre, au choix du propriétaire","furnished":"Cuisine équipée (four, plaque, hotte, chauffe-eau, placards) · mobilier en option (Actual Studio)"},"inventory_source":"Liste de prix du promoteur · 19 nov. 2026 (portail Sunset du 1er déc. 2026)","units":[{"label":"1 chambre","bedrooms":1,"sqft":[549,549],"m2":[51,51],"price_usd":[148023,165807],"available":4,"total":6,"note":"Condo"},{"label":"2 chambres","bedrooms":2,"sqft":[753,926],"m2":[70,86],"price_usd":[158296,203102],"available":49,"total":144,"note":"Condo tour A, duplex rooftop ou duplex garden"},{"label":"3 chambres","bedrooms":3,"sqft":[1358,1358],"m2":[126,126],"price_usd":[322993,322993],"available":2,"total":27,"note":"Maisons Lavanda · jardin de 95 m²"},{"label":"Villa 4 chambres","bedrooms":4,"sqft":[1914,1914],"m2":[178,178],"price_usd":[400743,602190],"available":15,"total":57,"note":"Villas Palo Santo (privada Aloe) · piscine privée · terrasse 22,35 m² · jardin 176 à 378 m²"}],"unit_options":["Environ 45 % d'espaces verts","Cénotes naturels protégés dans la communauté","Services enfouis, communauté privée et sécurisée"],"payment_plans":[{"name":"Plan du promoteur","steps":[[30,"Acompte (dépôt de 50 000 MXN inclus)"],[40,"Pendant la construction"],[30,"À la livraison"]]}],"payment_notes":["Prix affichés en $ US par le portail Sunset (liste du promoteur en pesos mexicains) : Mathieu confirme le montant exact au moment de réserver."],"documents":[{"kind":"pdf","title":"Brochure officielle Saumeria","detail":"Présentation complète des privadas Lavanda et Aloe","url":"assets/docs/saumeria-brochure.pdf","size":"6,5 Mo"},{"kind":"3d","title":"Visite virtuelle 360°","detail":"Visite immersive du promoteur","url":"https://kuula.co/share/5kqrY/collection/7JCDy?logo=0&info=0&fs=1&vr=1&initload=0&thumbs=1"}],"plans":[{"title":"Plan d'ensemble Saumeria · vue aérienne","src":"assets/v3/saumeria/plan-01.webp","thumb":"assets/v3/saumeria/plan-01-480.webp"}],"documents_note":"Les plans détaillés de chaque modèle (condo, duplex, maison Lavanda, villa Palo Santo) sont remis par le promoteur. Mathieu vous les envoie directement, sans engagement.","amenities":["Piscine olympique et piscines de privada","Cénotes naturels avec stalactites, pour la baignade","Gym climatisé","Clubhouse avec restaurant et sport bar","Tennis, padel et multi-terrain","Piste d'athlétisme","Cinéma extérieur","Espace coworking","Zone commerciale","Barbecue et zone détente","Aire de jeux, skate park et parc pour chiens"],"location":[["Gare du Train Maya","à proximité"],["Aéroport international de Tulum","à proximité"],["Centre-ville de Tulum et centres commerciaux","à proximité"],["Plages de la mer des Caraïbes","à proximité"]]},{"id":"aldea-savia","price_from_usd":144283,"city":"Tulum","country":"Mexique","sector":"Quinta Avenida, C. 5 Bis Norte, Tumben Kaa","location_source":"Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026","facts":{"developer":"Onix Living","status":"Phase 1 livrée · phase 2 disponible · phase 3 en prévente","delivery":"Phase 2 : disponible · phase 3 : à confirmer par le promoteur","total_units":"4 phases sur 10 ha · 44 unités à la liste de prix actuelle","available_units":42,"reservation":"Non publiée (Mathieu confirme)","confotur":null,"rental":"À confirmer avec Mathieu","furnished":"Mobilier haut de gamme offert en option"},"inventory_source":"Liste de prix du promoteur · 18 nov. 2026 (portail Sunset du 1er déc. 2026)","units":[{"label":"1 chambre","bedrooms":1,"sqft":[628,705],"m2":[58,65],"price_usd":[144283,147924],"available":15,"total":15,"note":"Condos des tours H et M"},{"label":"2 chambres","bedrooms":2,"sqft":[861,947],"m2":[80,88],"price_usd":[175182,233870],"available":14,"total":15,"note":"Duplex Chaca Roof (rooftop) ou Chaca Garden (jardin)"},{"label":"3 chambres","bedrooms":3,"sqft":[2675,2675],"m2":[249,249],"price_usd":[285324,285324],"available":13,"total":14,"note":"Maisons Tamay (phase 3) · 3,5 salles de bain · 2 niveaux · certifiées EDGE"}],"unit_options":["Certification EDGE : 22 % d'énergie, 34 % d'eau et 62 % d'énergie grise en moins qu'un projet local de référence","Prototypes Aralia, Dracena, Chaca et Tamay : plans dans l'onglet Documents & plans"],"payment_plans":[],"payment_notes":["Le plan de paiement n'est pas publié par le promoteur : Mathieu vous transmet les modalités à jour, par écrit."],"documents":[{"kind":"pdf","title":"Brochure officielle Aldea Savia","detail":"20 pages · master plan p. 4 · prototypes et plans p. 6-16 · commodités p. 20","url":"assets/docs/aldea-savia-brochure.pdf","size":"8,6 Mo"},{"kind":"plan","title":"Master plan (phases 1 à 3)","detail":"Directement dans la brochure, page 4","url":"assets/docs/aldea-savia-brochure.pdf#page=4"}],"plans":[{"title":"Master plan · phases 1, 2 et 3","src":"assets/v3/aldea-savia/plan-01.webp","thumb":"assets/v3/aldea-savia/plan-01-480.webp"},{"title":"Maison Tamay · 3 chambres · 2 675 pi²","src":"assets/v3/aldea-savia/plan-02.webp","thumb":"assets/v3/aldea-savia/plan-02-480.webp"},{"title":"Chaca Garden · 2 chambres · 946 pi²","src":"assets/v3/aldea-savia/plan-03.webp","thumb":"assets/v3/aldea-savia/plan-03-480.webp"},{"title":"Chaca Roof · 2 chambres · rooftop","src":"assets/v3/aldea-savia/plan-04.webp","thumb":"assets/v3/aldea-savia/plan-04-480.webp"},{"title":"Aralia type C · 1 chambre","src":"assets/v3/aldea-savia/plan-05.webp","thumb":"assets/v3/aldea-savia/plan-05-480.webp"},{"title":"Aralia type D · 1 chambre","src":"assets/v3/aldea-savia/plan-06.webp","thumb":"assets/v3/aldea-savia/plan-06-480.webp"},{"title":"Dracena type A · studio","src":"assets/v3/aldea-savia/plan-07.webp","thumb":"assets/v3/aldea-savia/plan-07-480.webp"},{"title":"Commodités et services","src":"assets/v3/aldea-savia/plan-08.webp","thumb":"assets/v3/aldea-savia/plan-08-480.webp"}],"amenities":["Piscine résidentielle avec couloir de nage (30 × 3 m)","Piscine à débordement panoramique","Piscine pour enfants","2 gyms climatisés","Barbecue et pergola","Aire de hamacs","Salle de réunion","Aire de jeux et parc pour chiens","Stationnement visiteurs et vélos"],"location":[["Quinta Avenida de Tulum","sur place"],["Gare du Train Maya","à proximité"],["Aéroport international de Tulum","à proximité"],["Cénotes et plages de Tulum","à proximité"]]},{"id":"the-court","price_from_usd":339416,"city":"Carvoeiro (Lagoa, Algarve)","country":"Portugal","sector":"Salicos, Carvoeiro","location_source":"Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026","facts":{"developer":"Carvoeiro Branco","status":"Sur plan (construction lancée en nov. 2024 selon le promoteur)","delivery":"4e trimestre 2026 annoncé par le promoteur · à confirmer","total_units":"104 appartements · 2 immeubles (58 à la liste de prix actuelle)","available_units":18,"reservation":"Non publiée (Mathieu confirme)","confotur":null,"rental":"Pool locatif Prime Resorts : 80 % des revenus locatifs (hors TVA), versés chaque trimestre","furnished":"Entièrement meublé (Georgia Design)"},"inventory_source":"Liste de prix du promoteur · 5 oct. 2026 (portail Sunset du 1er déc. 2026 · prix convertis d'euros en $ US par le portail)","units":[{"label":"Studio (T0)","bedrooms":0,"sqft":[418,480],"m2":[39,45],"price_usd":[339416,465328],"available":12,"total":27,"note":"Étages 0 à 2 · orientés nord ou sud"},{"label":"1 chambre (T1)","bedrooms":1,"sqft":[0,0],"m2":[0,0],"price_usd":null,"available":0,"total":13,"note":"Épuisé"},{"label":"2 chambres (T2)","bedrooms":2,"sqft":[960,960],"m2":[89,89],"price_usd":[640511,875912],"available":6,"total":18,"note":"Étages 0 à 2 · majoritairement orientés sud"}],"unit_options":["Terrasses sur le toit avec jacuzzi pour les unités des étages supérieurs","Jardins privatifs pour certaines unités au rez-de-chaussée","Vues sur les montagnes de Monchique et sur la mer"],"payment_plans":[],"payment_notes":["Rendement garanti de 5 % par année pendant les 3 premières années, géré par Prime Resorts (selon le promoteur).","Jusqu'à 8 semaines d'usage personnel par année, plus des semaines bonis.","Le plan de paiement n'est pas publié : Mathieu vous transmet les modalités à jour, par écrit."],"documents":[{"kind":"pdf","title":"Brochure officielle The Court","detail":"52 pages · plan du site p. 24 · studios T0 p. 28-31 · T1 p. 32-35 · T2 p. 36-39 · rendement p. 48","url":"assets/docs/the-court-brochure.pdf","size":"8,4 Mo"},{"kind":"plan","title":"Plan du site et des commodités","detail":"Directement dans la brochure, page 24","url":"assets/docs/the-court-brochure.pdf#page=24"}],"plans":[{"title":"Plan du site · 2 immeubles et commodités","src":"assets/v3/the-court/plan-01.webp","thumb":"assets/v3/the-court/plan-01-480.webp"},{"title":"T0 · studio · jusqu'à 80 m²","src":"assets/v3/the-court/plan-02.webp","thumb":"assets/v3/the-court/plan-02-480.webp"},{"title":"T1 · 1 chambre · jusqu'à 157 m²","src":"assets/v3/the-court/plan-03.webp","thumb":"assets/v3/the-court/plan-03-480.webp"},{"title":"T2 · 2 chambres · jusqu'à 178 m²","src":"assets/v3/the-court/plan-04.webp","thumb":"assets/v3/the-court/plan-04-480.webp"},{"title":"Carte de situation · The Court","src":"assets/v3/the-court/plan-05.webp","thumb":"assets/v3/the-court/plan-05-480.webp"}],"amenities":["Piscines intérieure et extérieure, piscine pour enfants","Centre de mieux-être : gym Algarve Health Club®, sauna, massothérapie","4 terrains de padel","Terrain multisports (basketball, volleyball, pickleball)","Restaurant et bar","Conciergerie","Navette gratuite vers la plage","Location de vélos à l'année","Aires de jeux et jeux d'eau pour enfants"],"location":[["Plages et falaises de Carvoeiro","navette gratuite"],["Gare d'Estômbar","6,6 km"],["Aéroport international de Faro","45 min"]]},{"id":"primelife","price_from_usd":640511,"city":"Carvoeiro (Lagoa, Algarve)","country":"Portugal","sector":"Carvoeiro · 750 m de la plage","location_source":"Portail Sunset Advisor, capture du 1er déc. 2026 + Page publique Sunset (sunsetrealestate.ca), consultée le 4 déc. 2026","facts":{"developer":"Carvoeiro Branco","status":"Sur plan","delivery":"À confirmer par le promoteur","total_units":"30 appartements · 5 blocs (A à E)","available_units":10,"reservation":"Non publiée (Mathieu confirme)","confotur":null,"rental":"Gestion locative clé en main (Prime Resorts)","furnished":"Entièrement meublé (Georgia Design)"},"inventory_source":"Liste de prix du promoteur · 5 oct. 2026 (portail Sunset du 1er déc. 2026 · prix convertis d'euros en $ US par le portail)","units":[{"label":"2 chambres (T2)","bedrooms":2,"sqft":[1023,1023],"m2":[95,95],"price_usd":[640511,722628],"available":9,"total":25,"note":"95 m² habitables · rez-de-chaussée ou 1er étage"},{"label":"3 chambres (T3)","bedrooms":3,"sqft":[1292,1292],"m2":[120,120],"price_usd":[793796,793796],"available":1,"total":5,"note":"120 m² habitables"}],"unit_list":{"title":"Les 30 appartements (plans officiels du promoteur)","columns":["Appartement","Type","Habitable","Extérieur","Total"],"note":"Superficies tirées du cahier de plans 3D/2D du promoteur. La disponibilité de chaque appartement change vite : Mathieu confirme l'unité précise avant toute réservation.","rows":[["A1","T3","120 m²","20 m²","140 m²"],["A2","T2","95 m²","16 m²","111 m²"],["A3","T2","95 m²","28 m²","123 m²"],["A4","T2","95 m²","43 m²","138 m²"],["A5","T2","95 m²","16 m²","111 m²"],["A6","T2","95 m²","16 m²","111 m²"],["B1","T2","95 m²","28 m²","123 m²"],["B2","T3","120 m²","20 m²","140 m²"],["B3","T2","95 m²","16 m²","111 m²"],["B4","T2","95 m²","43 m²","138 m²"],["C1","T2","95 m²","28 m²","123 m²"],["C2","T2","95 m²","16 m²","111 m²"],["C3","T2","95 m²","16 m²","111 m²"],["C4","T3","120 m²","20 m²","140 m²"],["C5","T2","95 m²","16 m²","111 m²"],["C6","T2","95 m²","16 m²","111 m²"],["C7","T2","95 m²","43 m²","138 m²"],["D1","T3","120 m²","20 m²","140 m²"],["D2","T2","95 m²","16 m²","111 m²"],["D3","T2","95 m²","16 m²","111 m²"],["D4","T2","95 m²","28 m²","123 m²"],["D5","T2","95 m²","43 m²","138 m²"],["D6","T2","95 m²","16 m²","111 m²"],["D7","T2","95 m²","16 m²","111 m²"],["E1","T2","95 m²","28 m²","123 m²"],["E2","T2","95 m²","16 m²","111 m²"],["E3","T3","120 m²","20 m²","140 m²"],["E4","T2","95 m²","16 m²","111 m²"],["E5","T2","95 m²","16 m²","111 m²"],["E6","T2","95 m²","43 m²","138 m²"]]},"unit_options":["Grandes terrasses et vues sur le paysage de l'Algarve","Chauffe-eau solaire"],"payment_plans":[],"payment_notes":["Le plan de paiement n'est pas publié : Mathieu vous transmet les modalités à jour, par écrit."],"documents":[{"kind":"pdf","title":"Brochure officielle Primelife (anglais)","detail":"24 pages · plan d'implantation p. 21","url":"assets/docs/primelife-brochure-en.pdf","size":"9,5 Mo"},{"kind":"plan","title":"Cahier de plans 3D et 2D","detail":"32 pages · un plan pour chacun des 30 appartements (A1 à E6)","url":"assets/docs/primelife-plans-3d-2d.pdf","size":"5,6 Mo"}],"plans":[{"title":"Plan d'implantation · blocs A à E","src":"assets/v3/primelife/plan-01.webp","thumb":"assets/v3/primelife/plan-01-480.webp"},{"title":"T3 · 120 m² hab. + 20 m² ext. · A1, B2, C4, D1, E3","src":"assets/v3/primelife/plan-02.webp","thumb":"assets/v3/primelife/plan-02-480.webp"},{"title":"T2 · 95 m² hab. + 16 m² ext. · 15 appartements","src":"assets/v3/primelife/plan-03.webp","thumb":"assets/v3/primelife/plan-03-480.webp"},{"title":"T2 · 95 m² hab. + 28 m² ext. · A3, B1, C1, D4, E1","src":"assets/v3/primelife/plan-04.webp","thumb":"assets/v3/primelife/plan-04-480.webp"},{"title":"T2 · 95 m² hab. + 43 m² ext. · A4, B4, C7, D5, E6","src":"assets/v3/primelife/plan-05.webp","thumb":"assets/v3/primelife/plan-05-480.webp"}],"amenities":["Piscine","Jardins paysagers","Stationnement privé","Chauffe-eau solaire"],"location":[["Restaurants et cafés","200 m"],["Transport public","350 m"],["Plage de Carvoeiro","750 m"],["Aéroport international de Faro","45 min"]]}]};
+ /* FEED:END */
+--- /workspace/sunset/site-mathieu-cf-enrichi/main.js	2026-12-03 21:22:48.962163120 -0500
++++ main.js	2026-12-05 10:18:38.213545989 -0500
+@@ -55,7 +55,7 @@
+   const end = document.createElement("div");
+   end.className = "pcard pcard--end";
+   end.innerHTML = `<span class="eyebrow" style="color:var(--ink)">Et bien plus</span>
+-    <h3>Tulum, Algarve, Dubaï, Las Terrenas…</h3>
++    <h3>Dubaï, Las Terrenas, Cancún…</h3>
+     <p style="margin:0;font-weight:500">Mathieu a accès à l'ensemble des projets du réseau Sunset. Dites-lui ce que vous cherchez.</p>
+     <a class="btn btn--dark" href="https://calendly.com/mlarochelle-sunsetrealestate" target="_blank" rel="noopener">Recevoir une sélection <span class="arrow" aria-hidden="true">→</span></a>`;
+   track.appendChild(end);
+@@ -63,13 +63,19 @@
+   /* ---------- Render destinations ---------- */
+   const list = $("#destList");
+   const float = $("#destFloat");
++  const destLabel = (d) => `${d.name}${d.accent ? ` ${d.accent}` : ""}`;
++  const destGo = (d) => { const n = (d.projects || []).length; return n === 1 ? "Voir la fiche" : n > 1 ? `Voir les ${n} projets` : "Recevoir une sélection"; };
+   DESTINATIONS.forEach((d, i) => {
+-    const row = document.createElement("div");
++    /* Chaque destination est un vrai bouton (clavier, lecteur d'écran) : 1 projet → sa fiche, plusieurs → projets filtrés, aucun → formulaire prérempli. */
++    const row = document.createElement("button");
++    row.type = "button";
+     row.className = "drow";
+     row.dataset.i = i;
++    row.dataset.dest = i;
++    row.setAttribute("aria-label", `${destLabel(d)} : ${destGo(d).toLowerCase()}`);
+     row.innerHTML = `<span class="drow__n">0${i + 1}</span>
+       <span class="drow__name">${d.name}${d.accent ? ` <span class="serif">${d.accent}</span>` : ""}</span>
+-      <span class="drow__meta">${d.meta}</span>
++      <span class="drow__meta">${d.meta}<b class="drow__go">${destGo(d)} <span aria-hidden="true">→</span></b></span>
+       ${pic(d.img, "84px", "", { wrap: "drow__thumb" })}`;
+     list.appendChild(row);
+     float.insertAdjacentHTML("beforeend", pic(d.img, "340px", "", { low: true }));
+@@ -81,6 +87,7 @@
+   let lastFocus = null;
+   /* ---------- Fiches « client bleu » : flux projects-live.json (temps réel) avec repli statique (data.js) ---------- */
+   let currentId = "";
++  let projST = null; // ScrollTrigger de la rangée horizontale des projets (bureau)
+   let FEED = window.PROJECT_FEED || { projects: [] };
+   const num = (n) => Math.round(n).toLocaleString("fr-CA").replace(/[\u202f\u00a0, ]/g, "\u00a0");
+   const usd = (n) => n == null ? "—" : `${num(n)}\u00a0$\u00a0US`;
+@@ -103,7 +110,23 @@
+     const t = setTimeout(() => ctl?.abort(), 3500);
+     fetch(PROJECTS_FEED_URL, { cache: "no-cache", signal: ctl?.signal })
+       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+-      .then((j) => { if (j && Array.isArray(j.projects) && j.projects.length) { FEED = j; window.__feedSource = "worker"; applyFeedToCards(); } })
++      .then((j) => {
++        if (!(j && Array.isArray(j.projects) && j.projects.length)) return;
++        if ((j.schema || 2) >= (FEED.schema || 2)) { FEED = j; window.__feedSource = "worker"; }
++        else {
++          /* Flux du Worker d'un schéma plus ancien que le repli intégré (ex. schéma 2 tant que le flux v3 n'est pas poussé au Worker) : on garde la fiche v3
++             (plans, documents hébergés, nouveaux projets) et on ne reprend du Worker que les prix et disponibilités à jour. */
++          j.projects.forEach((w) => {
++            const d = detailsFor(w.id);
++            if (!d) return;
++            if (w.price_from_usd) d.price_from_usd = w.price_from_usd;
++            if (w.facts && w.facts.available_units != null) d.facts.available_units = w.facts.available_units;
++            (w.units || []).forEach((wu) => { const du = (d.units || []).find((x) => x.label === wu.label); if (du) { du.price_usd = wu.price_usd; du.available = wu.available; du.total = wu.total; } });
++          });
++          window.__feedSource = "worker-merge";
++        }
++        applyFeedToCards();
++      })
+       .catch(() => {})
+       .finally(() => clearTimeout(t));
+   }
+@@ -118,9 +141,17 @@
+     const plans = (d.payment_plans || []).map((pl) => `<div class="dossier__plan"><h5>${esc(pl.name)}</h5>
+         <div class="dossier__bar">${pl.steps.map(([pc]) => `<span style="flex:${pc}">${pc} %</span>`).join("")}</div>
+         <ol>${pl.steps.map(([pc, lbl]) => `<li><b>${pc} %</b> ${esc(lbl)}</li>`).join("")}</ol></div>`).join("");
++    const ext = (u) => /^https?:/i.test(u || "");
+     const docs = (d.documents || []).map((x) => `<a class="dossier__doc" href="${esc(x.url)}" target="_blank" rel="noopener" data-doc="${esc(x.kind)}">
+-        <span class="dossier__ico">${DOC_ICON[x.kind] || "Lien"}</span><span><strong>${esc(x.title)}</strong><small>${esc(x.detail)}${x.size ? ` · ${esc(x.size)}` : ""}</small></span><span class="arrow" aria-hidden="true">↗</span></a>`).join("");
+-    const factRows = [["Promoteur", f.developer], ["Livraison", f.delivery], ["Statut", f.status], ["Projet", f.total_units],
++        <span class="dossier__ico">${DOC_ICON[x.kind] || "Lien"}</span><span><strong>${esc(x.title)}</strong><small>${esc(x.detail)}${x.size ? ` · ${esc(x.size)}` : ""}${ext(x.url) ? " · outil interactif du promoteur" : ""}</small></span><span class="arrow" aria-hidden="true">↗</span></a>`).join("");
++    const plansImg = (d.plans || []).map((x) => `<a class="dossier__planimg" href="${esc(x.src)}" target="_blank" rel="noopener"><img src="${esc(x.thumb)}" alt="${esc(x.title)}" loading="lazy" decoding="async"><small>${esc(x.title)}</small></a>`).join("");
++    const ul = d.unit_list;
++    const unitList = ul && (ul.rows || []).length ? `<h5 class="dossier__h">${esc(ul.title)}</h5>
++        <div class="dossier__tablewrap"><table class="dossier__table dossier__table--list"><thead><tr>${ul.columns.map((c) => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead>
++        <tbody>${ul.rows.map((r) => `<tr><th scope="row">${esc(r[0])}</th>${r.slice(1).map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
++        ${ul.note ? `<p class="dossier__src">${esc(ul.note)}</p>` : ""}` : "";
++    const where = [d.sector, d.city, d.country].filter(Boolean).join(" · ");
++    const factRows = [["Emplacement", where], ["Promoteur", f.developer], ["Livraison", f.delivery], ["Statut", f.status], ["Projet", f.total_units],
+       ["Prix d'entrée", usd(d.price_from_usd)], ["Unités disponibles", f.available_units != null ? `${f.available_units}` : null],
+       ["Réservation", f.reservation], ["CONFOTUR", f.confotur], ["Gestion locative", f.rental], ["Ameublement", f.furnished]]
+       .filter((r) => r[1]).map(([k, v]) => `<div><small>${k}</small><strong>${esc(v)}</strong></div>`).join("");
+@@ -135,6 +166,7 @@
+         <div class="dossier__tablewrap"><table class="dossier__table"><thead><tr><th scope="col">Typologie</th><th scope="col">Superficie</th><th scope="col">Prix</th><th scope="col">Dispo</th></tr></thead><tbody>${units}</tbody></table></div>
+         <p class="dossier__src">Source : ${esc(d.inventory_source)}.</p>
+         ${(d.unit_options || []).length ? `<ul class="dossier__list">${d.unit_options.map((o) => `<li>${esc(o)}</li>`).join("")}</ul>` : ""}
++        ${unitList}
+       </section>
+       <section class="dossier__pane" id="pane-paiement" role="tabpanel" aria-labelledby="tab-paiement" hidden>
+         <div class="dossier__plans">${plans}</div>
+@@ -143,20 +175,22 @@
+       </section>
+       <section class="dossier__pane" id="pane-documents" role="tabpanel" aria-labelledby="tab-documents" hidden>
+         ${docs ? `<div class="dossier__docs">${docs}</div>` : ""}
++        ${plansImg ? `<h5 class="dossier__h">Plans · ${(d.plans || []).length} image${(d.plans || []).length > 1 ? "s" : ""} (touchez pour agrandir)</h5><div class="dossier__plangrid">${plansImg}</div>` : ""}
+         ${d.documents_note ? `<p class="dossier__note">${esc(d.documents_note)}</p>` : ""}
+-        <p class="dossier__src">Documents officiels du promoteur, consultables librement, sans inscription.</p>
++        <p class="dossier__src">Documents et plans officiels du promoteur, hébergés sur ce site, consultables librement, sans inscription.</p>
+       </section>
+       <section class="dossier__pane" id="pane-commodites" role="tabpanel" aria-labelledby="tab-commodites" hidden>
+         <ul class="dossier__list dossier__list--cols">${(d.amenities || []).map((o) => `<li>${esc(o)}</li>`).join("")}</ul>
+-        ${(d.location || []).length ? `<h5 class="dossier__h">Emplacement · ${esc(p.location)}</h5><div class="dossier__dist">${d.location.map(([k, v]) => `<div><strong>${esc(v)}</strong><small>${esc(k)}</small></div>`).join("")}</div>` : ""}
++        ${(d.location || []).length ? `<h5 class="dossier__h">Emplacement · ${esc(where || p.location)}</h5><div class="dossier__dist">${d.location.map(([k, v]) => `<div><strong>${esc(v)}</strong><small>${esc(k)}</small></div>`).join("")}</div>` : ""}
+       </section>
+       <p class="dossier__src">${esc(FEED.disclaimer || "")} Mise à jour : ${esc(FEED.updated_label || "")}.</p>
+       <div class="dossier__cta">
+         <span>Une question? Sans engagement :</span>
+         <button type="button" class="btn btn--dark" data-ryan>Parler à Ryan</button>
+         <a class="btn btn--ghost-dark" href="https://calendly.com/mlarochelle-sunsetrealestate" target="_blank" rel="noopener">Réserver un appel</a>
+-        <a class="btn btn--ghost-dark" href="qualification.html">Questionnaire 2 min</a>
+-      </div>`;
++        <a class="btn btn--ghost-dark" href="/formulaire">Questionnaire 2 min</a>
++      </div>
++      <p class="dossier__src"><a href="/projets/${esc(p.id)}">Ouvrir la fiche complète de ${esc(p.name)} (page à partager)</a> · <a href="/explorer#comparer">Comparer tous les projets</a></p>`;
+   };
+   const openModal = (id) => {
+     const p = PROJECTS.find((x) => x.id === id);
+@@ -189,7 +223,7 @@
+   modal.addEventListener("click", (e) => {
+     const tb = e.target.closest("[data-tab]");
+     if (tb) selectTab(tb);
+-    if (e.target.closest("[data-ryan]")) { closeModal(); const h = document.getElementById("sunset-ryan-chat"); const b = (h?.shadowRoot || h)?.querySelector("button.btn"); if (b) setTimeout(() => b.click(), 60); else location.href = "qualification.html"; }
++    if (e.target.closest("[data-ryan]")) { closeModal(); const h = document.getElementById("sunset-ryan-chat"); const b = (h?.shadowRoot || h)?.querySelector("button.btn"); if (b) setTimeout(() => b.click(), 60); else location.href = "/formulaire"; }
+   });
+   modal.addEventListener("keydown", (e) => {
+     const tb = e.target.closest("[role=tab]");
+@@ -202,6 +236,50 @@
+     lenis?.start();
+     lastFocus?.focus();
+   };
++  /* ---------- Destinations → fiches internes ---------- */
++  /* Bandeau flottant (sous la barre du haut) tant que les projets d'une destination sont en surbrillance. */
++  const filterBar = document.createElement("p");
++  filterBar.className = "projects__filter"; filterBar.hidden = true; filterBar.setAttribute("role", "status");
++  document.body.appendChild(filterBar);
++  let filterAt = 0;
++  const clearDest = () => { track.classList.remove("is-filtered"); $$(".pcard", track).forEach((c) => c.classList.remove("is-match")); filterBar.hidden = true; };
++  if (window.IntersectionObserver) new IntersectionObserver((en) => { if (!en[0].isIntersecting && !filterBar.hidden && Date.now() - filterAt > 3000) clearDest(); }).observe($("#projets"));
++  filterBar.addEventListener("click", (e) => { if (e.target.closest("[data-clear]")) clearDest(); });
++  const scrollToY = (y) => (lenis ? lenis.scrollTo(y, { duration: 1.2 }) : scrollTo({ top: y, behavior: reduced ? "auto" : "smooth" }));
++  const goDest = (d) => {
++    const ids = (d.projects || []).filter((id) => PROJECTS.some((p) => p.id === id));
++    beacon("destination", { dest: destLabel(d), n: ids.length });
++    if (ids.length === 1) { openModal(ids[0]); projectEvent(ids[0], "ouvert"); return; }
++    if (!ids.length && d.page) { location.href = d.page; return; }
++    if (!ids.length) {
++      const sel = $("#f-dest");
++      if (sel) { const o = [...sel.options].find((x) => x.text === d.select); if (o) sel.value = o.value || o.text; }
++      const form = $("#contactForm");
++      if (!form) { location.href = "/formulaire"; return; }
++      scrollToY(form.getBoundingClientRect().top + scrollY - 100);
++      setTimeout(() => $("#f-nom")?.focus({ preventScroll: true }), reduced ? 0 : 1300);
++      return;
++    }
++    const cards = $$(".pcard[data-open]", track);
++    cards.forEach((c) => c.classList.toggle("is-match", ids.includes(c.dataset.open)));
++    track.classList.add("is-filtered");
++    filterBar.innerHTML = `<span><b>${esc(destLabel(d))}</b> · ${ids.length} projets en surbrillance</span> <button type="button" class="btn btn--ghost" data-clear>Voir tous les projets</button>`;
++    filterBar.hidden = false; filterAt = Date.now();
++    const first = cards.find((c) => c.classList.contains("is-match"));
++    const st = projST && window.ScrollTrigger && ScrollTrigger.getAll().includes(projST) ? projST : null;
++    if (st && first) {
++      /* Bureau : la rangée de projets défile à l'horizontale avec le défilement de la page; on vise la position qui montre la première carte. */
++      const dist = Math.max(1, track.scrollWidth - innerWidth);
++      const prog = Math.min(1, Math.max(0, (first.offsetLeft - 40) / dist));
++      scrollToY(st.start + prog * (st.end - st.start));
++    } else {
++      scrollToY($("#projets").getBoundingClientRect().top + scrollY - 20);
++      if (first) setTimeout(() => track.scrollTo({ left: first.offsetLeft - 20, behavior: reduced ? "auto" : "smooth" }), reduced ? 0 : 700);
++    }
++    setTimeout(() => first?.focus({ preventScroll: true }), reduced ? 0 : 1400);
++  };
++  list.addEventListener("click", (e) => { const r = e.target.closest("[data-dest]"); if (r) goDest(DESTINATIONS[+r.dataset.dest]); });
++
+   document.addEventListener("click", (e) => {
+     const opener = e.target.closest("[data-open]");
+     if (opener) { openModal(opener.dataset.open); projectEvent(opener.dataset.open, "ouvert"); }
+@@ -279,10 +357,13 @@
+ 
+   /* ---------- Compteurs anonymes (sans cookie ni renseignement personnel) : un seul chemin, /event du Worker ---------- */
+   const IS_AUDIT = /Lighthouse|moto g power \(2022\)/i.test(navigator.userAgent); // les audits automatiques ne comptent pas comme des visites
++  /* Visite anonyme : jeton aléatoire gardé dans l'onglet seulement (sessionStorage), sans cookie ni donnée personnelle (Loi 25).
++     Permet au backstore de relier les pages et projets vus pendant UNE visite, puis au formulaire si la personne l'envoie. */
++  const visitId = () => { try { let v = sessionStorage.getItem("sv"); if (!v) { v = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2)).replace(/-/g, "").slice(0, 16); sessionStorage.setItem("sv", v); } return v; } catch (_) { return ""; } };
+   const beacon = (name, extra = {}) => {
+     if (!EVENT_ENDPOINT || IS_AUDIT) return;
+     try {
+-      const body = JSON.stringify({ event: name, ...extra });
++      const body = JSON.stringify({ event: name, v: visitId(), p: location.pathname.slice(0, 60), ...extra });
+       if (!(navigator.sendBeacon && navigator.sendBeacon(EVENT_ENDPOINT, new Blob([body], { type: "text/plain" })))) {
+         fetch(EVENT_ENDPOINT, { method: "POST", body, keepalive: true, mode: "cors" }).catch(() => {});
+       }
+@@ -386,6 +467,11 @@
+     else if (/wa\.me\//i.test(h)) { beacon("whatsapp"); pixel("Contact"); }
+     else if (/^tel:/i.test(h)) { beacon("appel"); pixel("Contact"); }
+     else if (/^mailto:/i.test(h)) { beacon("mailto"); pixel("Contact"); }
++    /* Documents d'une fiche (PDF, plan, 3D, vidéo) et images de plans : un compteur par type et par projet. */
++    if (currentId && a.matches(".dossier__doc, .dossier__planimg")) {
++      const kind = a.classList.contains("dossier__planimg") ? "plan" : (a.dataset.doc || "lien").toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 8) || "lien";
++      once(`doc-${kind}-${currentId}-${h}`, () => { beacon(`doc-${kind}-${currentId}`); pixel("DocOpen", newId(), { content_ids: [currentId], content_type: kind }, true); });
++    }
+   });
+ 
+   /* ---------- Contact form -> /lead puis WhatsApp ---------- */
+@@ -438,7 +524,7 @@
+       if (formToken) { // questionnaire de qualification : lien discret dans le message de succès
+         const q = document.createElement("p");
+         q.id = "formQual"; q.className = "form__qual";
+-        q.innerHTML = `<a href="qualification.html?t=${encodeURIComponent(formToken)}&l=fr">Aidez Mathieu à mieux vous connaître (2 minutes) <span aria-hidden="true">→</span></a>`;
++        q.innerHTML = `<a href="/formulaire?t=${encodeURIComponent(formToken)}&l=fr">Aidez Mathieu à mieux vous connaître (2 minutes) <span aria-hidden="true">→</span></a>`;
+         msg.after(q);
+       }
+     } else {
+@@ -584,10 +670,11 @@
+         onUpdate: (self) => gsap.set("#projectsBar", { scaleX: self.progress }),
+       },
+     });
++    projST = tween.scrollTrigger;
+     $$(".pcard__media img", track).forEach((img) => {
+       gsap.fromTo(img, { xPercent: -8 }, { xPercent: 8, ease: "none", scrollTrigger: { trigger: img.closest(".pcard"), containerAnimation: tween, start: "left right", end: "right left", scrub: true } });
+     });
+-    return () => gsap.set(track, { x: 0 });
++    return () => { projST = null; gsap.set(track, { x: 0 }); };
+   });
+   mm.add("(max-width: 767px)", () => {
+     gsap.from($$(".pcard", track), { x: 120, opacity: 0, stagger: .12, duration: 1.2, ease: "expo.out", scrollTrigger: { trigger: track, start: "top 85%" } });
+--- /workspace/sunset/site-mathieu-cf-enrichi/index.html	2026-12-04 07:13:11.482758115 -0500
++++ index.html	2026-12-05 10:18:38.217545982 -0500
+@@ -62,6 +62,7 @@
+       <a href="#mathieu">Mathieu</a>
+       <a href="#destinations">Destinations</a>
+       <a href="#parcours">Parcours</a>
++      <a href="/explorer">Explorer</a>
+       <a href="#contact">Contact</a>
+     </nav>
+     <div class="nav__right">
+@@ -78,7 +79,8 @@
+       <a href="#mathieu"><small>02</small>Mathieu</a>
+       <a href="#destinations"><small>03</small>Destinations</a>
+       <a href="#parcours"><small>04</small>Parcours</a>
+-      <a href="#contact"><small>05</small>Contact</a>
++      <a href="/explorer"><small>05</small>Explorer</a>
++      <a href="#contact"><small>06</small>Contact</a>
+     </nav>
+     <div class="menu__foot">
+       <a class="btn btn--sun" href="https://calendly.com/mlarochelle-sunsetrealestate" target="_blank" rel="noopener">Réserver un appel <span class="arrow" aria-hidden="true">→</span></a>
+@@ -154,7 +156,7 @@
+       <div class="projects__pin" id="projectsPin">
+         <div class="projects__track" id="projectsTrack"></div>
+         <div class="projects__progress" aria-hidden="true"><i id="projectsBar"></i></div>
+-        <p class="projects__swipe" aria-hidden="true"><span id="projectsCount">01 / 05</span> Glissez pour voir les projets →</p>
++        <p class="projects__swipe" aria-hidden="true"><span id="projectsCount">01 / 09</span> Glissez pour voir les projets →</p>
+       </div>
+       <p class="projects__note">Prix de départ selon les listes officielles des promoteurs, décembre 2026, sujets à changement et à disponibilité. Mathieu confirme toujours les unités et les prix à jour avant toute réservation.</p>
+     </section>
+@@ -211,6 +213,7 @@
+       <span class="eyebrow eyebrow--light">Destinations</span>
+       <h2 class="h2" id="dest-title">Six endroits où <span class="serif grad">le soleil travaille pour vous.</span></h2>
+       <div class="dest__list" id="destList"></div>
++      <p class="dest__explore"><a href="/explorer">Explorer et comparer tous les projets à votre rythme, sans inscription <span aria-hidden="true">→</span></a></p>
+     </section>
+     <div class="dest__float" id="destFloat" aria-hidden="true"></div>
+ 
+--- /workspace/sunset/site-mathieu-cf-enrichi/styles.css	2026-12-03 20:24:18.330191758 -0500
++++ styles.css	2026-12-05 10:18:38.221545975 -0500
+@@ -693,3 +693,31 @@
+   .modal__body:has(.dossier__tabs) { grid-template-columns: 1.3fr .7fr; }
+   .modal__body:has(.dossier__tabs) .modal__gallery { position: sticky; top: 1.5rem; }
+ }
++
++/* ---------- v3 : destinations cliquables, projets filtrés, plans hébergés ---------- */
++button.drow { width: 100%; font: inherit; color: inherit; text-align: left; background: none; border: 0; border-bottom: 1px solid rgba(255,255,255,.15); cursor: pointer; -webkit-tap-highlight-color: transparent; }
++button.drow:focus-visible { outline: 2px solid var(--orange); outline-offset: -2px; }
++button.drow:focus-visible::before { transform: scaleY(1); }
++button.drow:focus-visible .drow__name { color: var(--orange); }
++.drow__go { display: block; margin-top: .45rem; color: var(--orange); font-weight: 700; font-size: .74rem; letter-spacing: .04em; }
++.projects__filter { position: fixed; z-index: 70; top: calc(84px + .6rem); left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 1.5rem);
++  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .5rem .9rem; margin: 0; padding: .55rem .6rem .55rem 1.1rem;
++  border-radius: 999px; background: var(--ink); color: #fff; font-size: .85rem; font-weight: 500; box-shadow: 0 18px 40px -16px rgba(0,0,0,.55); }
++.projects__filter[hidden] { display: none; }
++.projects__filter .btn { padding: .5rem .95rem; font-size: .76rem; }
++.projects__track.is-filtered .pcard[data-open]:not(.is-match) { opacity: .35; filter: grayscale(.7); transition: opacity .4s, filter .4s; }
++.projects__track.is-filtered .pcard.is-match { outline: 3px solid var(--orange); outline-offset: 4px; }
++.dossier__plangrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .6rem; }
++.dossier__planimg { display: block; background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: border-color .3s, transform .3s var(--ease); }
++.dossier__planimg:hover { border-color: var(--orange); transform: translateY(-2px); }
++.dossier__planimg img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: contain; background: var(--shell); }
++.dossier__planimg small { display: block; padding: .5rem .65rem .6rem; font-size: .72rem; line-height: 1.35; color: var(--ink); font-weight: 600; }
++.dossier__table--list td, .dossier__table--list th { white-space: nowrap; }
++@media (max-width: 767px) {
++  button.drow .drow__meta { display: block; grid-column: 1; grid-row: 2; font-size: 0; text-align: left; max-width: none; }
++  button.drow .drow__go { margin-top: 0; font-size: .74rem; }
++  button.drow .drow__thumb { grid-row: 1 / span 2; }
++}
++/* v3 : lien vers l'exploration autonome */
++.dest__explore { margin-top: 1.6rem; font-weight: 600; }
++.dest__explore a { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
+--- /workspace/sunset/site-mathieu-cf-enrichi/qualification.html	2026-12-02 09:29:11.668312010 -0500
++++ qualification.html	2026-12-05 10:07:51.022698373 -0500
+@@ -7,6 +7,14 @@
+   <meta name="description" content="Quelques questions pour que Mathieu Larochelle, conseiller immobilier chez Sunset Real Estate, comprenne votre projet.">
+   <meta name="theme-color" content="#fff8f1">
+   <meta name="robots" content="noindex, nofollow">
++  <base href="/">
++  <link rel="canonical" href="https://mathieularochelle.pages.dev/formulaire">
++  <meta property="og:type" content="website">
++  <meta property="og:title" content="Faisons connaissance · Mathieu Larochelle, Sunset Real Estate">
++  <meta property="og:description" content="Quelques questions (2 minutes) pour que Mathieu comprenne votre projet immobilier au soleil.">
++  <meta property="og:url" content="https://mathieularochelle.pages.dev/formulaire">
++  <meta property="og:image" content="https://mathieularochelle.pages.dev/assets/og.jpg">
++  <meta name="twitter:card" content="summary_large_image">
+   <meta name="referrer" content="strict-origin-when-cross-origin">
+   <link rel="icon" href="favicon.png" type="image/png" sizes="48x48">
+   <link rel="icon" href="favicon.ico" sizes="32x32">
+@@ -18,7 +26,7 @@
+   <script defer src="qualification.js"></script>
+ </head>
+ <body class="q-page">
+-  <a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
++  <a class="skip" href="/formulaire#main" onclick="var m=document.getElementById('main');if(m){m.focus();m.scrollIntoView();return false;}" data-i18n="skip">Aller au contenu</a>
+ 
+   <header class="q-top">
+     <a class="brand" href="./" data-i18n-aria="brandAria" aria-label="Retour au site de Mathieu Larochelle">
+--- /workspace/sunset/site-mathieu-cf-enrichi/sitemap.xml	2026-12-02 09:36:27.107536671 -0500
++++ sitemap.xml	2026-12-05 10:41:19.215122600 -0500
+@@ -1,5 +1,17 @@
+ <?xml version="1.0" encoding="UTF-8"?>
+ <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+-  <url><loc>https://mathieularochelle.pages.dev/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+-  <url><loc>https://mathieularochelle.pages.dev/confidentialite</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
++  <url><loc>https://mathieularochelle.pages.dev/</loc><lastmod>2026-12-05</lastmod></url>
++  <url><loc>https://mathieularochelle.pages.dev/explorer</loc><lastmod>2026-12-05</lastmod></url>
++  <url><loc>https://mathieularochelle.pages.dev/projets/sun-garden</loc><lastmod>2026-12-05</lastmod></url>
++  <url><loc>https://mathieularochelle.pages.dev/projets/azzure</loc><lastmod>2026-12-05</lastmod></url>
++  <url><loc>https://mathieularochelle.pages.dev/projets/moon-garden-2</loc><lastmod>2026-12-05</lastmod></url>
++  <url><loc>https://mathieularochelle.pages.dev/projets/ac-residences</loc><lastmod>2026-12-05</lastmod></url>
++  <url><loc>https://mathieularochelle.pages.dev/projets/bonita-beach</loc><lastmod>2026-12-05</lastmod></url>
++  <url><loc>https://mathieularochelle.pages.dev/projets/silver-beach</loc><lastmod>2026-12-05</lastmod></url>
++  <url><loc>https://mathieularochelle.pages.dev/projets/the-reef</loc><lastmod>2026-12-05</lastmod></url>
++  <url><loc>https://mathieularochelle.pages.dev/projets/saumeria</loc><lastmod>2026-12-05</lastmod></url>
++  <url><loc>https://mathieularochelle.pages.dev/projets/aldea-savia</loc><lastmod>2026-12-05</lastmod></url>
++  <url><loc>https://mathieularochelle.pages.dev/projets/the-court</loc><lastmod>2026-12-05</lastmod></url>
++  <url><loc>https://mathieularochelle.pages.dev/projets/primelife</loc><lastmod>2026-12-05</lastmod></url>
++  <url><loc>https://mathieularochelle.pages.dev/confidentialite</loc><lastmod>2026-12-05</lastmod></url>
+ </urlset>

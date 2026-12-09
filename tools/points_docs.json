@@ -1,0 +1,303 @@
+{
+ "moon-garden-1": {
+  "master": {
+   "url": "assets/v3/moon-garden-1/plan-01.webp",
+   "title": "Master plan Moon Garden (brochure p. 14)",
+   "n": 2
+  },
+  "brochure": {
+   "url": "assets/docs/moon-garden-1-brochure.pdf",
+   "size": "4,9 Mo"
+  }
+ },
+ "palm-view": {
+  "master": {
+   "url": "assets/v3/palm-view/plan-01.webp",
+   "title": "Plan général Palm View · tours 1 à 3 (brochure p. 13)",
+   "n": 2
+  },
+  "units": {
+   "url": "assets/docs/palm-view-plans-unites.pdf",
+   "n": 9,
+   "size": "1,1 Mo"
+  },
+  "brochure": {
+   "url": "assets/docs/palm-view-brochure.pdf",
+   "size": "20,6 Mo"
+  }
+ },
+ "bonita-golf": {
+  "master": {
+   "url": "assets/v3/bonita-golf/plan-01.webp",
+   "title": "Master plan · niveau 1 (brochure p. 26)",
+   "n": 6
+  },
+  "units": {
+   "url": "assets/docs/bonita-golf-plans-unites.pdf",
+   "n": 6,
+   "size": "545 ko"
+  },
+  "brochure": {
+   "url": "assets/docs/bonita-golf-brochure.pdf",
+   "size": "6,7 Mo"
+  }
+ },
+ "cap-cana-villas": {
+  "master": {
+   "url": "assets/v3/cap-cana-villas/plan-01.webp",
+   "title": "Plan de situation des villas à Cap Cana (brochure p. 8)",
+   "n": 1
+  },
+  "units": {
+   "url": "assets/docs/cap-cana-villas-plans-unites.pdf",
+   "n": 8,
+   "size": "1,2 Mo"
+  },
+  "brochure": {
+   "url": "assets/docs/cap-cana-villas-brochure.pdf",
+   "size": "3,4 Mo"
+  }
+ },
+ "essence": {
+  "master": {
+   "url": "assets/v3/essence/plan-01.webp",
+   "title": "Master plan de Cap Cana · emplacement d'Essence (brochure p. 10)",
+   "n": 1
+  },
+  "units": {
+   "url": "assets/docs/essence-plans-unites.pdf",
+   "n": 2,
+   "size": "409 ko"
+  },
+  "brochure": {
+   "url": "assets/docs/essence-brochure.pdf",
+   "size": "6,3 Mo"
+  }
+ },
+ "makai": {
+  "master": {
+   "url": "assets/v3/makai/plan-01.webp",
+   "title": "Plan d'ensemble Makai · commodités (brochure p. 32)",
+   "n": 2
+  },
+  "units": {
+   "url": "assets/docs/makai-plans-unites.pdf",
+   "n": 15,
+   "size": "1,7 Mo"
+  },
+  "brochure": {
+   "url": "assets/docs/makai-brochure.pdf",
+   "size": "8,3 Mo"
+  }
+ },
+ "olea": {
+  "units": {
+   "url": "assets/docs/olea-plans-unites.pdf",
+   "n": 6,
+   "size": "598 ko"
+  },
+  "brochure": {
+   "url": "assets/docs/olea-brochure.pdf",
+   "size": "6,4 Mo"
+  }
+ },
+ "crystal-garden": {
+  "master": {
+   "url": "assets/v3/crystal-garden/plan-01.webp",
+   "title": "Master plan Crystal Garden (brochure p. 6)",
+   "n": 1
+  },
+  "brochure": {
+   "url": "assets/docs/crystal-garden-brochure.pdf",
+   "size": "2,0 Mo"
+  }
+ },
+ "wave-garden": {
+  "master": {
+   "url": "assets/v3/wave-garden/plan-01.webp",
+   "title": "Master plan Wave Garden (brochure p. 11)",
+   "n": 1
+  },
+  "brochure": {
+   "url": "assets/docs/wave-garden-brochure.pdf",
+   "size": "2,6 Mo"
+  }
+ },
+ "andara": {
+  "master": {
+   "url": "assets/v3/andara/plan-01.webp",
+   "title": "Master plan de Cap Cana · emplacement d'Andara (brochure p. 4)",
+   "n": 2
+  },
+  "units": {
+   "url": "assets/docs/andara-plans-unites.pdf",
+   "n": 10,
+   "size": "1,2 Mo"
+  },
+  "brochure": {
+   "url": "assets/docs/andara-brochure.pdf",
+   "size": "10,7 Mo"
+  }
+ },
+ "azul-garden": {
+  "master": {
+   "url": "assets/v3/azul-garden/plan-01.webp",
+   "title": "Plan général Azul Garden (brochure p. 27)",
+   "n": 2
+  },
+  "brochure": {
+   "url": "assets/docs/azul-garden-brochure.pdf",
+   "size": "2,6 Mo"
+  }
+ },
+ "level-business-center": {
+  "master": {
+   "url": "assets/v3/level-business-center/plan-01.webp",
+   "title": "Plan d'ensemble Level Business Center (brochure p. 20)",
+   "n": 1
+  },
+  "units": {
+   "url": "assets/docs/level-business-center-plans-unites.pdf",
+   "n": 6,
+   "size": "1,1 Mo"
+  },
+  "brochure": {
+   "url": "assets/docs/level-business-center-brochure.pdf",
+   "size": "4,0 Mo"
+  }
+ },
+ "coral-hills-villas": {
+  "units": {
+   "url": "assets/docs/coral-hills-villas-plans-unites.pdf",
+   "n": 1,
+   "size": "136 ko"
+  }
+ },
+ "villalta": {
+  "master": {
+   "url": "https://onixliving.mx/disponibilidad-villalta/",
+   "title": "Master plan interactif du promoteur (Onix Living)",
+   "n": 1,
+   "ext": true
+  }
+ },
+ "zienna": {
+  "master": {
+   "url": "https://onixliving.mx/disponibilidad-zienna/",
+   "title": "Master plan interactif du promoteur (Onix Living)",
+   "n": 1,
+   "ext": true
+  }
+ },
+ "koa-towers": {
+  "units": {
+   "url": "assets/docs/koa-towers-plans-unites.pdf",
+   "n": 4,
+   "size": "462 ko"
+  },
+  "brochure": {
+   "url": "assets/docs/koa-towers-brochure.pdf",
+   "size": "4,2 Mo"
+  }
+ },
+ "sun-garden": {
+  "master": {
+   "url": "assets/v3/sun-garden/plan-01.webp",
+   "title": "Master plan Sun Garden",
+   "n": 1
+  },
+  "units": {
+   "url": "assets/docs/sun-garden-plans-unites.pdf",
+   "n": 13,
+   "size": "1,0 Mo"
+  },
+  "brochure": {
+   "url": "assets/docs/sun-garden-brochure.pdf",
+   "size": "5,5 Mo"
+  }
+ },
+ "azzure": {
+  "units": {
+   "url": "assets/docs/azzure-plans-unites.pdf",
+   "n": 7,
+   "size": "695 ko"
+  },
+  "brochure": {
+   "url": "assets/docs/azzure-brochure.pdf",
+   "size": "13,4 Mo"
+  }
+ },
+ "moon-garden-2": {
+  "master": {
+   "url": "assets/v3/moon-garden-2/plan-01.webp",
+   "title": "Master plan Moon Garden · phases 1 et 2",
+   "n": 2
+  },
+  "brochure": {
+   "url": "assets/docs/moon-garden-2-brochure.pdf",
+   "size": "5,6 Mo"
+  }
+ },
+ "ac-residences": {
+  "master": {
+   "url": "assets/v3/ac-residences/plan-01.webp",
+   "title": "Master plan · lobby, restaurant, piscine, lounges",
+   "n": 1
+  },
+  "units": {
+   "url": "assets/docs/ac-residences-plans-unites.pdf",
+   "n": 14,
+   "size": "1,2 Mo"
+  },
+  "brochure": {
+   "url": "assets/docs/ac-residences-catalogue-en.pdf",
+   "size": "3,2 Mo"
+  }
+ },
+ "bonita-beach": {},
+ "saumeria": {
+  "master": {
+   "url": "assets/v3/saumeria/plan-01.webp",
+   "title": "Plan d'ensemble Saumeria · vue aérienne",
+   "n": 1
+  },
+  "brochure": {
+   "url": "assets/docs/saumeria-brochure.pdf",
+   "size": "6,5 Mo"
+  }
+ },
+ "aldea-savia": {
+  "master": {
+   "url": "assets/v3/aldea-savia/plan-01.webp",
+   "title": "Master plan · phases 1, 2 et 3",
+   "n": 1
+  },
+  "units": {
+   "url": "assets/docs/aldea-savia-plans-unites.pdf",
+   "n": 6,
+   "size": "1,1 Mo"
+  },
+  "brochure": {
+   "url": "assets/docs/aldea-savia-brochure.pdf",
+   "size": "8,6 Mo"
+  }
+ },
+ "silver-beach": {
+  "units": {
+   "url": "assets/docs/silver-beach-plans-unites.pdf",
+   "n": 2,
+   "size": "401 ko"
+  },
+  "brochure": {
+   "url": "assets/docs/silver-beach-brochure.pdf",
+   "size": "14,1 Mo"
+  }
+ },
+ "the-reef": {
+  "units": {
+   "url": "assets/docs/the-reef-plans-unites.pdf",
+   "n": 2,
+   "size": "430 ko"
+  }
+ }
+}

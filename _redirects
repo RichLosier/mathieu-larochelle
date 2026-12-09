@@ -1,0 +1,8 @@
+# Adresse neutre du questionnaire client (5 déc. 2026) : aucune mention de nom personnel dans l'URL partagée.
+/formulaire            /qualification   200
+/formulaire/           /qualification   200
+/questionnaire         /formulaire      301
+/projets/the-court /explorer 301
+/projets/the-court.html /explorer 301
+/projets/primelife /explorer 301
+/projets/primelife.html /explorer 301

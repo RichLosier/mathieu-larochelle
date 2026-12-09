@@ -1,0 +1,1638 @@
+{
+ "moon-garden-1": {
+  "gallery": [
+   {
+    "src": "assets/v3/moon-garden-1/photo-01.webp",
+    "thumb": "assets/v3/moon-garden-1/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 993
+   },
+   {
+    "src": "assets/v3/moon-garden-1/photo-02.webp",
+    "thumb": "assets/v3/moon-garden-1/photo-02-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "assets/v3/moon-garden-1/photo-03.webp",
+    "thumb": "assets/v3/moon-garden-1/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 993
+   },
+   {
+    "src": "assets/v3/moon-garden-1/photo-04.webp",
+    "thumb": "assets/v3/moon-garden-1/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "assets/v3/moon-garden-1/photo-05.webp",
+    "thumb": "assets/v3/moon-garden-1/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 800
+   },
+   {
+    "src": "assets/v3/moon-garden-1/photo-06.webp",
+    "thumb": "assets/v3/moon-garden-1/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 787
+   },
+   {
+    "src": "assets/v3/moon-garden-1/photo-07.webp",
+    "thumb": "assets/v3/moon-garden-1/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/moon-garden-1/photo-08.webp",
+    "thumb": "assets/v3/moon-garden-1/photo-08-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 728
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/moon-garden-1/plan-01.webp",
+    "thumb": "assets/v3/moon-garden-1/plan-01-480.webp",
+    "label": "Master plan Moon Garden (brochure p. 14)",
+    "w": 1800,
+    "h": 1377,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/moon-garden-1/plan-02.webp",
+    "thumb": "assets/v3/moon-garden-1/plan-02-480.webp",
+    "label": "Master plan du Coral Golf Resort (brochure p. 8)",
+    "w": 1800,
+    "h": 1377,
+    "kind": "master"
+   }
+  ]
+ },
+ "palm-view": {
+  "gallery": [
+   {
+    "src": "assets/v3/palm-view/photo-01.webp",
+    "thumb": "assets/v3/palm-view/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 594
+   },
+   {
+    "src": "assets/v3/palm-view/photo-02.webp",
+    "thumb": "assets/v3/palm-view/photo-02-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/palm-view/photo-03.webp",
+    "thumb": "assets/v3/palm-view/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1120
+   },
+   {
+    "src": "assets/v3/palm-view/photo-04.webp",
+    "thumb": "assets/v3/palm-view/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "src": "assets/v3/palm-view/photo-05.webp",
+    "thumb": "assets/v3/palm-view/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 594
+   },
+   {
+    "src": "assets/v3/palm-view/photo-06.webp",
+    "thumb": "assets/v3/palm-view/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 941
+   },
+   {
+    "src": "assets/v3/palm-view/photo-07.webp",
+    "thumb": "assets/v3/palm-view/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 700
+   },
+   {
+    "src": "assets/v3/palm-view/photo-08.webp",
+    "thumb": "assets/v3/palm-view/photo-08-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1400
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/palm-view/plan-01.webp",
+    "thumb": "assets/v3/palm-view/plan-01-480.webp",
+    "label": "Plan général Palm View · tours 1 à 3 (brochure p. 13)",
+    "w": 1800,
+    "h": 1012,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/palm-view/plan-02.webp",
+    "thumb": "assets/v3/palm-view/plan-02-480.webp",
+    "label": "Master plan du Coral Golf Resort (brochure p. 8)",
+    "w": 1800,
+    "h": 1012,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/palm-view/plan-03.webp",
+    "thumb": "assets/v3/palm-view/plan-03-480.webp",
+    "label": "Type A · 2 chambres · 90,83 à 93,24 m²",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/palm-view/plan-04.webp",
+    "thumb": "assets/v3/palm-view/plan-04-480.webp",
+    "label": "Type B · 3 chambres · 112,18 à 118,60 m²",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/palm-view/plan-05.webp",
+    "thumb": "assets/v3/palm-view/plan-05-480.webp",
+    "label": "Type C · 2 chambres · 93,62 à 101,08 m²",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/palm-view/plan-06.webp",
+    "thumb": "assets/v3/palm-view/plan-06-480.webp",
+    "label": "Type D · 2 chambres · 86,39 à 94,59 m²",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/palm-view/plan-07.webp",
+    "thumb": "assets/v3/palm-view/plan-07-480.webp",
+    "label": "Type E · 1 chambre · 64,83 à 72,07 m²",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/palm-view/plan-08.webp",
+    "thumb": "assets/v3/palm-view/plan-08-480.webp",
+    "label": "Type F · tour 3 · 1 chambre · 71,32 à 73,79 m²",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/palm-view/plan-09.webp",
+    "thumb": "assets/v3/palm-view/plan-09-480.webp",
+    "label": "Types F, G et H · 1 chambre",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/palm-view/plan-10.webp",
+    "thumb": "assets/v3/palm-view/plan-10-480.webp",
+    "label": "Type J · 2 chambres",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/palm-view/plan-11.webp",
+    "thumb": "assets/v3/palm-view/plan-11-480.webp",
+    "label": "Type K · 1 chambre · 65,79 à 66,81 m²",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   }
+  ]
+ },
+ "bonita-golf": {
+  "gallery": [
+   {
+    "src": "assets/v3/bonita-golf/photo-01.webp",
+    "thumb": "assets/v3/bonita-golf/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/bonita-golf/photo-02.webp",
+    "thumb": "assets/v3/bonita-golf/photo-02-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/bonita-golf/photo-03.webp",
+    "thumb": "assets/v3/bonita-golf/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 865
+   },
+   {
+    "src": "assets/v3/bonita-golf/photo-04.webp",
+    "thumb": "assets/v3/bonita-golf/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1051
+   },
+   {
+    "src": "assets/v3/bonita-golf/photo-05.webp",
+    "thumb": "assets/v3/bonita-golf/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 966
+   },
+   {
+    "src": "assets/v3/bonita-golf/photo-06.webp",
+    "thumb": "assets/v3/bonita-golf/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/bonita-golf/photo-07.webp",
+    "thumb": "assets/v3/bonita-golf/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/bonita-golf/photo-08.webp",
+    "thumb": "assets/v3/bonita-golf/photo-08-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/bonita-golf/plan-01.webp",
+    "thumb": "assets/v3/bonita-golf/plan-01-480.webp",
+    "label": "Master plan · niveau 1 (brochure p. 26)",
+    "w": 1800,
+    "h": 880,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/bonita-golf/plan-02.webp",
+    "thumb": "assets/v3/bonita-golf/plan-02-480.webp",
+    "label": "Master plan · niveau 2",
+    "w": 1800,
+    "h": 880,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/bonita-golf/plan-03.webp",
+    "thumb": "assets/v3/bonita-golf/plan-03-480.webp",
+    "label": "Master plan · niveau 3",
+    "w": 1800,
+    "h": 880,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/bonita-golf/plan-04.webp",
+    "thumb": "assets/v3/bonita-golf/plan-04-480.webp",
+    "label": "Master plan · niveau 4",
+    "w": 1800,
+    "h": 880,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/bonita-golf/plan-05.webp",
+    "thumb": "assets/v3/bonita-golf/plan-05-480.webp",
+    "label": "Master plan · niveau 5",
+    "w": 1800,
+    "h": 880,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/bonita-golf/plan-06.webp",
+    "thumb": "assets/v3/bonita-golf/plan-06-480.webp",
+    "label": "Master plan · niveau 6",
+    "w": 1800,
+    "h": 880,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/bonita-golf/plan-07.webp",
+    "thumb": "assets/v3/bonita-golf/plan-07-480.webp",
+    "label": "Type 1H, 1H + family, + service",
+    "w": 1800,
+    "h": 880,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/bonita-golf/plan-08.webp",
+    "thumb": "assets/v3/bonita-golf/plan-08-480.webp",
+    "label": "Type 2H Master (A et B)",
+    "w": 1800,
+    "h": 880,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/bonita-golf/plan-09.webp",
+    "thumb": "assets/v3/bonita-golf/plan-09-480.webp",
+    "label": "Type 2H + family + service (A)",
+    "w": 1800,
+    "h": 880,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/bonita-golf/plan-10.webp",
+    "thumb": "assets/v3/bonita-golf/plan-10-480.webp",
+    "label": "Type 2H + family + service (B)",
+    "w": 1800,
+    "h": 880,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/bonita-golf/plan-11.webp",
+    "thumb": "assets/v3/bonita-golf/plan-11-480.webp",
+    "label": "Penthouse 2H + family + service (A)",
+    "w": 1800,
+    "h": 880,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/bonita-golf/plan-12.webp",
+    "thumb": "assets/v3/bonita-golf/plan-12-480.webp",
+    "label": "Penthouse 2H + service (C)",
+    "w": 1800,
+    "h": 880,
+    "kind": "unit"
+   }
+  ]
+ },
+ "cap-cana-villas": {
+  "gallery": [
+   {
+    "src": "assets/v3/cap-cana-villas/photo-01.webp",
+    "thumb": "assets/v3/cap-cana-villas/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 932
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/photo-02.webp",
+    "thumb": "assets/v3/cap-cana-villas/photo-02-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 932
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/photo-03.webp",
+    "thumb": "assets/v3/cap-cana-villas/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 934
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/photo-04.webp",
+    "thumb": "assets/v3/cap-cana-villas/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/photo-05.webp",
+    "thumb": "assets/v3/cap-cana-villas/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 941
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/photo-06.webp",
+    "thumb": "assets/v3/cap-cana-villas/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 934
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/photo-07.webp",
+    "thumb": "assets/v3/cap-cana-villas/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/photo-08.webp",
+    "thumb": "assets/v3/cap-cana-villas/photo-08-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 934
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/cap-cana-villas/plan-01.webp",
+    "thumb": "assets/v3/cap-cana-villas/plan-01-480.webp",
+    "label": "Plan de situation des villas à Cap Cana (brochure p. 8)",
+    "w": 1800,
+    "h": 1479,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/plan-02.webp",
+    "thumb": "assets/v3/cap-cana-villas/plan-02-480.webp",
+    "label": "Villa Cayuco 11 · plan 1",
+    "w": 1800,
+    "h": 1479,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/plan-03.webp",
+    "thumb": "assets/v3/cap-cana-villas/plan-03-480.webp",
+    "label": "Villa Cayuco 11 · plan 2",
+    "w": 1800,
+    "h": 1479,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/plan-04.webp",
+    "thumb": "assets/v3/cap-cana-villas/plan-04-480.webp",
+    "label": "Villa Las Palmas 107 · plan 1",
+    "w": 1800,
+    "h": 1479,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/plan-05.webp",
+    "thumb": "assets/v3/cap-cana-villas/plan-05-480.webp",
+    "label": "Villa Las Palmas 107 · plan 2",
+    "w": 1800,
+    "h": 1479,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/plan-06.webp",
+    "thumb": "assets/v3/cap-cana-villas/plan-06-480.webp",
+    "label": "Villa Las Palmas 76 · plan 1",
+    "w": 1800,
+    "h": 1479,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/plan-07.webp",
+    "thumb": "assets/v3/cap-cana-villas/plan-07-480.webp",
+    "label": "Villa Las Palmas 76 · plan 2",
+    "w": 1800,
+    "h": 1479,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/plan-08.webp",
+    "thumb": "assets/v3/cap-cana-villas/plan-08-480.webp",
+    "label": "Villa Majagua 139 · plan 1",
+    "w": 1800,
+    "h": 1479,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/cap-cana-villas/plan-09.webp",
+    "thumb": "assets/v3/cap-cana-villas/plan-09-480.webp",
+    "label": "Villa Majagua 139 · plan 2",
+    "w": 1800,
+    "h": 1479,
+    "kind": "unit"
+   }
+  ]
+ },
+ "essence": {
+  "gallery": [
+   {
+    "src": "assets/v3/essence/photo-01.webp",
+    "thumb": "assets/v3/essence/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/essence/photo-02.webp",
+    "thumb": "assets/v3/essence/photo-02-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/essence/photo-03.webp",
+    "thumb": "assets/v3/essence/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 842
+   },
+   {
+    "src": "assets/v3/essence/photo-04.webp",
+    "thumb": "assets/v3/essence/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 842
+   },
+   {
+    "src": "assets/v3/essence/photo-05.webp",
+    "thumb": "assets/v3/essence/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "src": "assets/v3/essence/photo-06.webp",
+    "thumb": "assets/v3/essence/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 805
+   },
+   {
+    "src": "assets/v3/essence/photo-07.webp",
+    "thumb": "assets/v3/essence/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 875
+   },
+   {
+    "src": "assets/v3/essence/photo-08.webp",
+    "thumb": "assets/v3/essence/photo-08-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 875
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/essence/plan-01.webp",
+    "thumb": "assets/v3/essence/plan-01-480.webp",
+    "label": "Master plan de Cap Cana · emplacement d'Essence (brochure p. 10)",
+    "w": 1800,
+    "h": 1012,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/essence/plan-02.webp",
+    "thumb": "assets/v3/essence/plan-02-480.webp",
+    "label": "Villa Azzurra · 4 chambres · plans des 2 niveaux",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/essence/plan-03.webp",
+    "thumb": "assets/v3/essence/plan-03-480.webp",
+    "label": "Villa Elara · 3 chambres · plans",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   }
+  ]
+ },
+ "makai": {
+  "gallery": [
+   {
+    "src": "assets/v3/makai/photo-01.webp",
+    "thumb": "assets/v3/makai/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/makai/photo-02.webp",
+    "thumb": "assets/v3/makai/photo-02-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/makai/photo-03.webp",
+    "thumb": "assets/v3/makai/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/makai/photo-04.webp",
+    "thumb": "assets/v3/makai/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 932
+   },
+   {
+    "src": "assets/v3/makai/photo-05.webp",
+    "thumb": "assets/v3/makai/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 932
+   },
+   {
+    "src": "assets/v3/makai/photo-06.webp",
+    "thumb": "assets/v3/makai/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/makai/photo-07.webp",
+    "thumb": "assets/v3/makai/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/makai/photo-08.webp",
+    "thumb": "assets/v3/makai/photo-08-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/makai/plan-01.webp",
+    "thumb": "assets/v3/makai/plan-01-480.webp",
+    "label": "Plan d'ensemble Makai · commodités (brochure p. 32)",
+    "w": 1800,
+    "h": 1274,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/makai/plan-02.webp",
+    "thumb": "assets/v3/makai/plan-02-480.webp",
+    "label": "Vue aérienne du projet (brochure p. 29)",
+    "w": 1800,
+    "h": 1274,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/makai/plan-03.webp",
+    "thumb": "assets/v3/makai/plan-03-480.webp",
+    "label": "Typologie 1 · 2 chambres · 89,06 m² int.",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-04.webp",
+    "thumb": "assets/v3/makai/plan-04-480.webp",
+    "label": "Typologie 1A · 1 chambre · 89,06 m² int.",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-05.webp",
+    "thumb": "assets/v3/makai/plan-05-480.webp",
+    "label": "Typologie 2 · 1 chambre · 112,47 m² int.",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-06.webp",
+    "thumb": "assets/v3/makai/plan-06-480.webp",
+    "label": "Typologie 3 · 2 chambres · 100,88 m² int.",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-07.webp",
+    "thumb": "assets/v3/makai/plan-07-480.webp",
+    "label": "Typologie 4 · 1 chambre · 35,10 m² int.",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-08.webp",
+    "thumb": "assets/v3/makai/plan-08-480.webp",
+    "label": "Typologie 5 · 1 chambre (communicante)",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-09.webp",
+    "thumb": "assets/v3/makai/plan-09-480.webp",
+    "label": "Typologie 6 · 1 chambre · 58,82 m² int.",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-10.webp",
+    "thumb": "assets/v3/makai/plan-10-480.webp",
+    "label": "Typologie 6A · 1 chambre",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-11.webp",
+    "thumb": "assets/v3/makai/plan-11-480.webp",
+    "label": "Typologie 7 · 1 chambre · 84,24 m² int.",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-12.webp",
+    "thumb": "assets/v3/makai/plan-12-480.webp",
+    "label": "Typologie 8 · 1 chambre · 102,81 m² int.",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-13.webp",
+    "thumb": "assets/v3/makai/plan-13-480.webp",
+    "label": "Typologie 9 · 1 chambre · 99,16 m² int.",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-14.webp",
+    "thumb": "assets/v3/makai/plan-14-480.webp",
+    "label": "Typologie 10 · duplex · 1 chambre · 65,76 m² int.",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-15.webp",
+    "thumb": "assets/v3/makai/plan-15-480.webp",
+    "label": "Typologie 1 rooftop · 1 chambre · 88,98 m² int.",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-16.webp",
+    "thumb": "assets/v3/makai/plan-16-480.webp",
+    "label": "Typologie 2 rooftop · 1 chambre · 113,24 m² int.",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/makai/plan-17.webp",
+    "thumb": "assets/v3/makai/plan-17-480.webp",
+    "label": "Typologie 3 rooftop · 2 chambres · 100,88 m² int.",
+    "w": 1800,
+    "h": 1274,
+    "kind": "unit"
+   }
+  ]
+ },
+ "olea": {
+  "gallery": [
+   {
+    "src": "assets/v3/olea/photo-01.webp",
+    "thumb": "assets/v3/olea/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 732
+   },
+   {
+    "src": "assets/v3/olea/photo-02.webp",
+    "thumb": "assets/v3/olea/photo-02-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 741
+   },
+   {
+    "src": "assets/v3/olea/photo-03.webp",
+    "thumb": "assets/v3/olea/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 742
+   },
+   {
+    "src": "assets/v3/olea/photo-04.webp",
+    "thumb": "assets/v3/olea/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 741
+   },
+   {
+    "src": "assets/v3/olea/photo-05.webp",
+    "thumb": "assets/v3/olea/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 732
+   },
+   {
+    "src": "assets/v3/olea/photo-06.webp",
+    "thumb": "assets/v3/olea/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/olea/photo-07.webp",
+    "thumb": "assets/v3/olea/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 850
+   },
+   {
+    "src": "assets/v3/olea/photo-08.webp",
+    "thumb": "assets/v3/olea/photo-08-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 915
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/olea/plan-01.webp",
+    "thumb": "assets/v3/olea/plan-01-480.webp",
+    "label": "Unités A et B",
+    "w": 1800,
+    "h": 900,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/olea/plan-02.webp",
+    "thumb": "assets/v3/olea/plan-02-480.webp",
+    "label": "Unité B · penthouses",
+    "w": 1800,
+    "h": 900,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/olea/plan-03.webp",
+    "thumb": "assets/v3/olea/plan-03-480.webp",
+    "label": "Unités C",
+    "w": 1800,
+    "h": 900,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/olea/plan-04.webp",
+    "thumb": "assets/v3/olea/plan-04-480.webp",
+    "label": "Unité C · penthouse",
+    "w": 1800,
+    "h": 900,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/olea/plan-05.webp",
+    "thumb": "assets/v3/olea/plan-05-480.webp",
+    "label": "Unités D",
+    "w": 1800,
+    "h": 900,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/olea/plan-06.webp",
+    "thumb": "assets/v3/olea/plan-06-480.webp",
+    "label": "Unité D · penthouse",
+    "w": 1800,
+    "h": 900,
+    "kind": "unit"
+   }
+  ]
+ },
+ "crystal-garden": {
+  "gallery": [
+   {
+    "src": "assets/v3/crystal-garden/photo-01.webp",
+    "thumb": "assets/v3/crystal-garden/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/crystal-garden/photo-02.webp",
+    "thumb": "assets/v3/crystal-garden/photo-02-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1050
+   },
+   {
+    "src": "assets/v3/crystal-garden/photo-03.webp",
+    "thumb": "assets/v3/crystal-garden/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 840
+   },
+   {
+    "src": "assets/v3/crystal-garden/photo-04.webp",
+    "thumb": "assets/v3/crystal-garden/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 833
+   },
+   {
+    "src": "assets/v3/crystal-garden/photo-05.webp",
+    "thumb": "assets/v3/crystal-garden/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 700
+   },
+   {
+    "src": "assets/v3/crystal-garden/photo-06.webp",
+    "thumb": "assets/v3/crystal-garden/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 840
+   },
+   {
+    "src": "assets/v3/crystal-garden/photo-07.webp",
+    "thumb": "assets/v3/crystal-garden/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/crystal-garden/photo-08.webp",
+    "thumb": "assets/v3/crystal-garden/photo-08-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 934
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/crystal-garden/plan-01.webp",
+    "thumb": "assets/v3/crystal-garden/plan-01-480.webp",
+    "label": "Master plan Crystal Garden (brochure p. 6)",
+    "w": 1800,
+    "h": 1166,
+    "kind": "master"
+   }
+  ]
+ },
+ "wave-garden": {
+  "gallery": [
+   {
+    "src": "assets/v3/wave-garden/photo-01.webp",
+    "thumb": "assets/v3/wave-garden/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 993
+   },
+   {
+    "src": "assets/v3/wave-garden/photo-02.webp",
+    "thumb": "assets/v3/wave-garden/photo-02-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 993
+   },
+   {
+    "src": "assets/v3/wave-garden/photo-03.webp",
+    "thumb": "assets/v3/wave-garden/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 993
+   },
+   {
+    "src": "assets/v3/wave-garden/photo-04.webp",
+    "thumb": "assets/v3/wave-garden/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 993
+   },
+   {
+    "src": "assets/v3/wave-garden/photo-05.webp",
+    "thumb": "assets/v3/wave-garden/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 787
+   },
+   {
+    "src": "assets/v3/wave-garden/photo-06.webp",
+    "thumb": "assets/v3/wave-garden/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 787
+   },
+   {
+    "src": "assets/v3/wave-garden/photo-07.webp",
+    "thumb": "assets/v3/wave-garden/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 606
+   },
+   {
+    "src": "assets/v3/wave-garden/photo-08.webp",
+    "thumb": "assets/v3/wave-garden/photo-08-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 993
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/wave-garden/plan-01.webp",
+    "thumb": "assets/v3/wave-garden/plan-01-480.webp",
+    "label": "Master plan Wave Garden (brochure p. 11)",
+    "w": 1800,
+    "h": 1377,
+    "kind": "master"
+   }
+  ]
+ },
+ "andara": {
+  "gallery": [
+   {
+    "src": "assets/v3/andara/photo-01.webp",
+    "thumb": "assets/v3/andara/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 827
+   },
+   {
+    "src": "assets/v3/andara/photo-02.webp",
+    "thumb": "assets/v3/andara/photo-02-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/andara/photo-03.webp",
+    "thumb": "assets/v3/andara/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1050
+   },
+   {
+    "src": "assets/v3/andara/photo-04.webp",
+    "thumb": "assets/v3/andara/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/andara/photo-05.webp",
+    "thumb": "assets/v3/andara/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/andara/photo-06.webp",
+    "thumb": "assets/v3/andara/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "src": "assets/v3/andara/photo-07.webp",
+    "thumb": "assets/v3/andara/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "src": "assets/v3/andara/photo-08.webp",
+    "thumb": "assets/v3/andara/photo-08-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 998
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/andara/plan-01.webp",
+    "thumb": "assets/v3/andara/plan-01-480.webp",
+    "label": "Master plan de Cap Cana · emplacement d'Andara (brochure p. 4)",
+    "w": 1800,
+    "h": 1202,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/andara/plan-02.webp",
+    "thumb": "assets/v3/andara/plan-02-480.webp",
+    "label": "Vue d'ensemble aérienne d'Andara (brochure p. 11)",
+    "w": 1800,
+    "h": 1202,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/andara/plan-03.webp",
+    "thumb": "assets/v3/andara/plan-03-480.webp",
+    "label": "1H-A · 1 chambre · 65,31 m² int.",
+    "w": 1800,
+    "h": 1202,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/andara/plan-04.webp",
+    "thumb": "assets/v3/andara/plan-04-480.webp",
+    "label": "1H-B · 1 chambre · 66,96 m² int.",
+    "w": 1800,
+    "h": 1202,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/andara/plan-05.webp",
+    "thumb": "assets/v3/andara/plan-05-480.webp",
+    "label": "2H-A · 2 chambres · 91,06 m² int.",
+    "w": 1800,
+    "h": 1202,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/andara/plan-06.webp",
+    "thumb": "assets/v3/andara/plan-06-480.webp",
+    "label": "2H-B · 2 chambres · 104,42 m² int.",
+    "w": 1800,
+    "h": 1202,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/andara/plan-07.webp",
+    "thumb": "assets/v3/andara/plan-07-480.webp",
+    "label": "2H-Z1 · 2 chambres · 92,68 m² int.",
+    "w": 1800,
+    "h": 1202,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/andara/plan-08.webp",
+    "thumb": "assets/v3/andara/plan-08-480.webp",
+    "label": "2H-Z3 · 2 chambres · 94,31 m² int.",
+    "w": 1800,
+    "h": 1202,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/andara/plan-09.webp",
+    "thumb": "assets/v3/andara/plan-09-480.webp",
+    "label": "3H-A · 3 chambres · 120,64 m² int.",
+    "w": 1800,
+    "h": 1202,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/andara/plan-10.webp",
+    "thumb": "assets/v3/andara/plan-10-480.webp",
+    "label": "2H-G · 2 chambres · 121,32 m² int.",
+    "w": 1800,
+    "h": 1202,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/andara/plan-11.webp",
+    "thumb": "assets/v3/andara/plan-11-480.webp",
+    "label": "2H-H · 2 chambres · 139,10 m² int.",
+    "w": 1800,
+    "h": 1202,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/andara/plan-12.webp",
+    "thumb": "assets/v3/andara/plan-12-480.webp",
+    "label": "3H-B · 3 chambres · 153,65 m² int.",
+    "w": 1800,
+    "h": 1202,
+    "kind": "unit"
+   }
+  ]
+ },
+ "azul-garden": {
+  "gallery": [
+   {
+    "src": "assets/v3/azul-garden/photo-01.webp",
+    "thumb": "assets/v3/azul-garden/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "src": "assets/v3/azul-garden/photo-02.webp",
+    "thumb": "assets/v3/azul-garden/photo-02-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 993
+   },
+   {
+    "src": "assets/v3/azul-garden/photo-03.webp",
+    "thumb": "assets/v3/azul-garden/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/azul-garden/photo-04.webp",
+    "thumb": "assets/v3/azul-garden/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 993
+   },
+   {
+    "src": "assets/v3/azul-garden/photo-05.webp",
+    "thumb": "assets/v3/azul-garden/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 993
+   },
+   {
+    "src": "assets/v3/azul-garden/photo-06.webp",
+    "thumb": "assets/v3/azul-garden/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/azul-garden/photo-07.webp",
+    "thumb": "assets/v3/azul-garden/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/azul-garden/photo-08.webp",
+    "thumb": "assets/v3/azul-garden/photo-08-480.webp",
+    "label": null,
+    "w": 1259,
+    "h": 1259
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/azul-garden/plan-01.webp",
+    "thumb": "assets/v3/azul-garden/plan-01-480.webp",
+    "label": "Plan général Azul Garden (brochure p. 27)",
+    "w": 1800,
+    "h": 1377,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/azul-garden/plan-02.webp",
+    "thumb": "assets/v3/azul-garden/plan-02-480.webp",
+    "label": "Master plan · zone sportive (brochure p. 28)",
+    "w": 1800,
+    "h": 1377,
+    "kind": "master"
+   }
+  ]
+ },
+ "level-business-center": {
+  "gallery": [
+   {
+    "src": "assets/v3/level-business-center/photo-01.webp",
+    "thumb": "assets/v3/level-business-center/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1050
+   },
+   {
+    "src": "assets/v3/level-business-center/photo-02.webp",
+    "thumb": "assets/v3/level-business-center/photo-02-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1050
+   },
+   {
+    "src": "assets/v3/level-business-center/photo-03.webp",
+    "thumb": "assets/v3/level-business-center/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1050
+   },
+   {
+    "src": "assets/v3/level-business-center/photo-04.webp",
+    "thumb": "assets/v3/level-business-center/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1050
+   },
+   {
+    "src": "assets/v3/level-business-center/photo-05.webp",
+    "thumb": "assets/v3/level-business-center/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1050
+   },
+   {
+    "src": "assets/v3/level-business-center/photo-06.webp",
+    "thumb": "assets/v3/level-business-center/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1050
+   },
+   {
+    "src": "assets/v3/level-business-center/photo-07.webp",
+    "thumb": "assets/v3/level-business-center/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1050
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/level-business-center/plan-01.webp",
+    "thumb": "assets/v3/level-business-center/plan-01-480.webp",
+    "label": "Plan d'ensemble Level Business Center (brochure p. 20)",
+    "w": 1800,
+    "h": 1377,
+    "kind": "master"
+   },
+   {
+    "src": "assets/v3/level-business-center/plan-02.webp",
+    "thumb": "assets/v3/level-business-center/plan-02-480.webp",
+    "label": "Niveau 1 · locaux commerciaux",
+    "w": 1800,
+    "h": 1377,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/level-business-center/plan-03.webp",
+    "thumb": "assets/v3/level-business-center/plan-03-480.webp",
+    "label": "Niveau 2 · locaux et terrasses louables",
+    "w": 1800,
+    "h": 1377,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/level-business-center/plan-04.webp",
+    "thumb": "assets/v3/level-business-center/plan-04-480.webp",
+    "label": "Niveau 3 · locaux et bureaux",
+    "w": 1800,
+    "h": 1377,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/level-business-center/plan-05.webp",
+    "thumb": "assets/v3/level-business-center/plan-05-480.webp",
+    "label": "Niveau 4 · locaux et bureaux",
+    "w": 1800,
+    "h": 1377,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/level-business-center/plan-06.webp",
+    "thumb": "assets/v3/level-business-center/plan-06-480.webp",
+    "label": "Niveau 5 · locaux et bureaux",
+    "w": 1800,
+    "h": 1377,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/level-business-center/plan-07.webp",
+    "thumb": "assets/v3/level-business-center/plan-07-480.webp",
+    "label": "Rooftop",
+    "w": 1800,
+    "h": 1377,
+    "kind": "unit"
+   }
+  ]
+ },
+ "coral-hills-villas": {
+  "gallery": [
+   {
+    "src": "assets/v3/coral-hills-villas/photo-01.webp",
+    "thumb": "assets/v3/coral-hills-villas/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 840
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/coral-hills-villas/plan-01.webp",
+    "thumb": "assets/v3/coral-hills-villas/plan-01-480.webp",
+    "label": "Villa E · 2 chambres · 131,79 m² (page VIP publique Sunset)",
+    "w": 1000,
+    "h": 975,
+    "kind": "unit"
+   }
+  ]
+ },
+ "villalta": {
+  "gallery": [
+   {
+    "src": "assets/v3/villalta/photo-01.webp",
+    "thumb": "assets/v3/villalta/photo-01-480.webp",
+    "label": null,
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "assets/v3/villalta/photo-02.webp",
+    "thumb": "assets/v3/villalta/photo-02-480.webp",
+    "label": null,
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "src": "assets/v3/villalta/photo-03.webp",
+    "thumb": "assets/v3/villalta/photo-03-480.webp",
+    "label": null,
+    "w": 1200,
+    "h": 800
+   },
+   {
+    "src": "assets/v3/villalta/photo-04.webp",
+    "thumb": "assets/v3/villalta/photo-04-480.webp",
+    "label": null,
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "assets/v3/villalta/photo-05.webp",
+    "thumb": "assets/v3/villalta/photo-05-480.webp",
+    "label": null,
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "assets/v3/villalta/photo-06.webp",
+    "thumb": "assets/v3/villalta/photo-06-480.webp",
+    "label": null,
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "src": "assets/v3/villalta/photo-07.webp",
+    "thumb": "assets/v3/villalta/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 1050
+   },
+   {
+    "src": "assets/v3/villalta/photo-08.webp",
+    "thumb": "assets/v3/villalta/photo-08-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   }
+  ]
+ },
+ "zienna": {
+  "gallery": [
+   {
+    "src": "assets/v3/zienna/photo-01.webp",
+    "thumb": "assets/v3/zienna/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 774
+   },
+   {
+    "src": "assets/v3/zienna/photo-02.webp",
+    "thumb": "assets/v3/zienna/photo-02-480.webp",
+    "label": null,
+    "w": 1300,
+    "h": 635
+   },
+   {
+    "src": "assets/v3/zienna/photo-03.webp",
+    "thumb": "assets/v3/zienna/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 753
+   },
+   {
+    "src": "assets/v3/zienna/photo-04.webp",
+    "thumb": "assets/v3/zienna/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 771
+   },
+   {
+    "src": "assets/v3/zienna/photo-05.webp",
+    "thumb": "assets/v3/zienna/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 773
+   },
+   {
+    "src": "assets/v3/zienna/photo-06.webp",
+    "thumb": "assets/v3/zienna/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 778
+   },
+   {
+    "src": "assets/v3/zienna/photo-07.webp",
+    "thumb": "assets/v3/zienna/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 935
+   },
+   {
+    "src": "assets/v3/zienna/photo-08.webp",
+    "thumb": "assets/v3/zienna/photo-08-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 932
+   }
+  ]
+ },
+ "koa-towers": {
+  "gallery": [
+   {
+    "src": "assets/v3/koa-towers/photo-01.webp",
+    "thumb": "assets/v3/koa-towers/photo-01-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/koa-towers/photo-02.webp",
+    "thumb": "assets/v3/koa-towers/photo-02-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/koa-towers/photo-03.webp",
+    "thumb": "assets/v3/koa-towers/photo-03-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/koa-towers/photo-04.webp",
+    "thumb": "assets/v3/koa-towers/photo-04-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/koa-towers/photo-05.webp",
+    "thumb": "assets/v3/koa-towers/photo-05-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/koa-towers/photo-06.webp",
+    "thumb": "assets/v3/koa-towers/photo-06-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/koa-towers/photo-07.webp",
+    "thumb": "assets/v3/koa-towers/photo-07-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "src": "assets/v3/koa-towers/photo-08.webp",
+    "thumb": "assets/v3/koa-towers/photo-08-480.webp",
+    "label": null,
+    "w": 1400,
+    "h": 788
+   }
+  ],
+  "plan": [
+   {
+    "src": "assets/v3/koa-towers/plan-01.webp",
+    "thumb": "assets/v3/koa-towers/plan-01-480.webp",
+    "label": "Prototype · plan d'unité (brochure p. 13)",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/koa-towers/plan-02.webp",
+    "thumb": "assets/v3/koa-towers/plan-02-480.webp",
+    "label": "Prototype · plan d'unité (brochure p. 14)",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/koa-towers/plan-03.webp",
+    "thumb": "assets/v3/koa-towers/plan-03-480.webp",
+    "label": "Prototype · plan d'unité (brochure p. 15)",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   },
+   {
+    "src": "assets/v3/koa-towers/plan-04.webp",
+    "thumb": "assets/v3/koa-towers/plan-04-480.webp",
+    "label": "Prototype · plan d'unité (brochure p. 16)",
+    "w": 1800,
+    "h": 1012,
+    "kind": "unit"
+   }
+  ]
+ }
+}
