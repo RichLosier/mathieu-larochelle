@@ -178,27 +178,27 @@
      "thumb": "assets/v3/sun-garden/plan-01-480.webp"
     },
     {
-     "title": "Plan du 1er niveau · réception, piscine, pool bar",
+     "title": "Master plan numéroté · niveau 1 · réception, piscine, pool bar",
      "src": "assets/v3/sun-garden/plan-02.webp",
      "thumb": "assets/v3/sun-garden/plan-02-480.webp"
     },
     {
-     "title": "Plan du 2e niveau",
+     "title": "Master plan numéroté · niveau 2",
      "src": "assets/v3/sun-garden/plan-03.webp",
      "thumb": "assets/v3/sun-garden/plan-03-480.webp"
     },
     {
-     "title": "Plan du 3e niveau",
+     "title": "Master plan numéroté · niveau 3",
      "src": "assets/v3/sun-garden/plan-04.webp",
      "thumb": "assets/v3/sun-garden/plan-04-480.webp"
     },
     {
-     "title": "Plan du 4e niveau",
+     "title": "Master plan numéroté · niveau 4",
      "src": "assets/v3/sun-garden/plan-05.webp",
      "thumb": "assets/v3/sun-garden/plan-05-480.webp"
     },
     {
-     "title": "Plan du 5e niveau · restaurant, coworking, gym, spa",
+     "title": "Master plan numéroté · niveau 5 · restaurant, coworking, gym, spa",
      "src": "assets/v3/sun-garden/plan-06.webp",
      "thumb": "assets/v3/sun-garden/plan-06-480.webp"
     },
@@ -270,9 +270,10 @@
    ],
    "docs": {
     "master": {
-     "url": "assets/v3/sun-garden/plan-01.webp",
-     "title": "Master plan Sun Garden",
-     "n": 1
+     "url": "assets/docs/sun-garden-master-plan-numerote.pdf",
+     "title": "Master plan numéroté · niveaux 1 à 5",
+     "n": 5,
+     "size": "2,7 Mo"
     },
     "units": {
      "url": "assets/docs/sun-garden-plans-unites.pdf",
